@@ -1,8 +1,8 @@
 {
  "v": 1,
  "law": "model law v3",
- "updated_at": "2026-11-29T16:16:03Z",
- "checked_at": "2026-11-29T16:16:03Z",
+ "updated_at": "2026-11-29T16:17:06Z",
+ "checked_at": "2026-11-29T16:17:06Z",
  "desks": {
   "kprot": {
    "desk": "KARA",
@@ -66,8 +66,8 @@
   },
   "globy": {
    "desk": "GLOBY DESK",
-   "label": "Claude Opus 5.5",
-   "tier": "the AI ʻohana",
+   "label": "MuShaKa 🎼",
+   "tier": "Muse bell",
    "state": "home"
   },
   "ohana": {
