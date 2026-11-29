@@ -1,8 +1,8 @@
 {
  "v": 1,
  "law": "model law v3",
- "updated_at": "2026-11-29T16:04:58Z",
- "checked_at": "2026-11-29T16:04:58Z",
+ "updated_at": "2026-11-29T16:10:38Z",
+ "checked_at": "2026-11-29T16:10:38Z",
  "desks": {
   "kprot": {
    "desk": "KARA",
@@ -54,8 +54,8 @@
   },
   "spector": {
    "desk": "Spector",
-   "label": "Claude Opus 5.5",
-   "tier": "the AI ʻohana",
+   "label": "MuShaKa 🎼",
+   "tier": "Muse bell",
    "state": "home"
   },
   "crops": {
