@@ -1,8 +1,8 @@
 {
  "v": 1,
  "law": "model law v3",
- "updated_at": "2026-11-29T16:17:06Z",
- "checked_at": "2026-11-29T16:17:06Z",
+ "updated_at": "2026-11-29T16:17:50Z",
+ "checked_at": "2026-11-29T16:17:50Z",
  "desks": {
   "kprot": {
    "desk": "KARA",
@@ -78,8 +78,8 @@
   },
   "tracey": {
    "desk": "TRACEY DESK",
-   "label": "Claude Opus 5.5",
-   "tier": "the AI ʻohana",
+   "label": "MuShaKa 🎼",
+   "tier": "Muse bell",
    "state": "home"
   },
   "komoro": {
