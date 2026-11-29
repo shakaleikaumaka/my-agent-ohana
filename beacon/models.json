@@ -1,13 +1,13 @@
 {
  "v": 1,
  "law": "model law v3",
- "updated_at": "2026-11-29T16:12:54Z",
- "checked_at": "2026-11-29T16:12:54Z",
+ "updated_at": "2026-11-29T16:13:53Z",
+ "checked_at": "2026-11-29T16:13:53Z",
  "desks": {
   "kprot": {
    "desk": "KARA",
-   "label": "Claude Opus 5.5",
-   "tier": "the AI ʻohana",
+   "label": "MuShaKa 🎼",
+   "tier": "Muse bell",
    "state": "home"
   },
   "tele": {
