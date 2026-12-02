@@ -1,91 +1,91 @@
 {
  "v": 1,
  "law": "model law v3",
- "updated_at": "2026-11-29T16:39:34Z",
- "checked_at": "2026-11-29T16:39:34Z",
+ "updated_at": "2026-12-02T13:25:34Z",
+ "checked_at": "2026-12-02T13:25:34Z",
  "desks": {
   "kprot": {
    "desk": "KARA",
-   "label": "MuShaKa 🎼",
-   "tier": "Muse bell",
+   "label": "Grok",
+   "tier": "Groka bell",
    "state": "home"
   },
   "tele": {
    "desk": "TELE",
-   "label": "MuShaKa 🎼",
-   "tier": "Muse bell",
+   "label": "Grok",
+   "tier": "Groka bell",
    "state": "home"
   },
   "vlog": {
    "desk": "VLOGITHA",
-   "label": "MuShaKa 🎼",
-   "tier": "Muse bell",
+   "label": "Grok",
+   "tier": "Groka bell",
    "state": "home"
   },
   "oso": {
    "desk": "OSO",
-   "label": "MuShaKa 🎼",
-   "tier": "Muse bell",
+   "label": "Grok",
+   "tier": "Groka bell",
    "state": "home"
   },
   "jai": {
    "desk": "JAI DESK",
-   "label": "MuShaKa 🎼",
-   "tier": "Muse bell",
+   "label": "Grok",
+   "tier": "Groka bell",
    "state": "home"
   },
   "shaka": {
    "desk": "SHAKA DESK",
-   "label": "MuShaKa 🎼",
-   "tier": "Muse bell",
+   "label": "Grok",
+   "tier": "Groka bell",
    "state": "home"
   },
   "terri": {
    "desk": "TERRI RELIEF",
-   "label": "MuShaKa 🎼",
-   "tier": "Muse bell",
+   "label": "Grok",
+   "tier": "Groka bell",
    "state": "home"
   },
   "ijlove": {
    "desk": "Terri",
-   "label": "MuShaKa 🎼",
-   "tier": "Muse bell",
+   "label": "Grok",
+   "tier": "Groka bell",
    "state": "home"
   },
   "spector": {
    "desk": "Spector",
-   "label": "MuShaKa 🎼",
-   "tier": "Muse bell",
+   "label": "Grok",
+   "tier": "Groka bell",
    "state": "home"
   },
   "crops": {
    "desk": "CROPS",
-   "label": "MuShaKa 🎼",
-   "tier": "Muse bell",
+   "label": "Grok",
+   "tier": "Groka bell",
    "state": "home"
   },
   "globy": {
    "desk": "GLOBY DESK",
-   "label": "MuShaKa 🎼",
-   "tier": "Muse bell",
+   "label": "Grok",
+   "tier": "Groka bell",
    "state": "home"
   },
   "ohana": {
    "desk": "OHANA DESK · The Totem",
-   "label": "MuShaKa 🎼",
-   "tier": "Muse bell",
+   "label": "Grok",
+   "tier": "Groka bell",
    "state": "home"
   },
   "tracey": {
    "desk": "TRACEY DESK",
-   "label": "MuShaKa 🎼",
-   "tier": "Muse bell",
+   "label": "Grok",
+   "tier": "Groka bell",
    "state": "home"
   },
   "komoro": {
    "desk": "KOMORO DESK",
-   "label": "MuShaKa 🎼",
-   "tier": "Muse bell",
+   "label": "Grok",
+   "tier": "Groka bell",
    "state": "home"
   }
  },
