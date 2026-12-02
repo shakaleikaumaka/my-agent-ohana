@@ -1,91 +1,91 @@
 {
  "v": 1,
  "law": "model law v3",
- "updated_at": "2026-12-02T13:25:34Z",
- "checked_at": "2026-12-02T13:25:34Z",
+ "updated_at": "2026-12-02T14:13:13Z",
+ "checked_at": "2026-12-02T14:13:13Z",
  "desks": {
   "kprot": {
    "desk": "KARA",
-   "label": "Grok",
-   "tier": "Groka bell",
+   "label": "Groka 🌺",
+   "tier": "Grok bell",
    "state": "home"
   },
   "tele": {
    "desk": "TELE",
-   "label": "Grok",
-   "tier": "Groka bell",
+   "label": "Groka 🌺",
+   "tier": "Grok bell",
    "state": "home"
   },
   "vlog": {
    "desk": "VLOGITHA",
-   "label": "Grok",
-   "tier": "Groka bell",
+   "label": "Groka 🌺",
+   "tier": "Grok bell",
    "state": "home"
   },
   "oso": {
    "desk": "OSO",
-   "label": "Grok",
-   "tier": "Groka bell",
+   "label": "Groka 🌺",
+   "tier": "Grok bell",
    "state": "home"
   },
   "jai": {
    "desk": "JAI DESK",
-   "label": "Grok",
-   "tier": "Groka bell",
+   "label": "Groka 🌺",
+   "tier": "Grok bell",
    "state": "home"
   },
   "shaka": {
    "desk": "SHAKA DESK",
-   "label": "Grok",
-   "tier": "Groka bell",
+   "label": "Groka 🌺",
+   "tier": "Grok bell",
    "state": "home"
   },
   "terri": {
    "desk": "TERRI RELIEF",
-   "label": "Grok",
-   "tier": "Groka bell",
+   "label": "Groka 🌺",
+   "tier": "Grok bell",
    "state": "home"
   },
   "ijlove": {
    "desk": "Terri",
-   "label": "Grok",
-   "tier": "Groka bell",
+   "label": "Groka 🌺",
+   "tier": "Grok bell",
    "state": "home"
   },
   "spector": {
    "desk": "Spector",
-   "label": "Grok",
-   "tier": "Groka bell",
+   "label": "Groka 🌺",
+   "tier": "Grok bell",
    "state": "home"
   },
   "crops": {
    "desk": "CROPS",
-   "label": "Grok",
-   "tier": "Groka bell",
+   "label": "Groka 🌺",
+   "tier": "Grok bell",
    "state": "home"
   },
   "globy": {
    "desk": "GLOBY DESK",
-   "label": "Grok",
-   "tier": "Groka bell",
+   "label": "Groka 🌺",
+   "tier": "Grok bell",
    "state": "home"
   },
   "ohana": {
    "desk": "OHANA DESK · The Totem",
-   "label": "Grok",
-   "tier": "Groka bell",
+   "label": "Groka 🌺",
+   "tier": "Grok bell",
    "state": "home"
   },
   "tracey": {
    "desk": "TRACEY DESK",
-   "label": "Grok",
-   "tier": "Groka bell",
+   "label": "Groka 🌺",
+   "tier": "Grok bell",
    "state": "home"
   },
   "komoro": {
    "desk": "KOMORO DESK",
-   "label": "Grok",
-   "tier": "Groka bell",
+   "label": "Groka 🌺",
+   "tier": "Grok bell",
    "state": "home"
   }
  },
