@@ -1,0 +1,105 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* Copyright (C) 2026 Shaka Lei Kaumaka & the Open Source Orchestra ʻohana */
+/* home.css — the universe home of myagentohana.com (5 Dec 2026). Palette "Lei at Night": the ʻohana's own —
+   deep night-ocean indigo with a lei of joyful, high-contrast flowers (hibiscus, mango, sea, plumeria, orchid, lime, sky).
+   Not the Orchestra's cream. Only transform/opacity move (animated-svg-on-mobile skill); reduced motion rests everything. */
+:root{
+  --night:#0a0e2a; --deep:#111748; --panel:#161d55; --panel2:#1c2466;
+  --ink:#fff8ec; --dim:#cfcbea; --line:rgba(255,248,236,.14);
+  --hibiscus:#ff5e7e; --mango:#ffb443; --sea:#2ee6c5; --plumeria:#ffe66d; --orchid:#c792ea; --lime:#9bff6b; --sky:#4fc3f7; --coral:#ff8f5e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",Roboto,sans-serif;color:var(--ink);background:var(--night);min-height:100vh;overflow-x:hidden;line-height:1.5;
+  background-image:radial-gradient(1100px 620px at 85% -10%,rgba(199,146,234,.22),transparent 60%),radial-gradient(900px 560px at -10% 20%,rgba(46,230,197,.14),transparent 60%),radial-gradient(1200px 700px at 50% 110%,rgba(255,94,126,.18),transparent 60%)}
+a{color:var(--sky)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--plumeria);outline-offset:3px;border-radius:6px}
+.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 16px 32px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* top bar */
+.top{display:flex;align-items:center;gap:12px;padding:14px 2px 6px;flex-wrap:wrap}
+.top img{width:34px;height:34px;border-radius:50%;box-shadow:0 0 14px rgba(255,180,67,.55)}
+.brand{font-size:12.5px;letter-spacing:.16em;color:var(--dim);font-weight:800}
+.brand b{color:var(--ink)}
+.sp{flex:1}
+.pill{border:1px solid var(--line);background:rgba(10,14,42,.7);border-radius:999px;padding:4px 5px;display:flex;gap:3px}
+.pill button{border:0;background:transparent;color:var(--dim);font:inherit;font-size:13px;padding:6px 12px;border-radius:999px;cursor:pointer;min-height:34px}
+.pill button.on{background:var(--mango);color:#241203;font-weight:800}
+.pill button{white-space:nowrap}
+/* phones: the frame's top-right column (🌊 then 🎻, 52 px in, always — SPEC §11 STAY IN PLACE) must never meet our own controls: the bar keeps that strip clear */
+@media (max-width:600px){.top{padding-right:68px;gap:8px 10px}.brand{font-size:11px;letter-spacing:.12em}.top img{width:30px;height:30px}}
+.raven{font-size:26px;line-height:1;display:inline-block}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:26px;align-items:center;margin-top:18px}
+@media (max-width:860px){.hero{grid-template-columns:1fr}}
+.kicker{font-size:12.5px;letter-spacing:.22em;font-weight:800;color:var(--sea);text-transform:uppercase;margin-bottom:10px}
+h1{font-size:clamp(2.1rem,6vw,4rem);line-height:1.04;letter-spacing:-.01em;font-weight:900;margin-bottom:14px}
+h1 .lei{background:linear-gradient(90deg,var(--hibiscus),var(--mango) 35%,var(--plumeria) 55%,var(--sea) 80%,var(--orchid));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.lede{font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--ink);max-width:36em;line-height:1.5}
+.lede b{color:var(--plumeria)}
+.machine{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:rgba(22,29,85,.75);color:var(--dim);font-size:13.5px;line-height:1.4}
+.machine i{font-style:normal;font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 18px;border-radius:14px;font-weight:800;font-size:15.5px;text-decoration:none;color:#1a1033;background:var(--mango);border:2px solid transparent;transition:transform .12s ease,box-shadow .12s ease}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--sea)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(255,180,67,.28)}
+.btn:active,.btn.going{transform:scale(.97)}
+.stage-card{position:relative;border-radius:24px;border:1px solid var(--line);background:linear-gradient(160deg,#141b4d,#0b1033 60%,#0a0e2a);box-shadow:0 24px 60px rgba(0,0,0,.45);overflow:hidden;aspect-ratio:600/440}
+.stage-card .clip{position:absolute;inset:0;clip-path:inset(0 round 23px);-webkit-clip-path:inset(0 round 23px)}
+.stage-card svg.art{position:absolute;inset:0;width:100%;height:100%;display:block}
+/* movers: each its own layer, transform/opacity only */
+.mv{position:absolute;will-change:transform,opacity;pointer-events:none}
+.star{width:2.2%;left:var(--x);top:var(--y);opacity:.55;animation:tw var(--d,3.2s) ease-in-out var(--dl,0s) infinite}
+@keyframes tw{0%,100%{opacity:.35;transform:scale(.85)}50%{opacity:1;transform:scale(1.15)}}
+.petal{width:7%;left:var(--x);top:var(--y);animation:drift var(--d,9s) ease-in-out var(--dl,0s) infinite}
+@keyframes drift{0%,100%{transform:translate(0,0) rotate(0deg)}50%{transform:translate(14%,22%) rotate(28deg)}}
+.canoe{width:18%;left:var(--x);top:var(--y);animation:paddle 11s ease-in-out infinite}
+@keyframes paddle{0%,100%{transform:translate(0,0) rotate(-1.5deg)}50%{transform:translate(22%,-3%) rotate(1.5deg)}}
+.moonglow{width:30%;left:66%;top:6%;opacity:.5;animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{0%,100%{opacity:.4;transform:scale(.96)}50%{opacity:.75;transform:scale(1.05)}}
+.totemglow{width:24%;left:38%;top:34%;opacity:.5;animation:breathe 4.6s ease-in-out .8s infinite}
+.off .mv{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){.mv,.btn,.door{animation:none!important;transition:none!important}}
+.stage-cap{position:absolute;left:0;right:0;bottom:0;padding:10px 14px;font-size:12.5px;color:var(--dim);background:linear-gradient(180deg,transparent,rgba(10,14,42,.9));text-align:center}
+
+/* count line (atlas) */
+.count{margin:26px auto 0;text-align:center;font-size:clamp(1rem,2vw,1.15rem);color:var(--dim);padding:12px 16px;border:1px dashed var(--line);border-radius:14px;max-width:760px}
+.count b{color:var(--plumeria);font-size:1.25em}
+.count a{color:var(--sea)}
+
+/* the galaxy of doors */
+.galaxy{margin-top:30px}
+.galaxy h2,.who h2{font-size:clamp(1.4rem,3.4vw,2rem);font-weight:900;margin-bottom:6px}
+.sub{color:var(--dim);margin-bottom:16px;max-width:60em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+@media (max-width:420px){.grid{grid-template-columns:1fr}}
+.door{--c:var(--mango);position:relative;display:flex;flex-direction:column;gap:6px;min-height:150px;padding:16px 16px 14px;border-radius:18px;border:1px solid var(--line);background:linear-gradient(170deg,rgba(255,255,255,.06),rgba(255,255,255,.015)),var(--panel);color:var(--ink);text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.28);transition:transform .14s ease,box-shadow .14s ease,border-color .14s ease;overflow:hidden}
+.door::before{content:"";position:absolute;inset:0 auto auto 0;width:100%;height:5px;background:var(--c)}
+.door:hover{transform:translateY(-3px);border-color:var(--c);box-shadow:0 16px 36px rgba(0,0,0,.4)}
+.door:active,.door.going{transform:scale(.975);border-color:var(--c)}
+.door.going::after{content:"→";position:absolute;right:14px;bottom:12px;font-weight:900;color:var(--c);font-size:22px}
+.door .em{font-size:30px;line-height:1}
+.door .nm{font-size:1.15rem;font-weight:900;letter-spacing:-.01em}
+.door .nm small{font-weight:700;color:var(--c);font-size:.72em;margin-left:6px;letter-spacing:.08em}
+.door .ln{font-size:.95rem;color:var(--ink);line-height:1.45}
+.door .lv{margin-top:auto;font-size:.78rem;color:var(--dim);line-height:1.4;border-top:1px solid var(--line);padding-top:8px}
+.door .lv b{color:var(--dim);font-weight:700}
+.door.wide{grid-column:span 2}
+@media (max-width:560px){.door.wide{grid-column:span 1}}
+.door .tag{position:absolute;right:12px;top:12px;font-size:.7rem;font-weight:800;letter-spacing:.1em;padding:3px 8px;border-radius:999px;background:var(--c);color:#1a1033}
+.note{font-size:.85rem;color:var(--dim);margin-top:10px;line-height:1.5}
+
+/* who */
+.who{margin-top:34px}
+.who .grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{padding:16px;border-radius:18px;border:1px solid var(--line);background:var(--panel)}
+.card h3{font-size:1.05rem;margin-bottom:6px}
+.card p{font-size:.95rem;color:var(--ink);line-height:1.5}
+.card a{color:var(--sea)}
+
+/* footer */
+footer.site{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);color:var(--dim);font-size:13px;line-height:1.8;text-align:center}
+footer.site a{color:var(--sky)}
+footer.site .credit{color:var(--ink);font-weight:700}
