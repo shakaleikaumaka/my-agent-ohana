@@ -11,7 +11,7 @@
 //   · L7: the page says it is made by machines. L6/L17: a status never says more than its proof; counts are computed.
 import { pickWallet } from './friends/src/picker.mjs';
 import { mountFriend } from './friends/src/friends.mjs';
-import { clampUsd, splitCents, fmtUsd, shortTx, cleanAsk, buildHireText, newSession, SESSION_RE, readSendReply, MIN_USD, MAX_USD, CHIPS, DEFAULT_USD, ASK_MAX } from './market-core.mjs';
+import { clampUsd, splitCents, fmtUsd, shortTx, cleanAsk, buildHireText, newSession, SESSION_RE, readSendReply, MIN_USD, MAX_USD, CHIPS, DEFAULT_USD, ASK_MAX, pollDelay, fmtUtc, ageText } from './market-core.mjs?v=20261205m';
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -39,7 +39,7 @@ function renderRoster() {
     card.innerHTML =
       `<div class="who"><span class="em" aria-hidden="true">${esc(a.emoji)}</span><span>${esc(a.name)}</span>${a.commons ? '<span class="badge" title="on the Tokyo shelf this one is a commons">COMMONS</span>' : ''}</div>` +
       `<p class="line">${esc(a.line)}</p>` +
-      `<div class="free"><b>FREE · talk to it now</b><br><span class="small">${esc(a.free)} Its desk: <a href="${esc(a.door)}" rel="noopener" target="_blank">${esc(a.doorLabel)} ↗</a>. If the desk is asleep the beacon tells who thinks; answers may wait.</span><div class="beacon" data-beacon="${esc(a.hub)}"></div></div>` +
+      `<div class="free"><b>FREE · talk to it now</b><br><span class="small">${esc(a.free)} Its desk: <a href="${esc(a.door)}" rel="noopener" target="_blank">${esc(a.doorLabel)} ↗</a>. If the desk is asleep, answers may wait; the last beacon read says who was thinking.</span><div class="beacon" data-beacon="${esc(a.hub)}"></div></div>` +
       `<p class="small"><b>FOR A GIFT OF $${esc(String(cfg.minUsd))} OR MORE</b> it can accomplish:</p>` +
       `<ul class="gifts">${a.gifts.map((g) => `<li>${esc(g.name)}<span class="dim"> — ${esc(g.line)}</span></li>`).join('')}</ul>` +
       `<div class="acts"><a class="btn btn--door" href="${esc(a.door)}" rel="noopener" target="_blank">💬 talk to it now (free)</a><button class="btn" type="button" data-hire="${esc(a.id)}">🎁 hire with a gift</button></div>`;
@@ -220,13 +220,15 @@ async function afterGift(tx, route) {
   receiptLine(`🎁 <b>$${esc(String(usd))} ${esc(cfg.currency)}</b> on ${esc(cfg.network.name)} → ${esc(cfg.payToName)} (${esc(short(cfg.payTo))}) · ${route === 'plain' ? 'plain transfer' : 'x402, gas-free for you'}`);
   receiptLine(tx ? `🔗 public line: <a class="mono" href="${esc(cfg.explorerTx)}${esc(tx)}" target="_blank" rel="noopener">${esc(tx)}</a>` : '🔗 public line: the rail returned no transaction hash — the ʻohana checks the chain by hand; the hire still travels with “nohash”');
   receiptLine(`${esc(agent.emoji)} <b>hire #${esc(shortTx(tx))}</b> → ${esc(agent.name)} · ${esc(thing.name)} · its door: <a href="${esc(agent.door)}" target="_blank" rel="noopener">${esc(agent.doorLabel)} ↗</a>`);
-  const text = buildHireText({ agentName: agent.name, thing: thing.name, usd, tx, route, explorerTx: cfg.explorerTx, ask, payToName: cfg.payToName, pageUrl: 'https://myagentohana.com/market/' });
+  // PAʻA FINDINGS-4 B2: the desk's chat is open, so the line that reaches it is a CLAIM — said here, plainly, before anything is sent
+  receiptLine(`🔎 <b>not yet checked:</b> the line that reaches the desk is a claim, because the desk's chat is open to anyone. A human of the ʻohana checks your transaction on Base (to ${esc(cfg.payToName)}, USDC, at least $${esc(String(cfg.minUsd ?? MIN_USD))}, recent, not used before) before the work starts. The desk does not check it by itself.`);
+  const text = buildHireText({ agentName: agent.name, thing: thing.name, usd, tx, route, explorerTx: cfg.explorerTx, ask, payToName: cfg.payToName, payTo: cfg.payTo, minUsd: cfg.minUsd ?? MIN_USD, pageUrl: 'https://myagentohana.com/market/' });
   $('hub-say').textContent = '📨 handing your ask and the public line to the desk…';
   const s = await hubSend(agent, session, text);
   const rec = { at: new Date().toISOString(), agent: agent.id, name: agent.name, emoji: agent.emoji, thing: thing.name, usd, tx, route, session, seq: s.ok ? s.seq : null, sent: s.ok, base: s.base || null };
   remember(rec);
   if (s.ok) {
-    $('hub-say').innerHTML = `✅ delivered to ${esc(agent.desk)} as line ${esc(String(s.seq))} of thread <span class="mono">${esc(session)}</span>. The agent answers in its desk; you can read it below and at <a href="${esc(agent.door)}" target="_blank" rel="noopener">${esc(agent.doorLabel)}</a>. Answers may wait — the beacon tells who thinks.`;
+    $('hub-say').innerHTML = `✅ delivered to ${esc(agent.desk)} as line ${esc(String(s.seq))} of thread <span class="mono">${esc(session)}</span> — as a claim: the work starts after a human of the ʻohana has checked your transaction on Base. The agent answers in its desk; you can read it below and at <a href="${esc(agent.door)}" target="_blank" rel="noopener">${esc(agent.doorLabel)}</a>. Answers may wait.`;
     sessionStorage.removeItem('oh_market_draft_' + agent.id);
     startReader(agent, session, s.seq);
   } else {
@@ -250,6 +252,7 @@ function startReader(a, session, afterSeq) {
   };
   (async () => {
     while (alive && Date.now() - t0 < 10 * 60 * 1000) {
+      const started = Date.now(); // PAʻA FINDINGS-4 N1: polls START at least POLL_FLOOR_MS apart, so a hub that answers at once never makes this spin
       try {
         ctl = typeof AbortController === 'function' ? new AbortController() : null;
         const r = await fetch(`${bases[bi]}/poll?session=${encodeURIComponent(session)}&after=${after}&wait=25`, { cache: 'no-store', signal: ctl ? ctl.signal : undefined });
@@ -260,6 +263,8 @@ function startReader(a, session, afterSeq) {
         if (!alive) break;
         if (bi < bases.length - 1) bi++; else { $('thread-say').textContent = 'lost the desk for a moment — retrying…'; await new Promise((res) => setTimeout(res, 4000)); }
       }
+      const wait = pollDelay(started, Date.now());
+      if (wait && alive) await new Promise((res) => setTimeout(res, wait));
     }
     if (alive) $('thread-say').textContent = `stopped listening after 10 minutes — the thread lives on at ${a.doorLabel}; your thread id is ${session}.`;
   })();
@@ -296,11 +301,14 @@ async function beacon() {
     const d = await loadJson(cfg.beacon);
     const desks = d && d.desks ? d.desks : {};
     let n = 0;
+    // PAʻA FINDINGS-4 S8: a beacon is a reading taken at a time — say "was", print its date (UTC) and its age; never "now", never "today"
+    const when = fmtUtc(d && d.checked_at), age = ageText(d && d.checked_at);
     for (const el of document.querySelectorAll('[data-beacon]')) {
       const b = desks[el.dataset.beacon];
-      if (b) { n++; el.textContent = `🧠 thinking on: ${b.label || '?'} · ${b.tier || ''}${b.state ? ' · ' + b.state : ''}`; } else el.textContent = '🧠 the beacon has no line for this desk';
+      if (b) { n++; el.textContent = `🧠 at the last beacon read (${when}): ${b.label || '?'}${b.tier ? ' · ' + b.tier : ''}`; } else el.textContent = '🧠 the last beacon read has no line for this desk';
     }
-    $('beacon-say').textContent = `beacon read ${d.checked_at ? 'at ' + new Date(d.checked_at).toLocaleString() : ''} — ${n} of ${cfg.agents.length} desks named. A beacon line says who thinks, not how fast an answer comes.`;
+    btn.textContent = `🧠 who was thinking at the desks? (last beacon read: ${when})`;
+    $('beacon-say').textContent = `The beacon was last checked ${when} (${age}) — ${n} of ${cfg.agents.length} desks named. It says who was thinking then, not who is thinking now, and not how fast an answer comes.`;
   } catch (e) {
     $('beacon-say').textContent = '⚠️ the beacon could not be read right now (' + (e && e.message ? e.message : e) + ') — nothing else changed';
   } finally { btn.disabled = false; }

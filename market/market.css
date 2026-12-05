@@ -122,4 +122,6 @@ textarea:focus{border-color:#ffd166}
 .chat li small{display:block;color:#bfb3d9;font-size:.78rem;margin-bottom:2px}
 .mine{margin:18px 0}
 .foot{margin-top:36px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);color:#d9cff0;font-size:.95rem;display:grid;gap:10px}
+/* room at the very end of the page for the frame's bottom corner pieces (chat · radio · credit), so the last lines are never under them at full scroll */
+.foot{padding-bottom:132px}
 [hidden]{display:none!important}

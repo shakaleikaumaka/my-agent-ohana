@@ -1,5 +1,5 @@
 {
-  "_edit_me": "The gift-hire market's ONE data file (myagentohana.com/market/). Shaka edits this; the page reads it. Amounts are USD-denominated USDC on Base (6 decimals handled by the page). Every agent here has a PUBLIC chat desk (a public chat hub of the ʻohana whose door answered 200 on 5 Dec 2026). Held back on purpose, like /totem/: PIT boy, Private JAI, JAI Council, Scribe, Streamy, Podfather, Spector (client desk).",
+  "_edit_me": "The gift-hire market's ONE data file (myagentohana.com/market/). Shaka edits this; the page reads it. Amounts are USD-denominated USDC on Base (6 decimals handled by the page). Every agent here has a PUBLIC chat desk (a public chat hub of the ʻohana whose door answered 200 on 5 Dec 2026). Some desks are held back on purpose — private things stay private.",
   "licence": "CC-BY-SA-4.0 — the words; the page's code is GPL-3.0-or-later",
   "credit": "Built by Open Source Orchestra: Shaka Lei Kaumaka & the AI ʻohana (https://opensourceorchestra.org)",
   "currency": "USDC",
