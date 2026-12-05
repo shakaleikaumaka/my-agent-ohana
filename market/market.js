@@ -112,7 +112,7 @@ function onCustom() {
 }
 function splitLine() {
   const s = splitCents(Math.round(usd * 100));
-  $('split-line').textContent = `Where $${usd} goes (canon split, arithmetic not a quote): artist ${fmtUsd(s.artist)} · steward ${fmtUsd(s.steward)} · even gift to named artists ${fmtUsd(s.even)}.`;
+  $('split-line').textContent = `Where $${usd} goes (canon split, arithmetic not a quote): artist ${fmtUsd(s.artist)} · steward ${fmtUsd(s.steward)} · Open Source Orchestra (held for its DAO) ${fmtUsd(s.even)}.`;
 }
 
 // ── the wallet picker (every wallet equal) → what the wallet will say → the tap ─────────────────────────
