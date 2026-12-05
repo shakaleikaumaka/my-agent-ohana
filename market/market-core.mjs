@@ -47,7 +47,7 @@ export function cleanAsk(text, max = ASK_MAX) {
 
 /**
  * The ONE line that reaches the agent's desk through the hub's `send` (the same shape the chat widgets use: {session, text, name:'guest'}).
- * The ask sits between delimiters and is labelled as data; the public line (tx) comes first so the desk can verify before it reads.
+ * The ask sits between delimiters and is labelled as data; the public line (tx) comes first; the hub is open, so a line is only a CLAIM until a human of the ʻohana checks the tx on Base — unverified lines are not worked.
  */
 export function buildHireText({ agentName, thing, usd, tx, route, explorerTx = 'https://basescan.org/tx/', ask, payToName = 'osoartist.eth', pageUrl = 'https://myagentohana.com/market/' }) {
   const a = cleanAsk(ask);
