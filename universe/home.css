@@ -65,6 +65,9 @@ main>.stage-card{max-width:640px;margin:8px auto 0}
   .hero>div{max-width:none}
 }
 @media (max-width:600px){.portrait{background-position:72% 0}}   /* phones: his face fully in view, clear of the frame's top-right column */
+/* phones (frames isMobileNow ≤ 720 px): the bottom-right corner is the talk line's + radio's anchor — the artist line, the last words of the
+   first screen, ends before it, so nothing of the frame stands on our words at first paint */
+@media (max-width:720px){.artist{margin-right:50px}}
 .kicker{font-size:12.5px;letter-spacing:.22em;font-weight:800;color:var(--sea);text-transform:uppercase;margin-bottom:10px}
 h1{font-size:clamp(2.1rem,6vw,4rem);line-height:1.04;letter-spacing:-.01em;font-weight:900;margin-bottom:14px}
 h1 .lei{background:linear-gradient(90deg,var(--hibiscus),var(--mango) 35%,var(--plumeria) 55%,var(--sea) 80%,var(--orchid));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
