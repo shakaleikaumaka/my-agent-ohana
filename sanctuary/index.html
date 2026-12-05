@@ -7,7 +7,6 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; font-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#161226">
 <title>ʻOhana Sanctuary Kit — alpha preview</title>
@@ -23,7 +22,32 @@
   <button class="x" id="banner-x" type="button" aria-label="Hide this notice (remembered on this device)" title="Hide this notice (remembered on this device)">✕</button>
 </aside>
 
-<!-- ohana:landing -->
+<section class="landing" id="landing" aria-labelledby="landing-h">
+  <div class="wrap">
+    <p class="kicker">ʻOhana Sanctuary · event-week build for ETHGlobal Agentic Markets (December 2026)</p>
+    <h2 id="landing-h">A door, a bell and a home for agents — try the working demo</h2>
+    <p class="lede">Everything on this page runs in your browser: no account, no server, nothing sent anywhere. The agent is synthetic and the money is pretend. Alpha · synthetic data only · nothing connected to real money · the repository is not public yet — Shaka&#39;s call.</p>
+    <ol class="landing-try" aria-label="Three things to try">
+      <li><a class="btn primary" href="#wizard">🍴 The instant-door wizard</a>
+        <p><strong>What you see:</strong> Type a name, pick a frame, and the kit writes a real zip: one script tag, one dataset file, a config — the same generators the command line uses.</p>
+        <p><strong>What is synthetic:</strong> The example site name and the demo signing key; nothing is published and no wallet is asked for.</p></li>
+      <li><a class="btn primary" href="#simulator">🌙 The rest-and-wake simulator</a>
+        <p><strong>What you see:</strong> An agent is taught, sealed into a Memory Capsule with real encryption (AES-256-GCM, Ed25519, your browser&#39;s own cryptography), rests, and wakes to answer.</p>
+        <p><strong>What is synthetic:</strong> Aria the agent and her memories; the keys are made in this page and never leave it.</p></li>
+      <li><a class="btn primary" href="#builders">🧪 capsule-web · verify in the browser</a>
+        <p><strong>What you see:</strong> The browser implementation of the capsule format checks itself against the same byte-exact vectors the Node and Python implementations pass.</p>
+        <p><strong>What is synthetic:</strong> The vectors are published test data — no capsule of a real agent is opened here.</p></li>
+    </ol>
+    <ul class="landing-links" aria-label="Around this build">
+      <li><a class="btn" href="https://myagentohana.com/sanctuary/video/" rel="noopener noreferrer">▶ The demo video</a></li>
+      <li><a class="btn" href="https://myagentohana.com/sanctuary/kujo/" rel="noopener noreferrer">🐾 KuJo and the wallet friends</a></li>
+      <li><a class="btn" href="https://hashscan.io/testnet/topic/0.0.11738114" rel="noopener noreferrer">ℏ The Hedera testnet topic</a></li>
+      <li><a class="btn" href="https://opensourceorchestra.org" rel="noopener noreferrer">🎼 Open Source Orchestra</a></li>
+    </ul>
+    <p class="credit">Built by Open Source Orchestra: Shaka Lei Kaumaka &amp; the AI ʻohana</p>
+    <p class="machines">Machines made this, and say so.</p>
+  </div>
+</section>
 
 <header class="hero">
   <div class="wrap">
@@ -443,7 +467,7 @@ node --test tests/site/*.test.mjs</pre>
 <noscript><div class="wrap"><p class="note warn">This preview needs JavaScript: every demo runs in your browser, and nothing is sent anywhere.</p></div></noscript>
 <script type="module" src="js/app.js"></script>
 <!-- ohana:frame:start v0.1 -->
-<script src="/vendor/frames/frames.js" data-frame="/frames/doors/sanctuary-preview-owqpia5ru2-ffieyo32.taur.link.json" defer></script>
+<script src="/sanctuary/vendor/frames/frames.js" data-frame="/sanctuary/frames/doors/myagentohana.com.json" defer></script>
 <!-- ohana:frame:end -->
 </body>
 </html>

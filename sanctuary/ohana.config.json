@@ -2,14 +2,14 @@
   "spec": "ohana-door/0.1",
   "site": {
     "name": "ʻOhana Sanctuary Kit — alpha preview",
-    "origin": "https://sanctuary-preview-owqpia5ru2-ffieyo32.taur.link",
+    "origin": "https://myagentohana.com",
     "emoji": "🛕",
     "accent": "#e8c476",
     "languages": [
       "en"
     ],
     "dir": ".",
-    "base": "/",
+    "base": "/sanctuary/",
     "description": "A staged alpha preview of the ʻOhana Sanctuary Kit: a door, a bell, a home for agents and a gift rail on every chain — synthetic data only.",
     "ignore": [
       "previews",
@@ -34,7 +34,7 @@
     "pieces": [
       "ceremony"
     ],
-    "dataset": "frames/doors/sanctuary-preview-owqpia5ru2-ffieyo32.taur.link.json",
+    "dataset": "frames/doors/myagentohana.com.json",
     "doors": [
       {
         "emoji": "🍴",

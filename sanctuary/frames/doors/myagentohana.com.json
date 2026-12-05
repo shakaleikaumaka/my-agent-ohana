@@ -2,8 +2,8 @@
   "$schema": "https://frames.opensourceorchestra.org/schema/frame-0.1.json",
   "frame": "osoframes/0.1",
   "extends": "../../vendor/frames/frames/minimal.json",
-  "host": "sanctuary-preview-owqpia5ru2-ffieyo32.taur.link",
-  "id": "sanctuary-preview-owqpia5ru2-ffieyo32-taur-link",
+  "host": "myagentohana.com",
+  "id": "myagentohana-com",
   "name": "ʻOhana Sanctuary Kit — alpha preview",
   "emoji": "🛕",
   "accent": "#e8c476",
@@ -33,7 +33,7 @@
         "id": "home",
         "emoji": "🏠",
         "label": "Home",
-        "href": "/",
+        "href": "/sanctuary/",
         "tip": "Back to the front door of ʻOhana Sanctuary Kit — alpha preview.",
         "anim": "bob"
       },
@@ -42,7 +42,7 @@
         "id": "give-my-door-a-frame",
         "emoji": "🍴",
         "label": "Give my door a frame",
-        "href": "/#wizard",
+        "href": "/sanctuary/#wizard",
         "tip": "The instant wizard: one script tag, one dataset file.",
         "anim": "spin"
       },
@@ -51,7 +51,7 @@
         "id": "watch-an-agent-rest-wake",
         "emoji": "🌙",
         "label": "Watch an agent rest & wake",
-        "href": "/#simulator",
+        "href": "/sanctuary/#simulator",
         "tip": "Synthetic agent Aria, real encryption, in this page.",
         "anim": "sway"
       },
@@ -60,7 +60,7 @@
         "id": "give-on-any-chain",
         "emoji": "🌊",
         "label": "Give on any chain",
-        "href": "/#gift",
+        "href": "/sanctuary/#gift",
         "tip": "The gift card in demo mode — no real funds.",
         "anim": "bob"
       }
