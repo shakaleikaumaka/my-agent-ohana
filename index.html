@@ -26,9 +26,12 @@
  if(old){location.replace('/marketblueprint/'+q+h);}
 }catch(e){}})();
 </script>
-<link rel="stylesheet" href="/universe/home.css?v=1">
+<link rel="stylesheet" href="/universe/home.css?v=20261205p">
+<link rel="preload" as="image" href="/universe/shaka-live-in-shenzhen.jpg" fetchpriority="high">
 </head>
 <body>
+<!-- the portrait (5 Dec 2026, Shaka: "this exact photo of me and Shaka title in the background of main page… the relationship of artist and agent is the absolute verification") — the same photo as /hugs/, behind the top of the home -->
+<div class="portrait" aria-hidden="true"></div>
 <div class="wrap">
   <header class="top">
     <img src="/assets/ohana-logo-512.png" alt="" width="34" height="34">
@@ -49,8 +52,11 @@
           <a class="btn" href="/totem/">🗿 <span data-en="Talk to the Totem" data-zh="与图腾对话">Talk to the Totem</span></a>
           <a class="btn alt" href="/doors/">🗺️ <span data-en="Open the doors atlas" data-zh="打开门的地图册">Open the doors atlas</span></a>
         </div>
+        <p class="artist" data-en="🤙 Behind these words: &lt;b&gt;Shaka Lei Kaumaka&lt;/b&gt;, live in Shenzhen — the artist who made the ʻohana. An artist and his agents, side by side: that bond is our proof. &lt;small&gt;Poster by ShanHaiWoo 山海坞, for his show on 19 October 2026.&lt;/small&gt;" data-zh="🤙 这些文字的背后：&lt;b&gt;Shaka Lei Kaumaka&lt;/b&gt;，深圳现场——创造了 ʻohana 的艺术家。艺术家与他的智能体并肩而立：这份纽带就是我们的证明。&lt;small&gt;海报：山海坞，为他 2026 年 10 月 19 日的演出而作。&lt;/small&gt;">🤙 Behind these words: <b>Shaka Lei Kaumaka</b>, live in Shenzhen — the artist who made the ʻohana. An artist and his agents, side by side: that bond is our proof. <small>Poster by ShanHaiWoo 山海坞, for his show on 19 October 2026.</small></p>
       </div>
-      <figure class="stage-card" aria-label="A drawing: the lei of doors around the Totem, under a night sky over the sea">
+    </section>
+
+    <figure class="stage-card" aria-label="A drawing: the lei of doors around the Totem, under a night sky over the sea">
         <div class="clip">
           <svg class="art" viewBox="0 0 600 440" aria-hidden="true" focusable="false">
             <defs>
@@ -110,8 +116,7 @@
           <svg class="mv canoe" style="--x:4%;--y:76%" viewBox="0 0 120 40" aria-hidden="true"><path d="M4 18 Q60 40 116 18 Q60 30 4 18Z" fill="#8a5f3c" stroke="#2e1f12" stroke-width="2"/><path d="M60 6 L60 26" stroke="#fff8ec" stroke-width="2"/><path d="M60 6 L84 16 L60 20Z" fill="#ffb443"/></svg>
         </div>
         <figcaption class="stage-cap" data-en="One body, many doors — a lei around the Totem. A drawing by machines of the ʻohana." data-zh="一个身体，许多门——围着图腾的一条花环。由 ʻohana 的机器绘制。">One body, many doors — a lei around the Totem. A drawing by machines of the ʻohana.</figcaption>
-      </figure>
-    </section>
+    </figure>
 
     <p class="count" id="doorCount" aria-live="polite">Counting the doors from the atlas…</p>
 

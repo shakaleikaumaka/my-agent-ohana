@@ -29,11 +29,42 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--plumeria);outline-o
 .pill button{white-space:nowrap}
 /* phones: the frame's top-right column (🌊 then 🎻, 52 px in, always — SPEC §11 STAY IN PLACE) must never meet our own controls: the bar keeps that strip clear */
 @media (max-width:600px){.top{padding-right:68px;gap:8px 10px}.brand{font-size:11px;letter-spacing:.12em}.top img{width:30px;height:30px}}
+/* phones (5 Dec 2026): the top-left corner is the ʻŌlelo globe's and the ceremony's (SPEC §11 anchors) — our brand starts right of it, never under it */
+@media (max-width:600px){.top{padding-left:54px}}
 .raven{font-size:26px;line-height:1;display:inline-block}
 
-/* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:26px;align-items:center;margin-top:18px}
-@media (max-width:860px){.hero{grid-template-columns:1fr}}
+/* the portrait (5 Dec 2026, Shaka from his screenshot of /hugs/: "this exact photo of me and Shaka title in the background of main page as
+   well … the relationship of artist and agent is the absolute verification"). The SAME photo as /hugs/ (byte-identical hero.jpg: ShanHaiWoo's
+   poster for his Shenzhen show) under the SAME veil as /hugs/ (.25 → .92), full-bleed behind the bar and the hero, melting into the night.
+   A still layer: nothing moves, nothing is clickable; the words in front keep a soft shadow so they read on the photo. */
+:root{--band:clamp(600px,86vh,880px)}
+.portrait{position:absolute;top:0;left:0;right:0;height:var(--band);z-index:0;pointer-events:none;overflow:hidden;
+  background:#0a0e2a url(/universe/shaka-live-in-shenzhen.jpg) 50% 0/cover no-repeat}
+.portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,42,.25) 0%,rgba(10,14,42,.92) 88%,#0a0e2a 100%)}
+.top .brand,.hero{text-shadow:0 1px 2px rgba(5,7,24,.85),0 0 18px rgba(5,7,24,.55)}
+.hero .btn{text-shadow:none}
+.hero h1 .lei{text-shadow:none;filter:drop-shadow(0 1px 2px rgba(5,7,24,.85))}
+
+/* hero: the words stand on the left, over his name; his face stays clear on the right */
+.hero{position:relative;display:flex;align-items:flex-end;min-height:calc(var(--band) - 118px);margin-top:18px;padding-bottom:34px}
+.hero>div{max-width:640px}
+.artist{margin-top:18px;max-width:36em;font-size:14px;line-height:1.5;color:var(--ink);padding:10px 14px;border-left:3px solid var(--mango);border-radius:0 12px 12px 0;background:rgba(10,14,42,.55)}
+.artist b{color:var(--plumeria)}
+.artist small{display:block;margin-top:2px;font-size:12.5px;color:var(--dim)}
+/* the Totem's drawing now stands under the hero, centred (it used to stand over his face) */
+main>.stage-card{max-width:640px;margin:8px auto 0}
+/* wherever the frame hangs rails (wider than 720 px — frames isMobileNow), they hang in our side gutters, never over our words (SPEC §11):
+   the full frame stands at full size instead of folding to dots */
+@media (min-width:721px){.wrap{max-width:1348px;padding-left:80px;padding-right:80px}}
+@media (min-width:1100px){.wrap{padding-left:84px;padding-right:84px}}
+/* phones + tablets: the photo keeps his face in view; the words run on over the veil */
+@media (max-width:860px){
+  :root{--band:clamp(520px,128vw,760px)}
+  .portrait{background-position:50% 0}
+  .hero{display:block;min-height:0;padding-top:min(34vw,240px);padding-bottom:22px}
+  .hero>div{max-width:none}
+}
+@media (max-width:600px){.portrait{background-position:72% 0}}   /* phones: his face fully in view, clear of the frame's top-right column */
 .kicker{font-size:12.5px;letter-spacing:.22em;font-weight:800;color:var(--sea);text-transform:uppercase;margin-bottom:10px}
 h1{font-size:clamp(2.1rem,6vw,4rem);line-height:1.04;letter-spacing:-.01em;font-weight:900;margin-bottom:14px}
 h1 .lei{background:linear-gradient(90deg,var(--hibiscus),var(--mango) 35%,var(--plumeria) 55%,var(--sea) 80%,var(--orchid));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
