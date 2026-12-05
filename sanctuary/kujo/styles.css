@@ -1,0 +1,155 @@
+/* KuJo 🦊🎸 — the door's styles
+   GPL-3.0-or-later · Built by Open Source Orchestra: Shaka Lei Kaumaka & the AI ʻohana
+   Mobile first (320 px). Warm paper light, warm charcoal dark. No floating pieces: nothing ever covers a word. */
+
+:root{
+  --paper:#FFF8EF; --ink:#2A1A12; --ink-soft:#5A4335; --line:#E8D6C2;
+  --fox:#E8712E; --fox-deep:#B94E17; --cream:#FFE9D2; --leaf:#2E7D6B;
+  --good:#2E7D6B; --bad:#B23A2E;
+  --card:#FFFFFF; --shadow:0 1px 2px rgba(42,26,18,.06),0 8px 24px rgba(42,26,18,.06);
+  --radius:18px; --maxw:720px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#1B1512; --ink:#F7EADB; --ink-soft:#C9B6A4; --line:#3A2C24;
+    --cream:#2A1E17; --card:#241B16;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--paper); color:var(--ink);
+  font:400 17px/1.6 ui-rounded,"Hiragino Maru Gothic ProN","Quicksand",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  -webkit-text-size-adjust:100%;
+  padding:0 0 4rem;
+}
+.wrap{max-width:var(--maxw); margin:0 auto; padding:0 20px}
+a{color:var(--fox-deep); text-underline-offset:3px}
+@media (prefers-color-scheme: dark){ a{color:#F0A16B} }
+
+/* ---------- head ---------- */
+.top{padding:22px 0 6px}
+.brand{display:flex; align-items:center; gap:10px; font-weight:700; font-size:19px; letter-spacing:.2px}
+.brand .jp{font-size:14px; font-weight:500; color:var(--ink-soft); letter-spacing:1px}
+.tagline{margin:6px 0 0; color:var(--ink-soft); font-size:15px}
+.tagline em{font-style:normal; color:var(--fox-deep)}
+@media (prefers-color-scheme: dark){ .tagline em{color:#F0A16B} }
+
+/* ---------- hero ---------- */
+.hero{display:grid; gap:14px; padding:18px 0 8px; text-align:center}
+.foxstage{
+  display:grid; place-items:center;
+  min-height:0; padding:4px 0 0;
+}
+/* the fox module mounts here; it sizes itself, never overlays the page */
+#fox{width:min(300px,72vw); margin:0 auto}
+h1{font-size:clamp(24px,6.4vw,32px); line-height:1.22; margin:2px 0 6px; letter-spacing:-.2px}
+.lede{margin:0 auto; max-width:44ch; color:var(--ink-soft); font-size:16.5px}
+.pledge{
+  margin:14px auto 0; max-width:46ch; font-size:14.5px; color:var(--ink-soft);
+  border-left:3px solid var(--fox); padding:8px 12px; text-align:left; background:var(--card); border-radius:0 12px 12px 0;
+}
+.pledge b{color:var(--ink)}
+
+/* ---------- buttons ---------- */
+.btn{
+  appearance:none; border:0; border-radius:999px; cursor:pointer;
+  font:inherit; font-weight:700; padding:14px 22px; min-height:52px;
+  background:var(--fox); color:#fff; box-shadow:var(--shadow);
+  transition:transform .12s ease, filter .12s ease;
+}
+.btn:hover{filter:brightness(1.04)}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible{outline:3px solid var(--leaf); outline-offset:3px}
+.btn.ghost{background:transparent; color:var(--ink); border:1.5px solid var(--line); box-shadow:none}
+.btn.ghost:focus-visible{outline-color:var(--fox)}
+.btn[disabled]{opacity:.55; cursor:default}
+.btnrow{display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-top:16px}
+
+/* ---------- progress ---------- */
+.dots{display:flex; gap:8px; justify-content:center; margin:10px 0 0; padding:0; list-style:none}
+.dots li{width:9px; height:9px; border-radius:50%; background:var(--line); transition:background .2s, transform .2s}
+.dots li.on{background:var(--fox); transform:scale(1.25)}
+.dots li.done{background:var(--leaf)}
+
+/* ---------- lessons ---------- */
+.lesson{display:none; padding:26px 0 0}
+.lesson.on{display:block}
+.nojs .lesson{display:block}
+.eyebrow{font-size:13px; letter-spacing:1.6px; text-transform:uppercase; color:var(--fox-deep); font-weight:700; margin:0 0 6px}
+@media (prefers-color-scheme: dark){ .eyebrow{color:#F0A16B} }
+h2{font-size:clamp(21px,5.2vw,26px); line-height:1.25; margin:0 0 12px; letter-spacing:-.2px}
+.lesson p{margin:0 0 14px}
+.says{
+  background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:16px 18px; margin:18px 0; box-shadow:var(--shadow);
+}
+.says .who{display:flex; align-items:center; gap:8px; font-size:13px; font-weight:700; letter-spacing:.6px; text-transform:uppercase; color:var(--fox-deep); margin-bottom:8px}
+@media (prefers-color-scheme: dark){ .says .who{color:#F0A16B} }
+.says p:last-child{margin-bottom:0}
+.says em{font-style:normal; background:var(--cream); border-radius:6px; padding:0 4px}
+ul.plain{margin:0 0 14px; padding-left:1.15em}
+ul.plain li{margin:0 0 8px}
+ol.plain{margin:0 0 14px; padding-left:1.3em}
+ol.plain li{margin:0 0 10px}
+kbd,code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.92em; background:var(--cream); border-radius:5px; padding:1px 5px}
+
+/* ---------- quiz ---------- */
+.quiz{border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; margin:20px 0 4px; background:var(--card)}
+.quiz .q{font-weight:700; margin:0 0 12px}
+.opts{display:grid; gap:10px}
+.opt{
+  text-align:left; font:inherit; padding:13px 15px; min-height:48px; border-radius:12px;
+  border:1.5px solid var(--line); background:transparent; color:var(--ink); cursor:pointer;
+}
+.opt:hover{border-color:var(--fox)}
+.opt:focus-visible{outline:3px solid var(--leaf); outline-offset:2px}
+.opt[aria-pressed="true"]{border-color:var(--fox); background:var(--cream)}
+.opt.right{border-color:var(--good); background:rgba(46,125,107,.12)}
+.opt.wrong{border-color:var(--bad); background:rgba(178,58,46,.10)}
+.note{margin:12px 0 0; font-size:15px; color:var(--ink-soft); min-height:1.4em}
+.note.ok{color:var(--good)}
+.note.no{color:var(--bad)}
+
+/* ---------- the scam test ---------- */
+.scam{margin:22px 0 0; padding:18px 0 0; border-top:1px dashed var(--line)}
+.popup{
+  border:1px solid var(--line); border-radius:16px; background:var(--card); box-shadow:var(--shadow);
+  padding:16px 16px 14px; max-width:420px; margin:14px auto 0;
+}
+.popup .bar{display:flex; align-items:center; gap:8px; font-size:13px; color:var(--ink-soft); margin-bottom:10px}
+.popup .bar .dot{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.popup p{margin:0 0 10px; font-size:15.5px}
+.popup input{
+  width:100%; font:inherit; padding:12px 13px; border-radius:10px; border:1.5px solid var(--line);
+  background:var(--paper); color:var(--ink);
+}
+.popup input:focus-visible{outline:3px solid var(--leaf); outline-offset:1px}
+.popup .btn{margin-top:10px; width:100%}
+.verdict{margin:14px 0 0; padding:14px 16px; border-radius:14px; background:var(--cream); display:none}
+.verdict.on{display:block}
+.verdict b{color:var(--fox-deep)}
+@media (prefers-color-scheme: dark){ .verdict b{color:#F0A16B} }
+
+/* ---------- tiers ---------- */
+.tiers{margin:34px 0 0; padding-top:26px; border-top:1px solid var(--line)}
+.tier{border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; margin:0 0 14px; background:var(--card)}
+.tier h3{margin:0 0 4px; font-size:18px}
+.tier .need{font-size:14px; color:var(--ink-soft); margin:0 0 10px}
+.tier .state{font-size:13px; font-weight:700; letter-spacing:.4px; text-transform:uppercase}
+.tier .state.built{color:var(--good)} .tier .state.wait{color:var(--fox-deep)}
+@media (prefers-color-scheme: dark){ .tier .state.wait{color:#F0A16B} }
+.addr{margin:10px 0 0; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:14px; word-break:break-all}
+.permcard{margin:14px 0 0; padding:14px 16px; border:1px solid var(--line); border-radius:14px; background:var(--cream); font-size:15.5px; display:none}
+.permcard.on{display:block}
+.permcard .small{display:block; margin-top:8px}
+.packrow{display:flex; gap:10px; flex-wrap:wrap; margin-top:12px}
+
+/* ---------- foot ---------- */
+.foot{margin:38px 0 0; padding-top:22px; border-top:1px solid var(--line); font-size:14px; color:var(--ink-soft)}
+.foot p{margin:0 0 10px}
+.foot .jp{letter-spacing:1px}
+.small{font-size:13px}
+.visually-hidden{position:absolute !important; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+@media (prefers-reduced-motion: reduce){ *{animation:none !important; transition:none !important} }

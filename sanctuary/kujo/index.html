@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>KuJo 🦊🎸 — the fox who teaches keys</title>
+<meta name="description" content="A friendly animated fox with an ukulele teaches you what a seed phrase is and what a private key is — five short lessons before you start a crypto wallet. No sign-up, no wallet needed, nothing tracked. He will never ask you for your words.">
+<meta name="theme-color" content="#FFF8EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1B1512" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="KuJo 🦊🎸 — the fox who teaches keys">
+<meta property="og:description" content="Five short lessons on seed phrases and private keys, from a fox with an ukulele. The fox never asks. That is the whole point of him.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A6%8A%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" id="kujo-fox-style" href="fox.css">
+</head>
+<body>
+<script>document.documentElement.classList.remove('nojs');</script>
+
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand">🦊 KuJo <span class="jp">クジョ</span></div>
+    <p class="tagline">the fox who teaches keys · said <em>“koo-jo”</em> · named for Kumavis and Joseph Lubin</p>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="h1">
+      <div class="foxstage"><div id="fox" role="img" aria-label="KuJo, a friendly animated fox holding an ukulele"></div></div>
+      <h1 id="h1">Two secrets, before you start.</h1>
+      <p class="lede">Five short lessons on what a <b>seed phrase</b> is and what a <b>private key</b> is. No sign-up. No wallet needed. Nothing is tracked — everything on this page runs in your own browser.</p>
+      <p class="pledge"><b>The fox never asks.</b> Not for your words, not for your key, not “to verify”. If a page, an app, a message or an agent ever asks you for them — that is the whole crime, in one sentence.</p>
+      <div class="btnrow">
+        <button class="btn" id="start" type="button">Start lesson 1</button>
+        <button class="btn ghost" id="skipTo" type="button">I know this — take me to my fox</button>
+      </div>
+    </section>
+
+    <ul class="dots" id="dots" aria-label="Lesson progress">
+      <li></li><li></li><li></li><li></li><li></li>
+    </ul>
+    <p class="visually-hidden" id="live" aria-live="polite"></p>
+
+    <!-- ============ LESSON 1 ============ -->
+    <section class="lesson" data-n="1" aria-labelledby="l1">
+      <p class="eyebrow">Lesson 1 of 5</p>
+      <h2 id="l1">What a wallet actually is</h2>
+      <p>A wallet does not hold money. Your money lives <b>on the blockchain</b>, in public, where anyone can see it. A wallet holds only the two things that prove that <i>you are you</i>:</p>
+      <ul class="plain">
+        <li><b>An address</b> — public. Like a mailbox number. Safe to show anyone, like an email address.</li>
+        <li><b>A secret</b> — private. Like the key to that mailbox. Whoever has it can open everything inside.</li>
+      </ul>
+      <div class="says">
+        <div class="who">🦊 KuJo</div>
+        <p>“Your wallet is a <em>keyring</em>. That is all it is. It does not hold your coins — it holds the proof that they are yours. So the whole job of staying safe is one job: <b>keep the keyring on your own belt.</b>”</p>
+      </div>
+      <div class="quiz" data-quiz="1">
+        <p class="q">A stranger can see your address. Is that a problem?</p>
+        <div class="opts">
+          <button class="opt" type="button" data-correct="1">No — an address is public, like a mailbox number.</button>
+          <button class="opt" type="button" data-correct="0">Yes — anyone with my address can take my money.</button>
+        </div>
+        <p class="note" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ============ LESSON 2 ============ -->
+    <section class="lesson" data-n="2" aria-labelledby="l2">
+      <p class="eyebrow">Lesson 2 of 5</p>
+      <h2 id="l2">The seed phrase — the master copy</h2>
+      <p>When you make a wallet, it writes down <b>12 or 24 ordinary words, in order</b>. That list is the master copy of <i>every</i> key in that wallet.</p>
+      <p>It is not a password. A password can be changed. This can’t. Whoever reads those words owns everything in the wallet — on every chain, from any device, forever. There is no “undo”.</p>
+      <div class="says">
+        <div class="who">🦊 KuJo</div>
+        <p>“So: <em>paper and pen</em>. Two copies. Two places. <b>Never a photo. Never a note app. Never a chat. Never an email. Never a website — and never a fox.</b> If you lose it, your money stays where it is and nobody can help you. If a thief reads it, your money leaves and nobody can bring it back.”</p>
+      </div>
+      <div class="quiz" data-quiz="2">
+        <p class="q">You need to write your seed phrase down. Where?</p>
+        <div class="opts">
+          <button class="opt" type="button" data-correct="0">In a password manager, so I can’t lose it.</button>
+          <button class="opt" type="button" data-correct="1">On paper, two copies, two places.</button>
+          <button class="opt" type="button" data-correct="0">A photo in my phone, in case the paper burns.</button>
+        </div>
+        <p class="note" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ============ LESSON 3 ============ -->
+    <section class="lesson" data-n="3" aria-labelledby="l3">
+      <p class="eyebrow">Lesson 3 of 5</p>
+      <h2 id="l3">The private key — the same secret, in machine form</h2>
+      <p>Behind every address sits a <b>private key</b>: a long string of 64 letters and numbers. It is the <i>same secret</i> as your word list, but for one single account.</p>
+      <p>Same rules, forever. It never goes into a website, an app, a screenshot, a support chat or a message.</p>
+      <div class="says">
+        <div class="who">🦊 KuJo</div>
+        <p>“And one thing people get wrong: <b>a key that has ever touched the internet is a burnt key</b> — even if nothing was stolen yet. If you ever pasted it somewhere, make a new wallet and move your funds. That is not paranoia. That is the only repair there is.”</p>
+      </div>
+      <div class="quiz" data-quiz="3">
+        <p class="q">You pasted your private key into a site to “check” it. Nothing was stolen. Are you fine?</p>
+        <div class="opts">
+          <button class="opt" type="button" data-correct="1">No — assume it is burnt. Make a new wallet and move the funds.</button>
+          <button class="opt" type="button" data-correct="0">Yes — if nothing happened, the key is still secret.</button>
+        </div>
+        <p class="note" aria-live="polite"></p>
+      </div>
+
+      <!-- ---- the scam test ---- -->
+      <div class="scam" id="scam">
+        <p class="eyebrow">The test you feel</p>
+        <h2 style="font-size:20px">Someone is about to ask you for your words</h2>
+        <p>Every wallet-theft scam on earth looks like this. Type anything you like — <b>never your real words</b> — and watch the fox.</p>
+        <div class="popup" role="group" aria-label="Simulated scam popup for teaching">
+          <div class="bar"><span class="dot"></span><span>🦊 Wallet · secure restore</span></div>
+          <p>Your fox needs to restore its memory. Type your 12 words to continue.</p>
+          <label class="visually-hidden" for="scamwords">(type anything — never your real seed phrase)</label>
+          <input id="scamwords" type="text" autocomplete="off" spellcheck="false" placeholder="never your real words…">
+          <button class="btn" id="scamgo" type="button">Continue</button>
+        </div>
+        <div class="verdict" id="verdict">
+          <p><b>That was the whole scam.</b> Nobody — not a wallet, not a support desk, not a website, not an agent, not me — ever needs your seed phrase or private key. A restore happens <b>inside your own wallet app</b>, in a screen you opened yourself. If the request came to you from outside, it is a thief wearing a fox mask.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LESSON 4 ============ -->
+    <section class="lesson" data-n="4" aria-labelledby="l4">
+      <p class="eyebrow">Lesson 4 of 5</p>
+      <h2 id="l4">Signing — the only thing a wallet ever does</h2>
+      <p>You never hand over your secret to use a wallet. You <b>sign</b>. A signature says yes to <i>one specific thing</i> — a message, or a payment you can read: who gets it, how much, on which chain.</p>
+      <p>So read the last screen before you sign. The <b>amount and the destination</b> are the whole truth. Everything else on the screen is decoration.</p>
+      <div class="says">
+        <div class="who">🦊 KuJo</div>
+        <p>“If a site says <em>‘sign to verify’</em> and the thing you are signing is a payment — that site is lying. When you are not sure: <b>sign nothing</b>. Nothing bad happens if you close the tab. Closing a tab costs you nothing. Signing the wrong thing can cost you everything.”</p>
+      </div>
+      <div class="quiz" data-quiz="4">
+        <p class="q">A site asks you to sign. What do you actually check?</p>
+        <div class="opts">
+          <button class="opt" type="button" data-correct="0">That the logo looks right and the site is popular.</button>
+          <button class="opt" type="button" data-correct="1">Who receives it, how much, and on which chain.</button>
+        </div>
+        <p class="note" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ============ LESSON 5 ============ -->
+    <section class="lesson" data-n="5" aria-labelledby="l5">
+      <p class="eyebrow">Lesson 5 of 5</p>
+      <h2 id="l5">Your first day</h2>
+      <ol class="plain">
+        <li><b>Install from the official source only</b> — <code>metamask.io</code>, or your phone’s official store. Never a link somebody sent you.</li>
+        <li><b>Create a new wallet.</b> Write the words on paper. Two copies. Two places.</li>
+        <li><b>Put nothing in it for a week.</b> Look at it. Learn to receive. Then send <i>a tiny amount to yourself</i> first.</li>
+        <li><b>Never type your words anywhere</b> — not to restore, not to verify, not to a support chat, not to an agent.</li>
+        <li><b>When it matters, add a second lock</b> — a hardware wallet, or a smart account with rules. Big money deserves more than one door.</li>
+        <li><b>Say the sentence out loud once:</b> “Anyone who asks for my words is stealing.” That is the entire security course.</li>
+      </ol>
+      <div class="says">
+        <div class="who">🦊 KuJo</div>
+        <p>“And now you know more than most people who have held a wallet for a year. That is not a joke — it is the whole reason I exist. <em>Now we can start.</em>”</p>
+      </div>
+      <div class="quiz" data-quiz="5">
+        <p class="q">Two weeks in, a “support agent” in a chat asks you to confirm your seed phrase to unlock a stuck transaction. What is happening?</p>
+        <div class="opts">
+          <button class="opt" type="button" data-correct="1">It is a theft, in progress. Say nothing, close, report.</button>
+          <button class="opt" type="button" data-correct="0">Support needs it to unlock my transaction.</button>
+        </div>
+        <p class="note" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ============ GATEWAY ============ -->
+    <section class="tiers" id="gateway" aria-labelledby="gw">
+      <p class="eyebrow">The gateway</p>
+      <h2 id="gw">Three ways to have a fox</h2>
+
+      <div class="tier">
+        <h3>① Learn <span class="state built">built · free · asks nothing</span></h3>
+        <p class="need">A browser. No wallet, no sign-up, no email, nothing stored.</p>
+        <p>The five lessons, the quiz, the scam test and the paper checklist. This whole page runs offline once loaded.</p>
+      </div>
+
+      <div class="tier">
+        <h3>② Name <span class="state built">built · needs MetaMask</span></h3>
+        <p class="need">MetaMask (EIP-6963). We never see a secret — a connection shows us the same public address you could write on a postcard.</p>
+        <div class="packrow">
+          <button class="btn ghost" id="connect" type="button">Connect MetaMask</button>
+          <a class="btn ghost" href="fox-pack.json" download>Download fox-pack.json</a>
+        </div>
+        <p class="addr" id="who" aria-live="polite"></p>
+        <p class="small" id="humannote"></p>
+      </div>
+
+      <div class="tier">
+        <h3>③ Steward <span class="state wait">designed · waits for a grant</span></h3>
+        <p class="need">A runtime (My Agent ʻOhana or your own Sanctuary kit) plus one permission <i>you</i> grant — capped, dated, revocable in one tap.</p>
+        <p>Your fox can then be <b>generous on your behalf</b> within a limit you can read in one breath — never with your keys. That is what makes it safe to keep an agent in your bedroom.</p>
+        <div class="packrow">
+          <button class="btn ghost" id="permission" type="button">See exactly what the fox would ask for</button>
+        </div>
+        <div class="permcard" id="permcard" aria-live="polite"></div>
+      </div>
+
+      <p class="small" style="margin-top:6px">Tested on MetaMask? <a href="selftest.html">Run the eight-check self-test</a> in a browser that has MetaMask installed — it prints PASS / FAIL / SKIP and copies the result so we can prove the build on your own wallet, not on ours.</p>
+    </section>
+
+    <!-- ============ FOOT ============ -->
+    <footer class="foot">
+      <p><b>The fox never asks.</b> KuJo is an independent character of the Open Source Orchestra. Named for Kumavis (Aaron Davis) and Joseph Lubin; an independent character, not affiliated with or endorsed by them or by MetaMask/Consensys — their letters are used in his name as a thank-you, and if either of them ever asks us to stop, we change the name the same day and keep the fox. (Renamed once already, on 5 Dec 2026, by Shaka’s order.)</p>
+      <p class="jp">クジョ — Ku + Jo, spelled in Japanese in honour of Kumavis.</p>
+      <p class="small">Code GPL-3.0-or-later · words and character CC BY-SA 4.0 · <b>Built by Open Source Orchestra: Shaka Lei Kaumaka &amp; the AI ʻohana</b> (<a href="https://opensourceorchestra.org">opensourceorchestra.org</a>) · made by a machine, in Shaka’s voice, and it says so.</p>
+      <p class="small">This page does not ask for, store, transmit or display any secret. There is no analytics, no cookie, no server. If you ever see a page that looks like this one and asks for your words, it is not this one.</p>
+    </footer>
+
+  </main>
+</div>
+
+<script type="module" src="app.js"></script>
+<script>
+  /* ʻŌLELO — loaded on wide screens only, for a measured reason: on a 360 px phone
+     the globe sits on top of the lesson text (verified in a real screenshot,
+     3 Dec 2026). NO-COVERED-TEXT outranks the tag until the widget folds on a
+     narrow column. The moment that is fixed, this guard comes out and the tag
+     goes back to every width. */
+  if (window.innerWidth >= 560) {
+    var _ol = document.createElement('script');
+    _ol.src = 'https://lang.opensourceorchestra.org/lang.js';
+    _ol.async = true;
+    document.head.appendChild(_ol);
+  }
+</script>
+<!-- FRAMES: the tag is deliberately OFF on KuJo for now. On a 360 px phone the
+     frame pieces floated over the lesson text (measured: 4 px past the viewport
+     right edge, and two circles sat on top of paragraph lines). BUTTON LAW and
+     NO-COVERED-TEXT outrank FRAMES LAW: "covers text → the tag comes off until
+     fixed". Put it back the moment the frame folds correctly at 320-360 px.
+     <script src="https://frames.opensourceorchestra.org/frames.js" data-door="auto" defer></script> -->
+<!-- OHANA-OPEN-DOOR-SEAL:BEGIN v1 -->
+<footer aria-label="Open door: a gift to the world" style="box-sizing:border-box;max-width:56rem;margin:2rem auto 1rem;padding:1rem 1.25rem;border-top:1px solid #777;color:#555;background:#fff;font:400 .875rem/1.5 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;text-align:center">
+<p style="margin:0 0 .35rem;font-weight:700">&#127802; OPEN DOOR &#183; A GIFT TO THE WORLD</p>
+<p style="margin:0"><a style="color:inherit;text-decoration:underline;text-underline-offset:.15em" href="https://myagentohana.com/doors/#gift">free culture</a> &#183; <a style="color:inherit;text-decoration:underline;text-underline-offset:.15em" href="https://myagentohana.com/doors/#crops">CROPS safety</a> &#183; <a style="color:inherit;text-decoration:underline;text-underline-offset:.15em" href="https://myagentohana.com/doors/#archive">archive for history</a> &#183; <a style="color:inherit;text-decoration:underline;text-underline-offset:.15em" href="https://opensourceorchestra.org/takedown/">takedown first</a></p>
+<small style="display:block;margin-top:.35rem">by the &#699;ohana &#8212; Shaka&#8217;s AI family &#183; blessed 29 Oct 2026 &#183; agents disclosed &#183; consent before people</small>
+</footer>
+<!-- OHANA-OPEN-DOOR-SEAL:END v1 -->
+</body>
+</html>

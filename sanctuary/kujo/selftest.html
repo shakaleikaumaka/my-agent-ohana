@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KuJo · MetaMask self-test</title>
+<style>
+  :root{--paper:#FFF8EF;--ink:#2A1A12;--soft:#5A4335;--line:#E8D6C2;--fox:#E8712E;--good:#2E7D6B;--bad:#B23A2E;--wait:#B0782A;--card:#fff}
+  @media (prefers-color-scheme: dark){:root{--paper:#1B1512;--ink:#F7EADB;--soft:#C9B6A4;--line:#3A2C24;--card:#241B16}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.6 ui-rounded,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;padding:24px 18px 60px}
+  .wrap{max-width:760px;margin:0 auto}
+  h1{font-size:24px;margin:0 0 6px}
+  p.lede{color:var(--soft);margin:0 0 20px}
+  .btn{appearance:none;border:0;border-radius:999px;background:var(--fox);color:#fff;font:inherit;font-weight:700;padding:13px 20px;min-height:48px;cursor:pointer}
+  .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+  .btn:focus-visible{outline:3px solid var(--good);outline-offset:3px}
+  .row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 22px}
+  ol{padding-left:1.2em;margin:0}
+  li{margin:0 0 12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);list-style:none}
+  .name{font-weight:700}
+  .st{font-size:12px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:2px 8px;border-radius:999px;border:1px solid currentColor;margin-right:8px}
+  .pass{color:var(--good)}.fail{color:var(--bad)}.skip{color:var(--wait)}.run{color:var(--soft)}
+  .detail{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;color:var(--soft);word-break:break-all;margin-top:6px;white-space:pre-wrap}
+  pre{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;overflow:auto;font-size:12.5px;max-height:340px}
+  small{color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>🦊 KuJo · MetaMask self-test</h1>
+  <p class="lede">Eight checks, run in <b>your</b> browser against <b>your</b> MetaMask. Nothing is sent anywhere — the results stay on this page until you copy them. No transaction, no approval, no permission. The only signature is a harmless fixed sentence, and this page says so before you are asked.</p>
+
+  <div class="row">
+    <button class="btn" id="go" type="button">Run the eight checks</button>
+    <button class="btn ghost" id="copy" type="button" disabled>Copy results</button>
+  </div>
+
+  <ol id="checks">
+    <li data-k="1"><span class="st run">wait</span><span class="name">EIP-6963 — who announces itself</span><div class="detail">not run</div></li>
+    <li data-k="2"><span class="st run">wait</span><span class="name">Choose the MetaMask provider</span><div class="detail">not run</div></li>
+    <li data-k="3"><span class="st run">wait</span><span class="name">Chain + block (is the RPC alive)</span><div class="detail">not run</div></li>
+    <li data-k="4"><span class="st run">wait</span><span class="name">Connect — public address only</span><div class="detail">not run</div></li>
+    <li data-k="5"><span class="st run">wait</span><span class="name">Balance reads</span><div class="detail">not run</div></li>
+    <li data-k="6"><span class="st run">wait</span><span class="name">A signature that moves nothing</span><div class="detail">not run</div></li>
+    <li data-k="7"><span class="st run">wait</span><span class="name">Advanced Permissions capability (ERC-7715)</span><div class="detail">not run</div></li>
+    <li data-k="8"><span class="st run">wait</span><span class="name">ENS — does osoartist.eth resolve through the chain</span><div class="detail">not run</div></li>
+  </ol>
+
+  <p><small>The signing sentence is exactly: <code>KuJo self-test — this signature moves nothing and proves only that this wallet can sign.</code></small></p>
+  <h2 style="font-size:17px;margin:26px 0 8px">Results (copy this back to us)</h2>
+  <pre id="out">—</pre>
+</div>
+
+<script>
+(() => {
+  'use strict';
+  const out = document.getElementById('out');
+  const results = {};
+  const setRow = (k, status, detail) => {
+    const li = document.querySelector('li[data-k="' + k + '"]');
+    if (!li) return;
+    const st = li.querySelector('.st');
+    st.className = 'st ' + status;
+    st.textContent = status;
+    li.querySelector('.detail').textContent = detail;
+  };
+  const record = (k, status, detail, extra) => {
+    setRow(k, status, detail);
+    results['check' + k] = Object.assign({ status: status, detail: detail }, extra || {});
+    out.textContent = JSON.stringify(results, null, 2);
+  };
+
+  // --- EIP-6963 discovery: collect announcements for 600 ms ---
+  const announced = [];
+  window.addEventListener('eip6963:announceProvider', (ev) => {
+    const d = ev.detail;
+    if (d && d.info) announced.push({ name: d.info.name, rdns: d.info.rdns, uuid: d.info.uuid, icon: !!(d.info.icon), provider: d.provider });
+  });
+  window.dispatchEvent(new Event('eip6963:requestProvider'));
+
+  const pick = () => {
+    for (const p of announced) {
+      if ((p.rdns || '').toLowerCase().includes('metamask') || (p.name || '').toLowerCase().includes('metamask')) return p;
+    }
+    return null;
+  };
+  const legacy = () => {
+    const e = window.ethereum;
+    if (!e) return null;
+    if (Array.isArray(e.providers) && e.providers.length) return e.providers.find((x) => x.isMetaMask) || e.providers[0];
+    return e;
+  };
+
+  // ENS constants: namehash('osoartist.eth') computed offline (same hash function ENS uses).
+  const ENS_REGISTRY = '0x00000000000C2E074eC69A0dFb2997BA6C7d2e1e';
+  const NAMEHASH_OSOARTIST = '0xd94858b772e6f7f41e3dbb7c5f13c86ad31d77c051aa58cf1a27b3f5161e7905';
+
+  document.getElementById('go').addEventListener('click', async () => {
+    document.getElementById('go').disabled = true;
+    try {
+      // 1 — EIP-6963
+      await new Promise((r) => setTimeout(r, 700));
+      if (announced.length) {
+        record(1, 'pass', announced.map((p) => p.name + ' (' + p.rdns + ')').join(' · '), { providers: announced.map(({ provider, ...rest }) => rest) });
+      } else {
+        record(1, 'skip', 'No EIP-6963 announcement in this browser (older MetaMask, or a wallet that only injects window.ethereum). The fallback below still works.');
+      }
+
+      // 2 — choose provider
+      const mm = pick();
+      const eth = mm ? mm.provider : legacy();
+      if (eth) {
+        record(2, 'pass', (mm ? 'MetaMask via EIP-6963: ' + mm.name + ' / ' + mm.rdns : 'window.ethereum fallback (isMetaMask=' + !!eth.isMetaMask + ')'));
+      } else {
+        record(2, 'fail', 'No wallet in this browser. On a phone, open this page inside MetaMask’s own browser.');
+        return;
+      }
+
+      // 3 — chain + block
+      try {
+        const chainHex = await eth.request({ method: 'eth_chainId' });
+        const blockHex = await eth.request({ method: 'eth_blockNumber' });
+        record(3, 'pass', 'chainId ' + parseInt(chainHex, 16) + ' (' + chainHex + ') · block ' + parseInt(blockHex, 16), { chainId: parseInt(chainHex, 16) });
+      } catch (e) { record(3, 'fail', String(e && e.message || e)); }
+
+      // 4 — connect
+      let addr = null;
+      try {
+        const accts = await eth.request({ method: 'eth_requestAccounts' });
+        addr = accts && accts[0];
+        record(4, addr ? 'pass' : 'fail', addr ? addr : 'no account returned', addr ? { address: addr } : {});
+      } catch (e) { record(4, 'fail', 'request rejected or failed: ' + String(e && e.message || e)); }
+
+      // 5 — balance
+      if (addr) {
+        try {
+          const bal = await eth.request({ method: 'eth_getBalance', params: [addr, 'latest'] });
+          const wei = BigInt(bal);
+          record(5, 'pass', (Number(wei) / 1e18).toFixed(6) + ' native (balance read works)', { wei: bal });
+        } catch (e) { record(5, 'fail', String(e && e.message || e)); }
+      } else { record(5, 'skip', 'no account connected'); }
+
+      // 6 — personal_sign (harmless, fixed sentence)
+      if (addr) {
+        const msg = 'KuJo self-test — this signature moves nothing and proves only that this wallet can sign.';
+        try {
+          const hex = '0x' + Array.from(new TextEncoder().encode(msg)).map((b) => b.toString(16).padStart(2, '0')).join('');
+          const sig = await eth.request({ method: 'personal_sign', params: [hex, addr] });
+          record(6, 'pass', 'signed (' + String(sig).length + ' chars) — signature produced, not verified in-page; that needs the recovery step', { signature: String(sig).slice(0, 140) + '…' });
+        } catch (e) { record(6, 'skip', 'declined or unsupported: ' + String(e && e.message || e)); }
+      } else { record(6, 'skip', 'no account connected'); }
+
+      // 7 — Advanced Permissions capability
+      try {
+        const caps = await eth.request({ method: 'wallet_getCapabilities', params: [addr] });
+        record(7, 'pass', 'wallet_getCapabilities answered: ' + JSON.stringify(caps).slice(0, 600), { capabilities: caps });
+      } catch (e) {
+        record(7, 'skip', 'wallet_getCapabilities not answered (' + String(e && e.message || e).slice(0, 120) + '). ERC-7715 wallet_requestExecutionPermissions needs MetaMask >= v13.23.0 and a smart account; we did NOT call it here — a permission request should never be fired by a test page.');
+      }
+
+      // 8 — ENS through the chain (namehash computed offline, so no keccak in the page)
+      const tryCall = async (provider) => {
+        const resolver = await provider.request({
+          method: 'eth_call',
+          params: [{ to: ENS_REGISTRY, data: '0x0178b8bf' + NAMEHASH_OSOARTIST.slice(2) }, 'latest'],
+        });
+        const resolverAddr = '0x' + String(resolver).slice(-40);
+        if (/^0x0{40}$/i.test(resolverAddr)) return { resolver: null };
+        const addrCall = await provider.request({
+          method: 'eth_call',
+          params: [{ to: resolverAddr, data: '0x3b3b57de' + NAMEHASH_OSOARTIST.slice(2) }, 'latest'],
+        });
+        const resolved = '0x' + String(addrCall).slice(-40);
+        return { resolver: resolverAddr, address: /^0x0{40}$/i.test(resolved) ? null : resolved };
+      };
+      try {
+        const r = await tryCall(eth);
+        record(8, r.address ? 'pass' : (r.resolver ? 'skip' : 'fail'),
+          r.address ? 'osoartist.eth → ' + r.address : (r.resolver ? 'resolver found (' + r.resolver + ') but no address record on this chain' : 'no resolver on this chain (wrong network, or ENS lives on mainnet only)'),
+          r);
+      } catch (e) {
+        record(8, 'fail', 'call failed: ' + String(e && e.message || e));
+      }
+    } finally {
+      document.getElementById('go').disabled = false;
+      document.getElementById('copy').disabled = false;
+      results.meta = { ua: navigator.userAgent, at: new Date().toISOString(), page: location.href };
+      out.textContent = JSON.stringify(results, null, 2);
+    }
+  });
+
+  document.getElementById('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(out.textContent); document.getElementById('copy').textContent = 'Copied ✓'; }
+    catch (_) { document.getElementById('copy').textContent = 'Select the text below and copy'; }
+  });
+})();
+</script>
+</body>
+</html>
