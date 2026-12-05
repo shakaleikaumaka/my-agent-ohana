@@ -73,22 +73,6 @@
       .catch(function () { ATLAS_ERR = true; paintAtlas(); });
   } catch (_) { ATLAS_ERR = true; paintAtlas(); }
 
-  /* ---- the Market: "opening". Lane `market` is building /market/ this very week; whichever folder lands first, this tile
-     never points at a 404: it starts at the blueprint and upgrades itself to /market/ once that door answers (same-origin HEAD). ---- */
-  (function () {
-    var t = document.getElementById('marketDoor'), ln = document.getElementById('marketLine'); if (!t || !ln) return;
-    try {
-      fetch('/market/', { method: 'HEAD', cache: 'no-store' }).then(function (r) {
-        if (!r.ok) return;
-        t.href = '/market/'; t.setAttribute('data-atlas', 'https://myagentohana.com/market/');
-        ln.setAttribute('data-en', 'Hire with a gift. The ʻohana’s market is open — this door leads straight to it; the blueprint it grew from keeps its own tile below.');
-        ln.setAttribute('data-zh', '以一份礼物雇用。ʻohana 的市集已开张——这扇门直通那里；它生长所依的蓝图在下方保留自己的牌子。');
-        ln.innerHTML = ln.getAttribute('data-' + LANG);
-        paintAtlas();
-      }).catch(function () {});
-    } catch (_) {}
-  })();
-
   /* ---- one tap → the door, with feedback at once ---- */
   document.addEventListener('click', function (ev) {
     var a = ev.target && ev.target.closest ? ev.target.closest('a.door, a.btn, .door a.main') : null;

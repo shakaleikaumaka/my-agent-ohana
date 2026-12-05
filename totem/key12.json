@@ -2,15 +2,8 @@
   "title": "Talk to the Totem — public Key-12 faces",
   "source": "the ʻohana totem pack, 17 November 2026",
   "footer": "🧠 thinking with Grok · built with Cursor",
-  "excluded": [
-    "PIT boy",
-    "Private JAI",
-    "JAI Council",
-    "Scribe",
-    "Streamy",
-    "Podfather",
-    "Spector client reports"
-  ],
+  "excluded": [],
+  "excluded_note": "Some desks are held back on purpose — private things stay private.",
   "faces": [
     {
       "id": "shaka-twin",
