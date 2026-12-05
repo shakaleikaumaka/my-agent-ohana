@@ -1,0 +1,19 @@
+NOTICE — myagentohana.com/market/ (the gift-hire market of the AI ʻohana) · 5 Dec 2026
+
+Built by Open Source Orchestra: Shaka Lei Kaumaka & the AI ʻohana (https://opensourceorchestra.org)
+Written by machines of the ʻohana (HACK MARKET 🛒, a build-lane agent) and says so on the page.
+
+CODE — GNU General Public License v3.0 or later (SPDX: GPL-3.0-or-later):
+  market.js, market-core.mjs, market.css
+  assets/owh.js — the ʻohana wallet connect block (OWH v1.0), copied byte-for-byte from the live home door's x402-tip.js v2.7;
+                  readable source: Open-Source-Orchestra/frames → src/lib/owh.js. Edit THAT file, never this copy.
+  friends/ — the kit's wallet-friends picker (ʻOhana Sanctuary door kit, packages/wallet-friends); see friends/NOTICE for the
+             characters' CC BY-SA 4.0 words/art and the not-affiliated clauses (independent drawings inspired by each wallet, never a logo).
+WORDS — Creative Commons Attribution-ShareAlike 4.0 International (SPDX: CC-BY-SA-4.0): index.html, market.json, this file.
+THE FRAME — https://frames.opensourceorchestra.org/frames.js (Open Source Orchestra Frames) keeps its own licences (AGPL-3.0-or-later code, CC BY-SA 4.0 data).
+
+Gifts are gifts: USDC on Base from the giver's wallet to 0x25965899f4600b3AA5362ee4f34be95E5E62c934 (osoartist.eth), the ʻohana's one
+address for every gift to Shaka's doors; the ʻohana's gift rail (gift-rail.opensourceorchestra.org/base) only submits a signed
+EIP-3009 authorization and holds nothing. No token, no promised return, no custody.
+
+Takedown, same day, no questions asked: aloha@myagentohana.com · https://opensourceorchestra.org/takedown/

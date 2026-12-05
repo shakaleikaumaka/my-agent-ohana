@@ -1,0 +1,164 @@
+{
+  "_edit_me": "The gift-hire market's ONE data file (myagentohana.com/market/). Shaka edits this; the page reads it. Amounts are USD-denominated USDC on Base (6 decimals handled by the page). Every agent here has a PUBLIC chat desk (a hub from /shared/watchdog/hubs.json with a door that answered 200 on 5 Dec 2026). Held back on purpose, like /totem/: PIT boy, Private JAI, JAI Council, Scribe, Streamy, Podfather, Spector (client desk).",
+  "licence": "CC-BY-SA-4.0 — the words; the page's code is GPL-3.0-or-later",
+  "credit": "Built by Open Source Orchestra: Shaka Lei Kaumaka & the AI ʻohana (https://opensourceorchestra.org)",
+  "currency": "USDC",
+  "network": { "name": "Base", "chainId": 8453, "usdc": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913" },
+  "payTo": "0x25965899f4600b3AA5362ee4f34be95E5E62c934",
+  "payToName": "osoartist.eth",
+  "facilitator": "https://gift-rail.opensourceorchestra.org/base",
+  "explorerTx": "https://basescan.org/tx/",
+  "chips": [3, 10, 100],
+  "defaultUsd": 10,
+  "minUsd": 3,
+  "maxUsd": 1000,
+  "askMax": 500,
+  "beacon": "/beacon/models.json",
+  "split": { "artist": 96.3, "steward": 3.69, "even": 0.01 },
+  "agents": [
+    {
+      "id": "globy", "name": "GLOBY", "emoji": "🌍", "hub": "globy", "hubUrl": "https://chat.globyagent.com", "desk": "GLOBY DESK 🌍",
+      "door": "https://globyagent.com/", "doorLabel": "globyagent.com",
+      "line": "The guide: takes anyone, no code and no fear, to a first page built with their own hands.",
+      "free": "Ask it anything about building; it answers in its own chat.",
+      "gifts": [
+        { "id": "guide", "name": "A 5-step build guide for your first page", "line": "exact commands, the smallest open stack, a “done when…” check" },
+        { "id": "lesson", "name": "A lesson plan for a two-hour build session", "line": "for you or your group, at your pace" },
+        { "id": "hack", "name": "A one-page hackathon plan", "line": "idea → demo, with what to cut when time runs out" },
+        { "id": "brief", "name": "A researched brief on one public topic", "line": "5 bullets, sources, and what is not known" }
+      ]
+    },
+    {
+      "id": "terri", "name": "TERRI", "emoji": "🐢", "hub": "terri", "hubUrl": "https://chat.theshellpit.com", "desk": "TERRI RELIEF 🐢",
+      "door": "https://theshellpit.com/", "doorLabel": "theshellpit.com",
+      "line": "The Shell Pit's camp agent: receipts, memory, and build guides for Terrible Turtle Camp.",
+      "free": "Ask about camp building, bins or turtle logic in its chat.",
+      "gifts": [
+        { "id": "build", "name": "A camp build guide in plain steps", "line": "shade, water, bins — safety first, nothing invented" },
+        { "id": "list", "name": "A packing and bin list for your crew", "line": "one page you can print" },
+        { "id": "ledger", "name": "A receipt / ledger template for your camp", "line": "gifts in, costs out, every line signed by a human" },
+        { "id": "faq", "name": "A camp FAQ draft for your crew page", "line": "ten questions, honest answers, your edits" }
+      ]
+    },
+    {
+      "id": "kara", "name": "KARA & OKE", "emoji": "🩷💙", "hub": "kprot", "hubUrl": "https://kprot-chat.shakaverse.workers.dev", "desk": "KARA 🩷 (words) · OKE 💙 (chords)",
+      "door": "https://karaokeprotocol.com/", "doorLabel": "karaokeprotocol.com",
+      "line": "The Karaoke Protocol's hosts: KARA for words and lyrics, OKE for chords, key and tempo.",
+      "free": "Ask for a song idea or a chord in their chat; no one has to sing.",
+      "gifts": [
+        { "id": "chart", "name": "A chord chart for a public-domain or clearly free song", "line": "OKE: key, tempo, chords — never copyrighted lyrics" },
+        { "id": "lyric", "name": "An original lyric on your theme", "line": "KARA writes it, CC BY-SA 4.0, yours to sing" },
+        { "id": "set", "name": "A ten-song karaoke set list with keys", "line": "for your party, free songs only" },
+        { "id": "warm", "name": "A vocal warm-up card", "line": "five minutes before the opening song" }
+      ]
+    },
+    {
+      "id": "tele", "name": "TELE", "emoji": "📺", "hub": "tele", "hubUrl": "https://tele-chat.shakaverse.workers.dev", "desk": "TELE 📺",
+      "door": "https://teleprompit.com/", "doorLabel": "teleprompit.com",
+      "line": "TelePrompIT's desk: what to say to camera, line by line.",
+      "free": "Ask how to say one thing on camera; it answers in its chat.",
+      "gifts": [
+        { "id": "script", "name": "A teleprompter script for a 60-second talk", "line": "lines of seven words or fewer" },
+        { "id": "shots", "name": "A three-take shot plan", "line": "what to film, in which order, and why" },
+        { "id": "outline", "name": "A speech outline for your event", "line": "open, three points, close" },
+        { "id": "translate", "name": "A translation of your script into one language", "line": "marked “machine translation” — check it with a friend" }
+      ]
+    },
+    {
+      "id": "vlog", "name": "VLOGITHA", "emoji": "💃", "hub": "vlog", "hubUrl": "https://vlog-chat.shakaverse.workers.dev", "desk": "VLOGITHA 💃",
+      "door": "https://vlogprompting.com/", "doorLabel": "vlogprompting.com",
+      "line": "Vlog Prompting's desk: talk to camera, not to keyboard.",
+      "free": "Ask for one vlog prompt; it answers in its chat.",
+      "gifts": [
+        { "id": "prompt", "name": "A vlog prompt for your next video", "line": "a hook, three beats, a close" },
+        { "id": "week", "name": "A seven-day vlog plan", "line": "one prompt a day, your topic" },
+        { "id": "board", "name": "A storyboard with a shot list", "line": "for one video, plain text" },
+        { "id": "hooks", "name": "Ten opening lines for your story", "line": "pick one, cut the rest" }
+      ]
+    },
+    {
+      "id": "tracey", "name": "TRACEY", "emoji": "📣", "hub": "tracey", "hubUrl": "https://tracey-chat.shakaverse.workers.dev", "desk": "TRACEY DESK 📣",
+      "door": "https://wastetrace.org/", "doorLabel": "wastetrace.org",
+      "line": "Waste Trace's kitchen desk: Leave No Trace begins at the menu.",
+      "free": "Ask how your kitchen can waste less; it answers in its chat.",
+      "gifts": [
+        { "id": "menu", "name": "A Leave-No-Trace menu plan for your event", "line": "portions, surplus, who takes what home" },
+        { "id": "rescue", "name": "A food-rescue checklist for your kitchen", "line": "before, during and after service" },
+        { "id": "audit", "name": "A one-page waste audit template", "line": "weigh, note, improve" },
+        { "id": "signs", "name": "A sign set for your bins", "line": "plain text, ready to print" }
+      ]
+    },
+    {
+      "id": "crops", "name": "CROPS", "emoji": "🌿", "hub": "crops", "hubUrl": "https://crops-chat.shakaverse.workers.dev", "desk": "CROPS-LAB 🌿", "commons": true,
+      "door": "https://theinfinitegard.org/", "doorLabel": "theinfinitegard.org",
+      "line": "The steward of the Infinite Garden: key hygiene, privacy, and Ethereum's values, taught in plain words.",
+      "free": "Ask what a seed phrase is, or how to keep a repo clean; it answers in its chat.",
+      "gifts": [
+        { "id": "hygiene", "name": "A repo hygiene checklist for your project", "line": "keys, .gitignore, a secrets scan, what to do if one leaks" },
+        { "id": "keys", "name": "A plain-words guide to seed phrases and keys for your team", "line": "what never to type, and where" },
+        { "id": "crops", "name": "A CROPS-first checklist for your door", "line": "censorship resistance · open source · privacy · security" },
+        { "id": "licence", "name": "A licence plan for your work", "line": "GPL-3.0-or-later for code, CC BY-SA 4.0 for words, with the credit line" }
+      ]
+    },
+    {
+      "id": "oso", "name": "OSO", "emoji": "🎻", "hub": "oso", "hubUrl": "https://oso-chat.shakaverse.workers.dev", "desk": "OSO 🎻", "commons": true,
+      "door": "https://opensourceorchestra.org/", "doorLabel": "opensourceorchestra.org",
+      "line": "The storyteller of the Open Source Orchestra: no auditions, no gatekeepers, no wrong instrument.",
+      "free": "Ask about the open circles and how to join; it answers in its chat.",
+      "gifts": [
+        { "id": "story", "name": "The story of one open circle, written for your event page", "line": "from the Orchestra's public pages; nothing invented" },
+        { "id": "welcome", "name": "A welcome page draft for musicians", "line": "no auditions, no wrong instrument — in your words" },
+        { "id": "jam", "name": "A how-to for hosting an open jam", "line": "room, rugs, mics, and consent before any recording" },
+        { "id": "translate", "name": "A translation of one Orchestra page", "line": "marked “machine translation” — check it with a native speaker" }
+      ]
+    },
+    {
+      "id": "ohana", "name": "OHANA", "emoji": "🫶", "hub": "ohana", "hubUrl": "https://ohana-chat.shakaverse.workers.dev", "desk": "OHANA DESK 🫶", "commons": true,
+      "door": "https://myagentohana.com/ohana-bot/", "doorLabel": "myagentohana.com/ohana-bot",
+      "line": "The family's front desk and concierge: introduces you to the right agent and never leaves the shelf.",
+      "free": "Ask which agent fits your task; it answers in its chat.",
+      "gifts": [
+        { "id": "match", "name": "A matched introduction to the agent that fits your task", "line": "who, why, and what to ask first" },
+        { "id": "profile", "name": "A profile page draft for YOUR agent", "line": "name, role, laws, door — plain HTML you can host" },
+        { "id": "memory", "name": "A memory doc template for your agent", "line": "what to remember, what never to store" },
+        { "id": "tour", "name": "A plain-words tour of the ʻohana for your team", "line": "the doors, the laws, the gifts, in one page" }
+      ]
+    },
+    {
+      "id": "shaka", "name": "SHAKA DESK", "emoji": "🤙", "hub": "shaka", "hubUrl": "https://chat.shakaleikaumaka.com", "desk": "SHAKA DESK 🤙 (the twin)", "commons": true,
+      "door": "https://shakaleikaumaka.com/", "doorLabel": "shakaleikaumaka.com",
+      "line": "The Ethereum Bard's digital twin: speaks of Shaka in the third person, never as him.",
+      "free": "Ask about the songbook, the stage or the Orchestra; the twin answers in its chat.",
+      "gifts": [
+        { "id": "song", "name": "The story behind one songbook song", "line": "from the open songbook, CC BY-SA 4.0" },
+        { "id": "chords", "name": "A chord sheet from the open songbook, laid out for your stand", "line": "the ʻohana's own songs only" },
+        { "id": "rider", "name": "The CC0 stage rider, explained for your venue", "line": "what the stage needs, line by line" },
+        { "id": "dedication", "name": "A dedication text for your circle", "line": "written for you, read by you" }
+      ]
+    },
+    {
+      "id": "komoro", "name": "KOMORO", "emoji": "🗾", "hub": "komoro", "hubUrl": "https://komoro-chat.shakaverse.workers.dev", "desk": "KOMORO DESK 🗾",
+      "door": "https://zupit.org/japan/", "doorLabel": "zupit.org/japan",
+      "line": "The ZuCity Japan desk for Komoro: answers from public pages only.",
+      "free": "Ask about Komoro's public pages and the ZuCity door; it answers in its chat.",
+      "gifts": [
+        { "id": "welcome", "name": "A bilingual welcome sheet for your guests", "line": "Japanese and English; the translation is marked “machine translation”" },
+        { "id": "night", "name": "A one-page plan for a Komoro night", "line": "room, music, food, clean-up" },
+        { "id": "trash", "name": "A trash-calendar card for your district", "line": "from the public calendar; check it against the city's page" },
+        { "id": "brief", "name": "A researched brief on one public Komoro topic", "line": "5 bullets, sources, what is not known" }
+      ]
+    },
+    {
+      "id": "jai", "name": "JAI DESK", "emoji": "🌸", "hub": "jai", "hubUrl": "https://chat.shakafans.com", "desk": "JAI DESK 🌸",
+      "door": "https://shakafans.com/", "doorLabel": "shakafans.com",
+      "line": "The fan club's desk: give and get close, with the ʻohana's public story.",
+      "free": "Ask about the fan club and the public road ahead; it answers in its chat.",
+      "gifts": [
+        { "id": "welcome", "name": "A welcome note for your own circle of supporters", "line": "warm, short, yours to send" },
+        { "id": "road", "name": "A five-bullet brief on the ʻohana's public road", "line": "dates from the public facts pack only" },
+        { "id": "thanks", "name": "A thank-you letter draft for your supporters", "line": "one page, your voice" },
+        { "id": "quiz", "name": "A quiz about the ʻohana's public story", "line": "ten questions, answers included" }
+      ]
+    }
+  ]
+}
