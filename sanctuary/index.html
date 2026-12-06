@@ -5,7 +5,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; font-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://frames.opensourceorchestra.org; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://frames.opensourceorchestra.org https://opensourceorchestra.org https://osodaomeet.opensourceorchestra.org https://theater.opensourceorchestra.org https://archive.org; media-src 'self' blob: https://frames.opensourceorchestra.org https://shakaleikaumaka.com https://theater.opensourceorchestra.org https://osodaomeet.opensourceorchestra.org https://archive.org https://*.archive.org; connect-src 'self' https://frames.opensourceorchestra.org https://ohana-chat.shakaverse.workers.dev https://live.zuchiangmai.app https://osodaomeet.opensourceorchestra.org; font-src 'self'; frame-src 'self' https://frames.opensourceorchestra.org https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#161226">
@@ -541,7 +541,7 @@ node --test tests/site/*.test.mjs</pre>
 <script src="vendor/ohana-family/family.js" defer></script>
 <script type="module" src="js/app.js"></script>
 <!-- ohana:frame:start v0.1 -->
-<script src="/sanctuary/vendor/frames/frames.js" data-frame="/sanctuary/frames/doors/myagentohana.com.json" defer></script>
+<script src="https://frames.opensourceorchestra.org/frames.js" data-door="auto" data-frame-overlay="https://frames.opensourceorchestra.org/frames/overlays/sanctuary.json" defer></script>
 <!-- ohana:frame:end -->
 </body>
 </html>
