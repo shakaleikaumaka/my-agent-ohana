@@ -22,9 +22,19 @@
       "source": "packages/wallet-friends/src/lessons.json"
     },
     "data/providers.json": {
-      "sha256": "515c75e483ccc6b827d85a3b25e11fc0b6c2e5cef3882dfb5c844f89c68b7259",
-      "bytes": 10995,
+      "sha256": "ca66f7e4a0c55b4a0f4b8373536a9e7f609f51d9d768218036a57462e2690709",
+      "bytes": 21429,
       "source": "packages/reserve/src/adapters/providers.json"
+    },
+    "data/vectors/capsule-0.2/kat-capsule.json": {
+      "sha256": "7edc9fc54d187b7c95ce08000faada3b116255b163f14a2c095f3884e6f8213e",
+      "bytes": 70268,
+      "source": "spec/vectors/capsule-0.2/kat-capsule.json"
+    },
+    "data/vectors/capsule-0.2/kat-signature.json": {
+      "sha256": "4122f459c70c23a2b6db405442314295d9ae6b5e97ec7b7eb9248b19ecb5f907",
+      "bytes": 39071,
+      "source": "spec/vectors/capsule-0.2/kat-signature.json"
     },
     "data/vectors/capsule-v1.json": {
       "sha256": "050cc5ee073c07821af77460833d7a108307866cfe8032ef04822f41dea2a4bc",
@@ -40,6 +50,11 @@
       "sha256": "cce7bd34e87fee0e8adf1677c576cb1135e7d893d496258012c659703cce9d74",
       "bytes": 9624,
       "source": "spec/vectors/thirds-v1.json"
+    },
+    "data/vectors/thirds-v2.json": {
+      "sha256": "fa0dd4aa4fa94d627f6d533b90bd2ef34d85df32a0e8fdec06042b4c1d6a682b",
+      "bytes": 10153,
+      "source": "spec/vectors/thirds-v2.json"
     },
     "js/cw/scan.mjs": {
       "sha256": "6ce045faead514a587c6da92dd9c9541016802c200b86ff6bc30b47366122fa0",
@@ -272,8 +287,8 @@
       "source": "packages/door-kit/src/kit/diff.mjs"
     },
     "vendor/door-kit/doctor.mjs": {
-      "sha256": "06f877fa538d8b5ebdce26f3bb6d0ac10f3f4bb25831171c0638fcbbea2335e2",
-      "bytes": 34480,
+      "sha256": "a646462f572e3f7203b268b4d1c4c65bece791e20712a41e3cf373536cea80f7",
+      "bytes": 34602,
       "source": "packages/door-kit/src/kit/doctor.mjs"
     },
     "vendor/door-kit/facts.mjs": {
@@ -540,6 +555,11 @@
       "sha256": "e75d0d369cbfcab3c475402a2b74efd7da91d5e46a04478c119f727d2ceda5fb",
       "bytes": 12465,
       "source": "packages/reserve/src/adapters/brain-local.mjs"
+    },
+    "vendor/reserve/adapters/thirds-roles.mjs": {
+      "sha256": "15531fdb72c7638dda1c0cc103d8020da310216d5a2221e32c5b30fcb559d4b0",
+      "bytes": 6722,
+      "source": "packages/reserve/src/adapters/thirds-roles.mjs"
     },
     "vendor/reserve/adapters/thirds-verdict.mjs": {
       "sha256": "7fc5727ea6a1194f02ac5571b46a0f3bc8a3dbb8ad4c3ab9210581ea2a519965",

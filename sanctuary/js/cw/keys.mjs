@@ -7,7 +7,9 @@
 // key is returned once by generateOwnerKeys() and is never stored, logged or sent anywhere by this package.
 import { CapsuleError } from './errors.mjs';
 import { b64u, hex, asU8, concat } from './bytes.mjs';
-import { subtle, systemRng, agentRef } from './crypto.mjs';
+import { subtle, systemRng, agentRef, sha256 } from './crypto.mjs';
+import { canonicalize } from './canonical.mjs';
+import { MLDSA, HYBRID_SIG_ALG, HYBRID_SIG_BYTES, HYBRID_SIG_CHARS, mldsaVerify, splitHybridSig } from './pq.mjs';
 
 const ED_PKCS8 = hex.decode('302e020100300506032b657004220420');
 const X_PKCS8 = hex.decode('302e020100300506032b656e04220420');
@@ -72,6 +74,67 @@ export async function verifyDetached(publicKeyB64u, message, sigB64u) {
   } catch {
     return false;
   }
+}
+
+// ── the hybrid owner bundle (0.2) ──
+
+/** `{ ed25519_pub, mldsa65_pub }` (b64u) validated → a frozen copy with exactly those two keys; throws bad-key. */
+export function ownerBundleOf(x) {
+  if (!x || typeof x !== 'object' || Array.isArray(x)) throw new CapsuleError('bad-key', 'an owner bundle is an object { ed25519_pub, mldsa65_pub }');
+  const keys = Object.keys(x).sort();
+  if (keys.length !== 2 || keys[0] !== 'ed25519_pub' || keys[1] !== 'mldsa65_pub') throw new CapsuleError('bad-key', 'an owner bundle holds exactly ed25519_pub and mldsa65_pub');
+  try {
+    b64u.decodeFixed(x.ed25519_pub, 32, 'ed25519_pub');
+    b64u.decodeFixed(x.mldsa65_pub, MLDSA.publicBytes, 'mldsa65_pub');
+  } catch {
+    throw new CapsuleError('bad-key', `an owner bundle needs ed25519_pub (32 bytes) and mldsa65_pub (${MLDSA.publicBytes} bytes), base64url`);
+  }
+  return Object.freeze({ ed25519_pub: x.ed25519_pub, mldsa65_pub: x.mldsa65_pub });
+}
+export const isOwnerBundle = (x) => { try { ownerBundleOf(x); return true; } catch { return false; } };
+/** owner_id = "oid1:" ‖ b64u(SHA256(canonical(bundle))) — 48 characters; the prefix keeps an owner_id from ever looking like an Ed25519 key (spec 0.2 §2, PAʻA PQ-1). */
+export const OWNER_ID_PREFIX = 'oid1:';
+const OWNER_ID_RE = /^oid1:[A-Za-z0-9_-]{43}$/;
+const B64U_32_RE = /^[A-Za-z0-9_-]{43}$/;
+export async function ownerIdOf(bundle) {
+  return OWNER_ID_PREFIX + b64u.encode(await sha256(canonicalize(ownerBundleOf(bundle))));
+}
+/** true iff `s` has the owner_id shape ("oid1:" + canonical base64url of 32 bytes). */
+export const isOwnerId = (s) => { if (typeof s !== 'string' || !OWNER_ID_RE.test(s)) return false; try { return b64u.encode(b64u.decodeFixed(s.slice(OWNER_ID_PREFIX.length), 32, 'owner_id')) === s.slice(OWNER_ID_PREFIX.length); } catch { return false; } }; // canonical: re-encodes to itself
+/** The 32 digest bytes of an owner_id (what capsule_aad binds). Throws bad-key for anything else. */
+export function ownerIdBytes(s) {
+  if (!isOwnerId(s)) throw new CapsuleError('bad-key', 'not an owner_id ("oid1:" followed by 43 base64url characters)');
+  return b64u.decodeFixed(s.slice(OWNER_ID_PREFIX.length), 32, 'owner_id');
+}
+/** true iff `s` has the shape of a 0.1 owner_pub / Ed25519 public key (canonical base64url of 32 bytes). */
+export const isEd25519PubString = (s) => { if (typeof s !== 'string' || !B64U_32_RE.test(s)) return false; try { return b64u.encode(b64u.decodeFixed(s, 32, 'owner_pub')) === s; } catch { return false; } }; // canonical: re-encodes to itself
+
+/**
+ * The detailed verdict of a detached signature — the same contract as capsule-core's verifyDetachedDetail:
+ *   pub = b64u(32) string              → Ed25519 (86 chars); `alg: 'ed25519'`
+ *   pub = { ed25519_pub, mldsa65_pub } → hybrid (4498 chars); `ok` ONLY when BOTH halves verify (law L26)
+ * Never throws for a bad signature or key; a WebCrypto without ML-DSA-65 answers `pq_unsupported: true` and `ok: false`.
+ */
+export async function verifyDetachedDetail(pub, message, sigB64u) {
+  if (typeof pub === 'string') {
+    const ok = await verifyDetached(pub, message, sigB64u);
+    return { ok, alg: 'ed25519', ed25519: ok, mldsa65: null };
+  }
+  let bundle;
+  try { bundle = ownerBundleOf(pub); } catch { return { ok: false, alg: null, ed25519: false, mldsa65: false }; }
+  let raw;
+  try { raw = typeof sigB64u === 'string' && sigB64u.length === HYBRID_SIG_CHARS ? b64u.decodeFixed(sigB64u, HYBRID_SIG_BYTES, 'hybrid signature') : null; } catch { raw = null; }
+  const halves = raw ? splitHybridSig(raw) : null;
+  if (!halves) return { ok: false, alg: HYBRID_SIG_ALG, ed25519: false, mldsa65: false };
+  const ed = await verifyDetached(bundle.ed25519_pub, message, b64u.encode(halves.ed25519));
+  let ml;
+  try {
+    ml = await mldsaVerify(b64u.decode(bundle.mldsa65_pub), message, halves.mldsa65);
+  } catch (e) {
+    if (e instanceof CapsuleError && e.class === 'pq-unsupported') return { ok: false, alg: HYBRID_SIG_ALG, ed25519: ed, mldsa65: null, pq_unsupported: true };
+    ml = false;
+  }
+  return { ok: ed && ml, alg: HYBRID_SIG_ALG, ed25519: ed, mldsa65: ml };
 }
 
 // ── X25519 ──

@@ -1,7 +1,7 @@
 {
   "spec": "ohana-site-status/0.1",
-  "generated": "2026-12-21T09:44:39Z",
-  "commit": "9b44fbc6aab7811b3378b146efe147f8064f064e",
+  "generated": "2026-12-21T16:04:57Z",
+  "commit": "94c63c4b5490f8164dcd7e9c572126aaf0686f4d",
   "source": "docs/STATUS.md",
   "banner": "Nothing in this repository is deployed, published, announced, funded, or connected to real agent memory. Event week, 5 Dec 2026: two synthetic receipts are anchored on Hedera testnet (the hcs-anchor row); one read-only Uniswap quote, read-only rehearsals (eth_simulateV1) of swap gifts and one ENS read were made with no key. Mainnet day, 6 Dec 2026 — the only real money, all of it Shaka Lei Kaumaka's own: a Hedera mainnet topic and its anchors (the hcs-anchor row; the memory behind the receipts is synthetic). No stranger has ever paid through this kit — zero revenue to date.",
   "rows": [
@@ -60,6 +60,13 @@
       "state_class": "tested",
       "state_label": "built and tested",
       "evidence": "node tests/run-all.mjs capsule-py → 1208 pass / 0 fail (≈ 100 s wall while other builders load the machine; pytest -q packages/capsule-py/tests → 1208 passed — 934 before the hardening wave; OHCAP_EXHAUSTIVE=1 also judges all 3 434 manifest mutations) · acceptance 1 — byte-exact: tests/test_vectors.py (34): create from the inputs of spec/vectors/capsule-v1.json reproduces capsule.json, capsule_id, signature, manifest.enc, all 11 chunk files, included/blocked and the 8 random draws; 9 restores (3 wrap types × core / project / full: tree and restore-report.json byte for byte); 8 tamper vectors (exact class sets); 7 hostile manifests · acceptance 2 — cross-decrypt both ways: Node-made → Python and Python-made → Node, 3 wrap types × 3 hydration levels each, equal trees, modes and reports, driven by the real CLIs (tests/test_cross_node.py; node --test packages/capsule-core/test/cross-python.test.mjs → 7/0) · differential vs the reference (same inputs, same random stream, same verdicts): create byte-identical on 24 fuzzed trees, special files, a capsule output inside the source and a seq/previous chain; identical restore / shallow-verify / deep-verify verdicts on 137 hand-forged correctly-signed hostile capsules, 500 random field mutations, 4 284 single-point mutations (every header and manifest leaf × 34 awkward values), 50 tamper operations, 240 random bit flips, every trailing-bits variant of capsule.sig, 77 awkward JSON texts through both strict parsers, 42 probes, the secret scan on the 142-case corpus (as bytes, four encodings, BOMs and NULs in front of ASCII), 16 000+ name × value lines, 24 000 generated texts and 700 fragment texts · hardening wave (PAʻA, 28 Nov 2026), lane B: the trust anchor is required (verify / restore / inspect refuse owner-untrusted without --owner-pub or --allow-untrusted; 7 kinds of capsule × 6 anchor settings agree with the reference) · manifest counts and sizes capped as the reference's and validation linear · text / nesting limits agree for create and for the reader (50 rows) · case-insensitive deny list, 256 MiB cap, scanner failure = one excluded file · scanner v2 · staging heartbeat · oversized chunk = hash mismatch · docs/SPEC-NOTES.md X-B1…X-B6, docs/SECURITY-NOTES.md lane B · safety: wrong passphrase / key / kid / owner leave nothing; a SIGKILLed restore leaves no destination and the next restore — in either implementation — sweeps its staging directory; selective restore requests only the needed chunk files, each once (counting adapter; the other groups' chunks may be absent); hostile sizes never allocate; 10 MiB + 2 000 files + concurrency; mutation checks (a neutered signature check, path validator, staging-writer .. guard, destination check, scrypt bound and scanner-corpus runner each flips a test) and fixtures that must be refused (chunk replay across seq / salt / owner); argv hygiene + 0600 key files + secret-never-in-output; package imports only stdlib + cryptography (AST guard), randomness only os.urandom · spec: spec/capsule-0.1.md §13.9 + docs/SPEC-NOTES.md B-1…B-7 · capsule-missing (a capsule directory that cannot be read) as §13.8 says · open: nothing known | · integrated run at 743c539 (with the browser parts, under the shared lock)"
+    },
+    {
+      "part": "post-quantum readiness — ohana-capsule/0.2 · ohana-receipt/0.2 · hybrid consent (law L26)",
+      "state_text": "built and tested — hybrid X25519 + ML-KEM-768 wraps and hybrid Ed25519 + ML-DSA-65 signatures (both halves, always) in Node (node:crypto, zero dependencies), the Python twin (optional pqcrypto backend; without it pq-unsupported, never a classical-only pass) and the browser twin (WebCrypto ML-KEM-768 / ML-DSA-65 where present, honest refusal where not); the Reserve generates hybrid key sets by default (nine files), writes 0.2 capsules with hybrid wraps only, 0.2 receipts and hybrid consent records; 0.1 keeps working and is reported legacy under a hybrid BUNDLE anchor (trust anchors are typed by their shape — owner_id is oid1:…, never the shape of a key — and reserve keys-upgrade --done closes the classical door: PAʻA's review of 21 Dec, GO-WITH-FIXES, applied); known-answer vectors spec/vectors/capsule-0.2/ v2 with PQClean-made foreign vectors and the three key-file encodings. Words: \"post-quantum ready — hybrid classical + NIST FIPS 203/204\" and nothing bigger (docs/PQ.md). Not done: the key-GENERATION step of ohana keys upgrade (designed, spec 0.2 §9; the loader accepts its result, keys-upgrade --done closes the door) · a browser that lacks WebCrypto ML-DSA/ML-KEM (today: Firefox, Safari) cannot judge a 0.2 capsule and says so",
+      "state_class": "tested",
+      "state_label": "built and tested",
+      "evidence": "lane pq (21 Dec 2026): node tests/run-all.mjs capsule-core capsule-py reserve hcs-anchor laws site --no-browser — see the pq lane report (an internal receipt) for the counts of the run that landed; node packages/capsule-core/tools/pq-vectors.mjs --check reproduces every deterministic part of the KAT; interop Node ↔ pqcrypto proven both ways ON EVERY RUN (the committed foreign vectors)"
     },
     {
       "part": "reserve + runtime/storage adapters",
@@ -221,13 +228,20 @@
       "state_class": "tested",
       "state_label": "built and tested",
       "evidence": "lane report 20 Dec (lane/cloud-storage, from main dcb2a29): at d4c4135 node tests/run-all.mjs reserve laws --no-browser → reserve 910 / 0 / 1 skip · laws 396 / 0 / 3 · total 1306 (before the lane: 812 · 396 · 1208) — new suites object-storage (21) · s3 (15) · gdrive (10) · notion (10) · fileverse (10) · providers (5); after PAʻA's fixes (f18e27e, +14 tests incl. cloud-live (10)): reserve 924 / 0 / 1 · laws 396 / 0 / 3 · total 1320; after the merge of main (lane thirds) into the branch: reserve 1009 / 0 / 1 skip · laws 418 / 0 / 3 · total 1427 / 0 / 4 — the §8 conformance matrix 3 runtimes × 5 storages (fs · mem · filecoin · thirds · s3) → 135 / 0. The laws count is environment-dependent: L15's second judge (the official reuse lint) skips without the reuse tool (then 417 / 0 / 4) — the number above is with it installed. tools/cloud-live.mjs written, NOT run"
+    },
+    {
+      "part": "thirds v0.2 — the TRIANGLE (Swarm · Filecoin · Storj) and the MIRRORS · storj · FORGET · content classes · git mirror (packages/reserve/src/adapters/storage-thirds.mjs + thirds-roles.mjs + storage-classes.mjs · drivers/storj.mjs · drivers/git-mirror.mjs · providers.json 0.2 (classes) · src/forget.mjs + the Reserve's forget / cancelForget / completeForget · spec/thirds-0.2.md · spec/vectors/thirds-v2.json · law L25 reworded) — lane triangle, 21 Dec 2026, from Shaka's words that afternoon (14:57 \"Swarm and Filecoin have to reach consensus to update; one cannot verify a change solo… the user's node can change while the three-layer sanctuary lives on… changed or deleted only if all three agree\" · 15:50 \"include all three for video content and all content… open GitHub for public storage and private GitHub for private\" · 16:02 \"why is arweave so expensive, i don't think we should use this — a three layer consensus storage mechanism with Storj, Filecoin, and Swarm\")",
+      "state_text": "built and tested offline — never run live. ROLES: createThirdsStorage({ triangle: { swarm, filecoin, third }, mirrors: [...] }) — three public networks VOTE (one each), the owner's places are MIRRORS (every write, read first, repaired FROM the triangle and never the reverse, ZERO votes; dropping two mirrors changes no verdict — tested); write states COMPLETE · PENDING_COMPLETE (pending() / completePending(), finished by the Reserve tick()) · put_failed; the v0.1 { thirds: { home } } form kept as the legacy roles with a deprecation note. THE THIRD = STORJ: drivers/storj.mjs over the kit's s3 driver (kind storj so a consent names Storj; gateway.storjshare.io · us-1 · path-style · writeOnce false; class network-with-operator, exposure private-cloud; createStorjStorage() in one line) with the facts of 21 Dec 2026 in describe() — RENT: \\$7/TB-month + \\$7/TB egress, 30-day minimum retention, 50 kB minimum object, \\$5 monthly floor unless USDC; server-side encryption at the gateway said plainly (we store ciphertext anyway); proven against the fake S3. ALL THREE SIDES ARE RENT → proof() = the min runway across the sides that report one, Storj not_reported; the spec says the triangle lives as long as it is paid and the Reserve watches the runway. Arweave: a zero-dependency driver held to a live mainnet transaction was built and REMOVED on Shaka's call (pay-once ≈ 11.4 AR ≈ \\$24/GiB — too expensive); it stays in the lane's history (690abe3). FORGET by key destruction: forgettable: true agents are wrapped for ONE per-agent shred key (vault, 0600); steward (= the owner key) · agent · witness sign ohana-forget/0.1 shares, ALL THREE for one request → forget_pending (anchored), state forgetting (no wake) → 30 days of cooling, any ONE holder cancels (forget_cancelled) → the key file is overwritten and unlinked, forgotten is written and anchored, state forgotten (terminal); the triangle is byte-identical afterwards and the owner's recovery key opens nothing (tested); the receipt names the mirrors for the owner's hands (the kit holds no deletion verb; keys.mjs joins law L5's allowlist for this one act). PUBLIC MEANS NO TAKEDOWN: no_takedown_ack: true inside the signed consent (swarm + public-network cloud) or refused — the brief's name for the field carried a word law L6 forbids in any string. CONTENT CLASSES: createClassedStorage({ classes: { memory, media }, classify }) routes each object to the triangle declared for its class by path; a class declaring fewer than three networks never claims CANONICAL_3 (fewer_than_three_declared, vectors c01–c03) — honest: today's capsule names no media/ objects, so the media class is empty until capsule-core does, and media needs no copies-layer change (256 KiB chunks already). GIT MIRROR (drivers/git-mirror.mjs, class mirror-git): objects/<path> + blobs/trees/commit/ref written by the kit (no child process, no network), git push the owner's, 50 MiB refused too_large, GitHub's 1 GB / 5 GB guidance in describe(); judged by the real git (fsck · log · ls-tree · show · push into a local bare repo). Not built: a live triangle (his hands: a Bee stamp · an FOC deal · a Storj grant restricted to one bucket, paid in USDC); capsule-core naming media objects under media/; holder-key rotation; the mirrors wiped by the kit (never — law L5); hybrid (post-quantum) shares (the pq lane)",
+      "state_class": "tested",
+      "state_label": "built and tested",
+      "evidence": "the lane report (an internal receipt — lane triangle, 21 Dec 2026) · node tests/run-all.mjs reserve laws --no-browser at the lane head → reserve 1090 / 0 / 1 skipped · laws 424 / 0 / 3 · total 1514 / 0 / 4 (baseline main 165017d: 1427 / 0 / 4) · tests/laws/memory-in-thirds 28 / 0 (10 judges + 17 twins + the row) · e2e sanctuary-copy + copies-from-index 38 / 0 · PAʻA review 21 Dec 2026 GO-WITH-FIXES → fixes applied the same day (an internal receipt — the PAʻA review of 21 Dec 2026): TRI-1 the cooling clock is the Reserve's alone (forget/cancelForget/completeForget take no now; shares fresh for ±300 s, share_stale) · TRI-2 three keys, three holders (holder_is_owner at register, signer_reused in the 3-of-3) · TRI-3/7 two-phase completion (receipt committed + anchored first, anchor retried by tick; key destroyed after and on every tick; key_gone on a cancel with the key gone; completed_by) · TRI-4 no_shred_key before any transition, never a stuck waking · TRI-5 a mirror in a side's place refused · TRI-6 COMPLETE_OF_DECLARED · TRI-8 L5 allowlist scoped to one call inside destroyAgentShredKey (mutation twins) · TRI-9 git mirror blob cache + maxRepoBytes (measured: 100 MiB of 64 KiB chunks, median 32 ms/put after vs 0.6–0.9 s and rising before) · TRI-10 bad_path for .git/.tmp- names, temp files outside objects/ · TRI-11/12/13/18/19 (scrubber, share expiry, fs never a side, Storj lapse mode, completed_by); four new law twins (x-now-complete · x-now-forget · x-owner-holder · x-signer); open: TRI-14, TRI-15, TRI-16, TRI-17 (LOW)"
     }
   ],
   "tests": {
     "command": "node tests/run-all.mjs",
-    "run_at": "2026-12-21T09:44:39Z",
-    "commit": "9b44fbc6aab7811b3378b146efe147f8064f064e",
-    "note": "the full run of node tests/run-all.mjs (browser parts under the shared lock) at 9b44fbc, 21 Dec 2026 — after that day's axe, table-reader and export-gate fixes",
+    "run_at": "2026-12-21T16:04:57Z",
+    "commit": "94c63c4b5490f8164dcd7e9c572126aaf0686f4d",
+    "note": "the full run of node tests/run-all.mjs (browser parts under the shared lock) at the commit named here, 21 Dec 2026 — after the site's memory-in-thirds v0.2 + post-quantum block and the post-merge test fixes of the same afternoon",
     "exit": 0,
     "rows": [
       {
@@ -236,23 +250,23 @@
         "pass": 315,
         "fail": 0,
         "skipped": 0,
-        "ms": 590500
+        "ms": 557900
       },
       {
         "label": "capsule-core",
         "status": "ok",
-        "pass": 352,
+        "pass": 366,
         "fail": 0,
         "skipped": 0,
-        "ms": 20700
+        "ms": 21100
       },
       {
         "label": "capsule-py (pytest)",
         "status": "ok",
-        "pass": 1208,
+        "pass": 1226,
         "fail": 0,
         "skipped": 0,
-        "ms": 109000
+        "ms": 94900
       },
       {
         "label": "door-kit",
@@ -260,7 +274,7 @@
         "pass": 340,
         "fail": 0,
         "skipped": 0,
-        "ms": 266500
+        "ms": 265500
       },
       {
         "label": "ens-names",
@@ -284,12 +298,12 @@
         "pass": 377,
         "fail": 0,
         "skipped": 0,
-        "ms": 190300
+        "ms": 189700
       },
       {
         "label": "hcs-anchor",
         "status": "ok",
-        "pass": 102,
+        "pass": 105,
         "fail": 0,
         "skipped": 8,
         "ms": 2900
@@ -300,7 +314,7 @@
         "pass": 23,
         "fail": 0,
         "skipped": 2,
-        "ms": 1900
+        "ms": 3400
       },
       {
         "label": "ohana-family",
@@ -308,7 +322,7 @@
         "pass": 20,
         "fail": 0,
         "skipped": 0,
-        "ms": 40100
+        "ms": 39400
       },
       {
         "label": "orchestra-roster",
@@ -324,15 +338,15 @@
         "pass": 178,
         "fail": 0,
         "skipped": 0,
-        "ms": 137100
+        "ms": 133000
       },
       {
         "label": "reserve",
         "status": "ok",
-        "pass": 1009,
+        "pass": 1112,
         "fail": 0,
         "skipped": 1,
-        "ms": 55900
+        "ms": 53000
       },
       {
         "label": "steward-permissions (pytest)",
@@ -340,7 +354,7 @@
         "pass": 59,
         "fail": 0,
         "skipped": 0,
-        "ms": 6200
+        "ms": 6100
       },
       {
         "label": "wallet-friends",
@@ -348,7 +362,7 @@
         "pass": 43,
         "fail": 0,
         "skipped": 0,
-        "ms": 10000
+        "ms": 9600
       },
       {
         "label": "tests/e2e",
@@ -356,26 +370,26 @@
         "pass": 72,
         "fail": 0,
         "skipped": 0,
-        "ms": 1432100
+        "ms": 1377500
       },
       {
         "label": "tests/laws",
         "status": "ok",
-        "pass": 420,
+        "pass": 442,
         "fail": 0,
         "skipped": 0,
-        "ms": 1432200
+        "ms": 1377600
       },
       {
         "label": "tests/site",
         "status": "ok",
-        "pass": 546,
+        "pass": 568,
         "fail": 0,
         "skipped": 0,
-        "ms": 1432100
+        "ms": 1377500
       }
     ],
-    "pass": 5136,
+    "pass": 5318,
     "fail": 0,
     "ok": true
   },
