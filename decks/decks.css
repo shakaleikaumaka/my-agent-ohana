@@ -1,0 +1,104 @@
+/* myagentohana.com/decks — presentation decks of the AI ʻohana · SPDX-License-Identifier: GPL-3.0-or-later
+   Copyright (C) 2026 Shaka Lei Kaumaka & the Open Source Orchestra ʻohana — built by machines of the ʻohana, and we say so.
+   One idea per slide, big type, system fonts only (Noto covers 中文 + ไทย on phones). Keyboard ← → · swipe · F fullscreen · N notes · ?print grid.
+   Laws kept: NO COVERED TEXT (the top strip is reserved for the language pill + the frame's corner; nothing of the slide is written there),
+   no external requests except the frame engine + the ʻŌlelo bridge, every number from data/ (never typed). */
+:root{--ink:#231b40;--paper:#fbf6ea;--plum:#161226;--plum2:#231b40;--gold:#e8c476;--lilac:#c9b8ee;--cream:#e9e1fb;--green:#1f6b4a;--red:#8a3f5c;--sand:#f6efdc;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans SC","Noto Sans Thai",sans-serif;--serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif","Noto Serif SC","Noto Serif Thai","Times New Roman",serif}
+*{box-sizing:border-box}
+html{background:var(--plum);color-scheme:dark;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;color:var(--cream);background:var(--plum);font:18px/1.5 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+a{color:var(--gold)}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--ink);padding:8px 12px;border-radius:0 0 8px 0;z-index:10}
+.skip:focus{left:0}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.op-reserve{height:56px}
+
+/* ── the index page ── */
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px 48px}
+.hero{padding:16px 0 10px}
+.kicker{font:700 12px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--lilac);margin:0 0 10px}
+h1{font:700 clamp(2rem,6vw,3.4rem)/1.08 var(--serif);margin:0 0 14px;color:#fff;letter-spacing:-.01em}
+.lede{font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--cream);max-width:60ch;margin:0 0 8px}
+.small{font-size:.92rem;color:var(--lilac)}
+.grid{display:grid;gap:18px;grid-template-columns:1fr;margin:26px 0}
+@media (min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+.card{display:block;position:relative;background:var(--plum2);border:1px solid rgba(232,196,118,.35);border-radius:18px;padding:20px 20px 18px;color:inherit;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.card:hover{border-color:var(--gold)}
+.card:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.card .em{font-size:2rem;line-height:1;margin:0 0 10px;display:block}
+.card h2{font:700 1.45rem/1.2 var(--serif);margin:0 0 8px;color:#fff}
+.card p{margin:0 0 10px;color:var(--cream)}
+.card .meta{font-size:.85rem;color:var(--lilac)}
+.badge{display:inline-block;font:700 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:999px;border:1px solid currentColor;margin:0 8px 8px 0;vertical-align:middle}
+.badge.live{color:#8fe3b4}
+.badge.offline{color:var(--gold)}
+.badge.designed{color:var(--lilac)}
+.badge.proposed{color:#ffb3c9}
+.badge.synthetic{color:#9ad6ff}
+.how{background:rgba(255,255,255,.04);border:1px dashed rgba(201,184,238,.5);border-radius:14px;padding:14px 16px;margin:10px 0 20px}
+.how h2{font:700 1rem/1.3 var(--sans);margin:0 0 8px;color:var(--gold);letter-spacing:.04em}
+.how ul{margin:0;padding-left:1.2em}
+.how li{margin:4px 0}
+kbd{font:600 .85em/1 var(--sans);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-bottom-width:2px;border-radius:6px;padding:3px 6px;color:#fff}
+footer.credit{border-top:1px solid rgba(201,184,238,.3);margin-top:28px;padding-top:16px;font-size:.9rem;color:var(--lilac)}
+footer.credit p{margin:0 0 6px}
+
+/* ── a deck ── */
+.deck{position:relative}
+.slide{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center;padding:76px 24px 84px;max-width:1120px;margin:0 auto;position:relative}
+.slide[hidden]{display:none}
+.slide .n{font:700 12px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--lilac);margin:0 0 14px}
+.slide h1{font-size:clamp(2.1rem,7vw,4.4rem);line-height:1.04;max-width:18ch}
+.slide h2{font:700 clamp(1.7rem,5.2vw,3.2rem)/1.1 var(--serif);margin:0 0 18px;color:#fff;max-width:22ch;letter-spacing:-.01em}
+.slide p{font-size:clamp(1.1rem,2.6vw,1.55rem);line-height:1.45;max-width:38ch;margin:0 0 14px}
+.slide p.big{font-size:clamp(1.5rem,4.4vw,2.6rem);line-height:1.25;color:var(--gold);max-width:24ch;font-family:var(--serif)}
+.slide ul,.slide ol{font-size:clamp(1.05rem,2.3vw,1.4rem);line-height:1.45;max-width:46ch;padding-left:1.2em;margin:0 0 14px}
+.slide li{margin:6px 0}
+.slide .num{font:700 clamp(3.2rem,12vw,8rem)/1 var(--serif);color:var(--gold);letter-spacing:-.03em;margin:0 0 10px}
+.slide .num small{font-size:.32em;color:var(--lilac);font-family:var(--sans);font-weight:600;letter-spacing:0;margin-left:.3em}
+.slide .src{font-size:.85rem;color:var(--lilac);margin-top:auto;padding-top:18px;max-width:none}
+.slide .src a{color:var(--lilac)}
+.slide .two{display:grid;gap:22px;grid-template-columns:1fr;align-items:center}
+@media (min-width:860px){.slide .two{grid-template-columns:1.1fr .9fr}}
+.slide figure{margin:0}
+.slide svg{max-width:100%;height:auto;display:block}
+.slide .tiles{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:8px 0 14px;max-width:none}
+.tile{background:var(--plum2);border:1px solid rgba(232,196,118,.35);border-radius:14px;padding:14px}
+.tile .em{font-size:1.7rem;display:block;margin-bottom:6px}
+.tile b{display:block;color:#fff;font-size:1.05rem;margin-bottom:4px}
+.tile span{font-size:.95rem;color:var(--cream)}
+.tile .v{font:700 1.5rem/1.1 var(--serif);color:var(--gold);display:block;margin:4px 0}
+.slide .stones{list-style:none;padding:0;margin:0 0 12px;max-width:none;display:grid;gap:8px}
+.slide .stones li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;font-size:clamp(1rem,2.1vw,1.25rem)}
+.state{display:inline-block;font:700 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;border-radius:999px;border:1px solid currentColor;white-space:nowrap;margin-top:3px}
+.state.live{color:#8fe3b4}.state.offline{color:var(--gold)}.state.designed{color:var(--lilac)}.state.proposed{color:#ffb3c9}
+.notes{display:none;position:fixed;left:12px;right:12px;bottom:64px;max-height:38vh;overflow:auto;background:rgba(251,246,234,.97);color:var(--ink);border-radius:14px;padding:14px 16px 14px;font:16px/1.5 var(--sans);box-shadow:0 10px 40px rgba(0,0,0,.4);z-index:5}
+.notes::before{content:attr(data-label);display:block;font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+.deck.notes-on .slide:not([hidden]) .notes{display:block}
+@media (min-width:860px){.notes{left:auto;right:24px;width:min(420px,40vw);bottom:76px}}
+.proposed-bar{display:inline-block;background:rgba(255,179,201,.14);border:1px solid #ffb3c9;color:#ffd4e1;border-radius:12px;padding:8px 12px;font:600 .95rem/1.35 var(--sans);margin:0 0 16px;max-width:60ch}
+.quote{border-left:4px solid var(--gold);padding-left:16px;font-family:var(--serif);font-style:italic}
+.quote + .who{font-size:.95rem;color:var(--lilac)}
+
+/* bottom bar — small, in the page's own bottom-left; the frame keeps its corners (our bar is a page control; the frame lifts its corner above it) */
+.bar{position:fixed;left:12px;bottom:12px;display:flex;gap:6px;align-items:center;z-index:4;background:rgba(22,18,38,.9);border:1px solid rgba(232,196,118,.5);border-radius:999px;padding:4px}
+.bar button,.bar a{appearance:none;border:0;background:transparent;color:var(--cream);font:600 13px/1 var(--sans);padding:8px 10px;border-radius:999px;cursor:pointer;text-decoration:none;min-height:32px}
+.bar button:hover,.bar a:hover{background:rgba(232,196,118,.18)}
+.bar button:focus-visible,.bar a:focus-visible{outline:2px solid var(--gold)}
+.bar .pos{color:var(--lilac);font-variant-numeric:tabular-nums;padding:8px 6px}
+@media (max-width:480px){.bar .hide-s{display:none}}
+
+/* ?print — every slide as a card on a grid, PDF-able */
+.print .slide,.print .slide[hidden]{display:flex;min-height:0;page-break-inside:avoid;break-inside:avoid;border:1px solid #777;border-radius:12px;padding:28px 28px 24px;margin:0 0 18px;background:#fff;color:#111}
+.print{background:#fff;color:#111}
+.print .slide h1,.print .slide h2,.print .tile b{color:#111}
+.print .slide p,.print .slide li,.print .tile span{color:#222}
+.print .slide p.big,.print .slide .num,.print .tile .v{color:#6f561a}
+.print .slide .n,.print .slide .src,.print .slide .src a,.print .tile span{color:#555}
+.print .tile{background:#f7f3ea;border-color:#c9a04a}
+.print .bar,.print .opill,.print .opill-dot,.print #oso-frames,.print .op-reserve{display:none!important}
+.print .notes{display:block;position:static;max-height:none;background:#f6efdc;box-shadow:none;margin-top:14px;font-size:14px}
+.print .deck{max-width:900px;margin:0 auto;padding:20px}
+@media print{.bar,.opill,.opill-dot,#oso-frames,.op-reserve{display:none!important}.slide,.slide[hidden]{display:flex;min-height:0;break-inside:avoid;border:1px solid #777;margin-bottom:14pt;background:#fff;color:#111}.notes{display:block;position:static;background:#f6efdc}}
+@media (prefers-reduced-motion:no-preference){.slide{animation:in .35s ease}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+@media (max-width:720px){.slide{padding-top:150px}.hero{padding-top:100px}}

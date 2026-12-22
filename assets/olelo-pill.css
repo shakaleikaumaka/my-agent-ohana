@@ -1,0 +1,22 @@
+/* ʻohana language pill · EN · 中文 · ไทย · v1.0 — SPDX-License-Identifier: GPL-3.0-or-later
+   Copyright (C) 2026 Shaka Lei Kaumaka & the Open Source Orchestra ʻohana — built by machines of the ʻohana, and we say so.
+   Fixed at the top-right, never moves on scroll, folds to a dot with its tiny ✕. The page reserves the top strip (.op-reserve)
+   so nothing is written under it at rest; on desktop it leaves the very corner to the frame's pinned piece. */
+.opill{position:fixed;top:10px;right:76px;z-index:2147480000;display:flex;gap:2px;align-items:center;padding:3px;border-radius:999px;
+  background:rgba(22,18,38,.93);border:1px solid rgba(232,196,118,.6);box-shadow:0 4px 18px rgba(0,0,0,.28);
+  font:600 13px/1 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans SC","Noto Sans Thai",sans-serif;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.opill[hidden],.opill-dot[hidden]{display:none!important}
+.opill button{appearance:none;-webkit-appearance:none;border:0;background:transparent;color:#e9e1fb;padding:7px 10px;border-radius:999px;cursor:pointer;font:inherit;min-height:30px;line-height:1}
+.opill button[lang="th"]{padding-top:5px;padding-bottom:5px;font-size:14px}
+.opill button:hover{background:rgba(232,196,118,.18)}
+.opill button:focus-visible{outline:2px solid #e8c476;outline-offset:1px}
+.opill button[aria-pressed="true"]{background:#e8c476;color:#231b40}
+.opill .opill-x{padding:7px 8px;color:#c9b8ee;font-size:12px;min-width:26px}
+.opill-dot{position:fixed;top:14px;right:84px;width:18px;height:18px;border-radius:50%;border:2px solid #e8c476;background:rgba(22,18,38,.92);
+  z-index:2147480000;cursor:pointer;padding:0;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.opill-dot:focus-visible{outline:2px solid #e8c476;outline-offset:2px}
+.op-reserve{height:56px;flex:none}
+@media (max-width:720px){.op-reserve{height:150px}}  /* phones: the frame's pinned corners stack under the pill (frames §19 f) — the band keeps them off the words */
+@media (max-width:720px){.opill{right:10px}.opill-dot{right:16px}}
+@media print{.opill,.opill-dot,.op-reserve{display:none!important}}
+@media (prefers-reduced-motion:no-preference){.opill button{transition:background .15s ease}}

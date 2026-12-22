@@ -1,0 +1,29 @@
+{
+  "spec": "ohana-cost-reading/0.1",
+  "license": "CC BY-SA 4.0 — a hand-copied reading of two public price pages with the hour they were read; the page COMPUTES every figure from these inputs (no dollar figure is typed into HTML)",
+  "about": "What a pay-once Arweave endowment would cost per GiB, and what that means for one agent soul. Arweave says its endowment covers about two hundred years of storage; bundler/upload fees are not counted; the price moves with AR. Considered, not wired: Shaka decided on 21 Dec 2026 that the triangle is Swarm · Filecoin · Storj; Arweave could only ever be an optional fourth place — a MIRROR with zero votes.",
+  "read_at": "2026-12-22T16:47:00Z",
+  "currency": "USD",
+  "source_note": "SOUL-TIERS-AND-FEE-2026-12-22.md §7 (addendum 16:50Z) — a live reading taken by the ʻohana",
+  "arweave": {
+    "emoji": "🏺",
+    "name": "Arweave",
+    "economy": "pay once — a prepayment into an endowment that Arweave says covers about two hundred years of storage",
+    "inputs": { "winston_per_gib": 11335912331694, "winston_per_ar": 1e12, "ar_usd": 1.96 },
+    "formula": "usd_per_gib_once = winston_per_gib ÷ winston_per_ar × ar_usd",
+    "sources": [
+      { "what": "price of 1 GiB in winston", "url": "https://arweave.net/price/1073741824", "read": "2026-12-22T16:47:00Z" },
+      { "what": "AR price in USD", "url": "https://www.coingecko.com/en/coins/arweave", "read": "2026-12-22T16:47:00Z" }
+    ]
+  },
+  "soul_sizes": {
+    "note": "one agent soul = its PUBLIC pack (prompt, memory, lineage); the sizes are the range the ʻohana measured for its own agents on 21 Dec 2026",
+    "min_mib": 5,
+    "max_mib": 50,
+    "mib_per_gib": 1024
+  },
+  "fee": {
+    "note": "the handling fee is Shaka's decision of 22 Dec 2026, not a market reading; it is copied here so the page can compare it with the computed costs",
+    "usd_per_storage_transaction": 3.69
+  }
+}

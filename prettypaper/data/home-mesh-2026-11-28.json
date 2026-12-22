@@ -1,0 +1,38 @@
+{
+  "spec": "ohana-cost-reading/0.1",
+  "license": "CC BY-SA 4.0 — a hand-copied reading with sources and read times; the page COMPUTES the Swarm figures and quotes the others as read",
+  "about": "What the HOME MESH proposal (28 Nov 2026) said the pieces would cost. The home tier, Tailscale Personal, T3 Code and the Taurus relay were read as zero marginal cost; off-site copies on Swarm and Filecoin were the only rent. Nothing was installed, bought or signed up for.",
+  "read_at": "2026-11-28T04:55:00Z",
+  "currency": "USD",
+  "source_note": "HOME-MESH-TAILSCALE-T3-2026-11-28.md §6 (research + one offline spike)",
+  "free_pieces": [
+    { "what": "home tier (the owner's own computer as a ciphertext folder)", "usd_month": 0, "note": "marginal cost; electricity and the machine itself are already the owner's" },
+    { "what": "Tailscale Personal plan", "usd_month": 0, "note": "free, non-commercial, up to 6 users — as read on tailscale.com 28 Nov 2026" },
+    { "what": "T3 Code", "usd_month": 0, "note": "open-source control plane; drives the owner's existing subscriptions" },
+    { "what": "taurus-relay", "usd_month": 0, "note": "the platform's own outbound relay binary; no licence published, so never vendored" }
+  ],
+  "swarm_batch": {
+    "inputs": {
+      "plur_per_chunk_per_block": 208604,
+      "bzz_usd": 0.0785,
+      "plur_per_bzz": 1e16,
+      "blocks_per_year": 6307200,
+      "depths": [
+        { "depth": 19, "effective_volume_mb": 112 },
+        { "depth": 20, "effective_volume_mb": 688 }
+      ]
+    },
+    "formula": "usd_per_year = 2^depth × plur_per_chunk_per_block × blocks_per_year ÷ plur_per_bzz × bzz_usd",
+    "sources": [
+      { "what": "oracle price (PLUR per chunk per block), block 49,507,390", "url": "https://docs.ethswarm.org/docs/develop/access-the-swarm/buy-a-stamp-batch/", "read": "2026-11-28T04:55:00Z" },
+      { "what": "BZZ price in USD", "url": "https://www.coingecko.com/en/coins/swarm-bzz", "read": "2026-11-28T04:55:00Z" }
+    ]
+  },
+  "filecoin_quoted": {
+    "what": "two copies, one data set ≤ 1 GiB, storage + proving, ops and egress extra",
+    "usd_year_as_read": 2.9,
+    "note": "quoted as the 28 Nov note read it from the 25 Nov rate pack; not recomputed here",
+    "url": "https://docs.filecoin.cloud/developer-guides/storage/storage-costs",
+    "read": "2026-11-25T00:00:00Z"
+  }
+}

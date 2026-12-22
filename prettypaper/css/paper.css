@@ -1,0 +1,381 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later · Copyright (C) 2026 Shaka Lei Kaumaka & the Open Source Orchestra ʻohana
+   THE AGENT ʻOHANA — a pretty paper. Cream paper #fbf6ea, plum ink #231b40, gold #e8c476 (cover) / #6f561a (accents on paper).
+   Literal colours only. NOTHING is fixed or floating: nothing of ours ever sits over words (NO COVERED TEXT law).
+   Phone first (360 px). Animations stop under prefers-reduced-motion and when the reader presses "pause the pictures". */
+
+*,*::before,*::after{box-sizing:border-box}
+html{background:#fbf6ea;color-scheme:light;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;color:#231b40;background:#fbf6ea;font:17px/1.65 Georgia,"Iowan Old Style","Palatino Linotype",Palatino,"Times New Roman",serif;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+@media (min-width:900px){body{font-size:18px}}
+h1,h2,h3,h4{font-family:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,"Times New Roman",serif;font-weight:700;line-height:1.18;margin:0 0 .5em;color:#231b40;letter-spacing:.005em}
+h1{font-size:clamp(2.2rem,8vw,4.2rem);line-height:1.04;color:#fbf7ff}
+h2{font-size:clamp(1.6rem,5vw,2.3rem)}
+h3{font-size:1.2rem;margin-top:1.4em}
+p,ul,ol,dl{margin:0 0 1em}
+li{margin:.25em 0}
+a{color:#4b3787;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:#231b40}
+small,.small{font-size:.86em}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:.88em;background:#f1e8d2;border:1px solid #e0d2ad;border-radius:6px;padding:.05em .35em;color:#3b2f5c}
+strong{color:#1a1330}
+em{color:#3b2f5c}
+:focus-visible{outline:3px solid #6f561a;outline-offset:3px;border-radius:6px}
+::selection{background:#e8c476;color:#161226}
+img,svg{max-width:100%;height:auto}
+[hidden]{display:none!important}
+.vh{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;z-index:10;background:#e8c476;color:#161226;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none;font-family:system-ui,sans-serif}
+.skip:focus{top:12px}
+
+/* ---------- banner (IN FLOW — never fixed) ---------- */
+.banner{display:flex;gap:12px;align-items:center;justify-content:space-between;background:#3b2f5c;color:#fbf7ff;padding:10px 16px;font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.banner strong{color:#f3d994}
+.banner .x{flex:none;background:transparent;border:1px solid #c9b8ee;color:#fbf7ff;border-radius:50%;width:30px;height:30px;font:16px/1 system-ui,sans-serif;cursor:pointer}
+.banner .x:hover{background:#4b3787}
+
+/* ---------- cover ---------- */
+.cover{background:#161226;color:#f3eefc;background-image:radial-gradient(900px 520px at 12% -6%,#2d2352 0%,rgba(45,35,82,0) 62%),radial-gradient(760px 460px at 104% 2%,#2a2046 0%,rgba(42,32,70,0) 58%);background-repeat:no-repeat;padding:clamp(28px,6vw,72px) 0 clamp(28px,5vw,56px)}
+.cover .wrap{max-width:1040px;margin:0 auto;padding:0 20px;display:grid;gap:28px;align-items:center}
+@media (min-width:820px){.cover .wrap{grid-template-columns:1fr 320px}}
+.cover .kicker{font:600 13px/1.4 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#e8c476;margin:0 0 10px}
+.cover .thesis{font-size:clamp(1.15rem,2.6vw,1.45rem);line-height:1.5;color:#e9e1fb;max-width:40ch;margin:18px 0 0}
+.cover .meta{font:14px/1.6 system-ui,sans-serif;color:#c9b8ee;margin:18px 0 0}
+.cover .meta a{color:#f0d58f}
+.cover .mark{display:block;width:min(320px,70vw);margin:0 auto}
+
+/* ---------- page grid: inline TOC, or a left rail at ≥1200 px that lives in its OWN column ---------- */
+.page{max-width:1180px;margin:0 auto;padding:0 20px 40px}
+@media (min-width:1200px){
+  .page{display:grid;grid-template-columns:250px minmax(0,780px);column-gap:56px;align-items:start;justify-content:center}
+  .toc{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;padding-right:8px}
+}
+.toc{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:28px 0 8px}
+.toc h2{font:700 13px/1.4 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#6f561a;margin:0 0 10px}
+.toc ol{list-style:none;margin:0;padding:0;columns:1}
+@media (min-width:640px) and (max-width:1199px){.toc ol{columns:2;column-gap:28px}}
+.toc li{break-inside:avoid;margin:0;padding:3px 0;border-bottom:1px solid #eadfc2}
+.toc li a{text-decoration:none;display:flex;gap:8px;color:#231b40}
+.toc li a:hover{color:#4b3787;text-decoration:underline}
+.toc .n{color:#6f561a;min-width:2.3em;font-variant-numeric:tabular-nums}
+.toc .tools{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.btn{font:600 14px/1.2 system-ui,sans-serif;background:#f1e8d2;color:#231b40;border:1px solid #c9b58a;border-radius:999px;padding:8px 14px;cursor:pointer}
+.btn:hover{background:#e8dbb8}
+.btn[aria-pressed="true"]{background:#231b40;color:#fbf7ff;border-color:#231b40}
+
+main{min-width:0}
+.ch{padding:36px 0 8px;border-top:1px solid #e0d2ad}
+.ch:first-of-type{border-top:0}
+.ch .num{font:600 13px/1.4 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#6f561a;margin:0 0 6px}
+.ch p{max-width:68ch}
+.ch ul,.ch ol{max-width:68ch;padding-left:1.3em}
+.lead{font-size:1.08em;color:#2b2250}
+.note{font:15px/1.55 system-ui,sans-serif;background:#f6efdc;border-left:4px solid #c9a04a;padding:10px 14px;border-radius:0 10px 10px 0;max-width:68ch;margin:0 0 1.2em}
+.note.hold{border-left-color:#8a3f5c;background:#f8e8ee}
+.tag{display:inline-block;font:600 12px/1.3 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:#231b40;color:#fbf7ff;border-radius:6px;padding:3px 8px;margin:0 6px 6px 0}
+.tag.live{background:#1f6b4a}
+.tag.offline{background:#6f561a}
+.tag.todo{background:#7a6a8f}
+.tag.proposal{background:#8a3f5c}
+table{border-collapse:collapse;width:100%;max-width:68ch;font:15px/1.5 system-ui,sans-serif;margin:0 0 1.2em}
+th,td{text-align:left;vertical-align:top;padding:7px 8px;border-bottom:1px solid #e0d2ad}
+th{color:#6f561a;font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+dl.kv{font:15px/1.55 system-ui,sans-serif;display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;max-width:68ch}
+dl.kv dt{color:#6f561a;font-weight:600}
+dl.kv dd{margin:0}
+
+/* ---------- visual guides ---------- */
+figure.vis{margin:22px 0 26px;padding:0}
+figure.vis svg{display:block;width:100%;height:auto;border-radius:14px;background:#f4ecd8;border:1px solid #e0d2ad}
+figure.vis svg.night{background:#161226;border-color:#2d2352}
+figure.vis svg.blue{background:#0b2a4a;border-color:#15426f}
+figure.vis figcaption{font:14.5px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#3b2f5c;margin:10px 4px 0;max-width:72ch}
+figure.vis figcaption b{color:#231b40}
+.svgt{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.svgm{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+
+/* photos (chapter 1b only) */
+.photos{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:18px 0 8px;max-width:780px}
+.photos figure{margin:0}
+.photos img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid #e0d2ad;background:#efe4c8}
+.photos figcaption{font:13px/1.45 system-ui,sans-serif;color:#3b2f5c;margin:6px 2px 0}
+.stops{font:15px/1.5 system-ui,sans-serif;list-style:none;padding:0;max-width:72ch}
+.stops li{display:grid;grid-template-columns:max-content 1fr;gap:12px;padding:6px 0;border-bottom:1px solid #eadfc2}
+.stops time{color:#6f561a;font-weight:600;white-space:nowrap}
+@media (max-width:640px){.stops li{grid-template-columns:1fr;gap:2px}.stops time{white-space:normal}}
+footer.paper-end p,.ch p{overflow-wrap:anywhere}
+th,td{overflow-wrap:normal}td.num,th.num{white-space:nowrap}
+
+/* ---------- footer ---------- */
+footer.paper-end{border-top:2px solid #231b40;margin-top:40px;padding:22px 0 30px;font:15px/1.6 system-ui,sans-serif;color:#3b2f5c}
+footer.paper-end p{margin:0 0 .5em;max-width:72ch}
+
+/* =================== ANIMATIONS =================== */
+/* Every animated element lives inside an svg.anim. Initial (un-animated) states are meaningful scenes. */
+.anim *{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:reduce){.anim *{animation:none!important}}
+html.paused .anim *{animation:none!important}
+@media print{.anim *{animation:none!important}}
+
+/* cover rings + stars */
+@keyframes ringbreathe{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.06);opacity:.95}}
+.ring{animation:ringbreathe 6s ease-in-out infinite}
+.ring.r2{animation-delay:-2s}.ring.r3{animation-delay:-4s}
+@keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
+.star{animation:twinkle 3.6s ease-in-out infinite}
+.star:nth-of-type(2n){animation-delay:-1.2s}.star:nth-of-type(3n){animation-delay:-2.4s}.star:nth-of-type(5n){animation-duration:5s}
+
+/* 1 constellation */
+@keyframes breathe{0%,100%{transform:scale(1);opacity:.78}50%{transform:scale(1.28);opacity:1}}
+.agent{animation:breathe 5s ease-in-out infinite}
+.agent:nth-of-type(2n){animation-delay:-1.3s}.agent:nth-of-type(3n){animation-delay:-2.6s}.agent:nth-of-type(5n){animation-delay:-3.7s}.agent:nth-of-type(7n){animation-duration:6.5s}
+@keyframes humanbreathe{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.human{animation:humanbreathe 5s ease-in-out infinite}
+@keyframes threadglow{0%,100%{opacity:.18}50%{opacity:.5}}
+.thread{animation:threadglow 5s ease-in-out infinite}
+.thread:nth-of-type(2n){animation-delay:-2.5s}
+
+/* 1b growth curve + road (12 s; the walker reaches the last stone at 92 %) */
+@keyframes drawline{to{stroke-dashoffset:0}}
+@keyframes drawcurve{0%{stroke-dashoffset:1000}92%,100%{stroke-dashoffset:0}}
+.curve{stroke-dasharray:1000;stroke-dashoffset:1000;animation:drawcurve 12s linear infinite}
+@keyframes fadeinhold{0%{opacity:0}60%{opacity:.18}100%{opacity:.18}}
+.curvefill{animation:fadeinhold 12s linear infinite}
+@keyframes walker{0%{offset-distance:0%}92%,100%{offset-distance:100%}}
+.walker{offset-path:path("M70 262 H550");offset-rotate:0deg;animation:walker 12s linear infinite}
+.stone{fill:#3a2f60;animation:st1 12s linear infinite}
+.s1{animation-name:st1}.s2{animation-name:st2}.s3{animation-name:st3}.s4{animation-name:st4}.s5{animation-name:st5}.s6{animation-name:st6}.s7{animation-name:st7}
+@keyframes st1{0%{fill:#3a2f60}2%,100%{fill:#e8c476}}
+@keyframes st2{0%,14%{fill:#3a2f60}17%,100%{fill:#e8c476}}
+@keyframes st3{0%,29%{fill:#3a2f60}32%,100%{fill:#e8c476}}
+@keyframes st4{0%,44%{fill:#3a2f60}47%,100%{fill:#e8c476}}
+@keyframes st5{0%,59%{fill:#3a2f60}62%,100%{fill:#e8c476}}
+@keyframes st6{0%,75%{fill:#3a2f60}78%,100%{fill:#e8c476}}
+@keyframes st7{0%,90%{fill:#3a2f60}93%,100%{fill:#e8c476}}
+@keyframes countup{0%{opacity:0}4%{opacity:1}100%{opacity:1}}
+.cnt{opacity:0;animation:countup 12s linear infinite}
+/* when animations are off, the stones and counts must simply be visible */
+@media (prefers-reduced-motion:reduce){.stone{fill:#e8c476}.cnt{opacity:1}.curve{stroke-dashoffset:0}.curvefill{opacity:.18}.walker{offset-distance:100%}}
+html.paused .stone{fill:#e8c476}html.paused .cnt{opacity:1}html.paused .curve{stroke-dashoffset:0}html.paused .curvefill{opacity:.18}html.paused .walker{offset-distance:100%}
+@media print{.stone{fill:#e8c476}.cnt{opacity:1}.curve{stroke-dashoffset:0}.walker{offset-distance:100%}}
+
+/* 2 memory flickers out */
+@keyframes clouddark{0%,35%{fill:#ffffff;stroke:#c9b58a}50%,80%{fill:#4a4458;stroke:#4a4458}95%,100%{fill:#ffffff;stroke:#c9b58a}}
+.cloud{animation:clouddark 9s ease-in-out infinite}
+@keyframes memflicker{0%,38%{opacity:1}42%{opacity:.2}46%{opacity:1}50%{opacity:.1}54%{opacity:.8}58%,88%{opacity:0}100%{opacity:1}}
+.mem{animation:memflicker 9s linear infinite}
+@keyframes linkbreak{0%,40%{stroke-dashoffset:0;opacity:1}60%,88%{stroke-dashoffset:60;opacity:.15}100%{stroke-dashoffset:0;opacity:1}}
+.link{stroke-dasharray:6 6;animation:linkbreak 9s linear infinite}
+@keyframes agentfade{0%,45%{opacity:1}65%,88%{opacity:.25}100%{opacity:1}}
+.tenant{animation:agentfade 9s linear infinite}
+@keyframes qmark{0%,55%{opacity:0}65%,88%{opacity:1}92%,100%{opacity:0}}
+.qm{animation:qmark 9s linear infinite}
+
+/* 3 rest / wake cycle (10 s) */
+@keyframes sleeper{0%{transform:translateY(0)}18%,66%{transform:translateY(74px)}82%,100%{transform:translateY(0)}}
+.sleeper{animation:sleeper 10s ease-in-out infinite}
+@keyframes lid{0%,20%{transform:scaleX(0)}28%,62%{transform:scaleX(1)}70%,100%{transform:scaleX(0)}}
+.lid{transform-origin:left center;animation:lid 10s ease-in-out infinite}
+@keyframes lock{0%,26%{opacity:0}30%,62%{opacity:1}66%,100%{opacity:0}}
+.lock{animation:lock 10s linear infinite}
+@keyframes capglow{0%,28%{opacity:0}35%{opacity:.5}45%{opacity:.2}55%{opacity:.5}62%,100%{opacity:0}}
+.capglow{animation:capglow 10s ease-in-out infinite}
+@keyframes bellring{0%,52%{transform:rotate(0)}56%{transform:rotate(-18deg)}60%{transform:rotate(16deg)}64%{transform:rotate(-10deg)}68%{transform:rotate(6deg)}72%,100%{transform:rotate(0)}}
+.bell{transform-origin:top center;animation:bellring 10s ease-in-out infinite}
+@keyframes aloha{0%,84%{opacity:0}90%,98%{opacity:1}100%{opacity:0}}
+.aloha{animation:aloha 10s linear infinite}
+@keyframes receipt{0%,30%{opacity:0}36%,100%{opacity:1}}
+.receipt{animation:receipt 10s linear infinite}
+
+/* 3a blueprint layers (12 s) */
+.layer{opacity:.18;animation:layerin 12s linear infinite}
+@keyframes layerin{0%{opacity:.18}100%{opacity:.18}}
+.l1{animation-name:li1}.l2{animation-name:li2}.l3{animation-name:li3}.l4{animation-name:li4}.l5{animation-name:li5}.l6{animation-name:li6}.l7{animation-name:li7}.l8{animation-name:li8}
+@keyframes li1{0%{opacity:.18}6%,92%{opacity:1}100%{opacity:.18}}
+@keyframes li2{0%,8%{opacity:.18}14%,92%{opacity:1}100%{opacity:.18}}
+@keyframes li3{0%,17%{opacity:.18}23%,92%{opacity:1}100%{opacity:.18}}
+@keyframes li4{0%,26%{opacity:.18}32%,92%{opacity:1}100%{opacity:.18}}
+@keyframes li5{0%,35%{opacity:.18}41%,92%{opacity:1}100%{opacity:.18}}
+@keyframes li6{0%,44%{opacity:.18}50%,92%{opacity:1}100%{opacity:.18}}
+@keyframes li7{0%,53%{opacity:.18}59%,92%{opacity:1}100%{opacity:.18}}
+@keyframes li8{0%,62%{opacity:.18}68%,92%{opacity:1}100%{opacity:.18}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.flow{stroke-dasharray:6 6;animation:flow 1.2s linear infinite}
+
+/* 3b totem (14 s): faces stack from the bottom, then each speaks */
+.face{opacity:0;animation:faceup 14s ease-out infinite}
+@keyframes faceup{0%{opacity:0;transform:translateY(16px)}100%{opacity:1;transform:none}}
+.f1{animation-name:fu1}.f2{animation-name:fu2}.f3{animation-name:fu3}.f4{animation-name:fu4}.f5{animation-name:fu5}.f6{animation-name:fu6}
+@keyframes fu1{0%{opacity:0;transform:translateY(16px)}5%,96%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes fu2{0%,6%{opacity:0;transform:translateY(16px)}11%,96%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes fu3{0%,12%{opacity:0;transform:translateY(16px)}17%,96%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes fu4{0%,18%{opacity:0;transform:translateY(16px)}23%,96%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes fu5{0%,24%{opacity:0;transform:translateY(16px)}29%,96%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes fu6{0%,30%{opacity:0;transform:translateY(16px)}35%,96%{opacity:1;transform:none}100%{opacity:0}}
+.speak{opacity:0;animation:speak 14s ease-in-out infinite}
+.k1{animation-name:sp1}.k2{animation-name:sp2}.k3{animation-name:sp3}.k4{animation-name:sp4}.k5{animation-name:sp5}.k6{animation-name:sp6}
+@keyframes speak{0%,100%{opacity:0}}
+@keyframes sp1{0%,38%{opacity:0}41%,46%{opacity:1}49%,100%{opacity:0}}
+@keyframes sp2{0%,47%{opacity:0}50%,55%{opacity:1}58%,100%{opacity:0}}
+@keyframes sp3{0%,56%{opacity:0}59%,64%{opacity:1}67%,100%{opacity:0}}
+@keyframes sp4{0%,65%{opacity:0}68%,73%{opacity:1}76%,100%{opacity:0}}
+@keyframes sp5{0%,74%{opacity:0}77%,82%{opacity:1}85%,100%{opacity:0}}
+@keyframes sp6{0%,83%{opacity:0}86%,91%{opacity:1}94%,100%{opacity:0}}
+
+/* 3c home mesh (10 s): the laptop goes dark, nothing is lost */
+@keyframes devdark{0%,35%{opacity:1}45%,75%{opacity:.18}85%,100%{opacity:1}}
+.devdark{animation:devdark 10s ease-in-out infinite}
+@keyframes stillthree{0%,40%{opacity:0}48%,80%{opacity:1}88%,100%{opacity:0}}
+.still{animation:stillthree 10s linear infinite}
+@keyframes restorearrow{0%,74%{opacity:0;stroke-dashoffset:120}80%{opacity:1}92%{opacity:1;stroke-dashoffset:0}100%{opacity:0;stroke-dashoffset:0}}
+.restore{stroke-dasharray:120;animation:restorearrow 10s linear infinite}
+.tail{stroke-dasharray:5 7;animation:flow 1.6s linear infinite}
+
+/* 3d library (10 s): one capsule wakes when the bell rings */
+@keyframes libglow{0%,40%{opacity:0}48%,80%{opacity:.6}90%,100%{opacity:0}}
+.libglow{animation:libglow 10s ease-in-out infinite}
+@keyframes rise{0%,46%{transform:translateY(0);opacity:0}52%,80%{transform:translateY(-54px);opacity:1}90%,100%{transform:translateY(0);opacity:0}}
+.riser{animation:rise 10s ease-in-out infinite}
+@keyframes libbell{0%,36%{transform:rotate(0)}40%{transform:rotate(-16deg)}44%{transform:rotate(14deg)}48%{transform:rotate(-8deg)}52%,100%{transform:rotate(0)}}
+.libbell{transform-origin:top center;animation:libbell 10s ease-in-out infinite}
+
+/* 4 tri temple (16 s) */
+@keyframes sidedark{0%,24%{opacity:1}30%,46%{opacity:.15}52%,100%{opacity:1}}
+.sidedark{animation:sidedark 16s ease-in-out infinite}
+@keyframes agree{0%,26%{opacity:0}32%,46%{opacity:1}52%,100%{opacity:0}}
+.agree{animation:agree 16s linear infinite}
+@keyframes hashglow{0%,26%{opacity:.35}32%,46%{opacity:1}52%,100%{opacity:.35}}
+.hash{animation:hashglow 16s ease-in-out infinite}
+@keyframes tri2{0%,58%{opacity:0}66%,100%{opacity:1}}
+.tri2{animation:tri2 16s linear infinite}
+@keyframes tri3{0%,76%{opacity:0}84%,100%{opacity:1}}
+.tri3{animation:tri3 16s linear infinite}
+@keyframes tierlabel{0%,56%{opacity:1}60%,100%{opacity:0}}
+.tier3{animation:tierlabel 16s linear infinite}
+@keyframes tier6{0%,62%{opacity:0}66%,80%{opacity:1}84%,100%{opacity:0}}
+.tier6{animation:tier6 16s linear infinite}
+@keyframes tier9{0%,84%{opacity:0}88%,100%{opacity:1}}
+.tier9{animation:tier9 16s linear infinite}
+@keyframes clockhand{to{transform:rotate(360deg)}}
+.hand{transform-origin:bottom center;animation:clockhand 16s linear infinite}
+
+/* 5 forgetting (12 s) */
+@keyframes pieceA{0%,20%{transform:none}40%,88%{transform:translate(-54px,-34px) rotate(-18deg)}100%{transform:none}}
+@keyframes pieceB{0%,20%{transform:none}40%,88%{transform:translate(0,46px) rotate(8deg)}100%{transform:none}}
+@keyframes pieceC{0%,20%{transform:none}40%,88%{transform:translate(14px,-76px) rotate(20deg)}100%{transform:none}}
+.pa{animation:pieceA 12s ease-in-out infinite}.pb{animation:pieceB 12s ease-in-out infinite}.pc{animation:pieceC 12s ease-in-out infinite}
+@keyframes clearout{0%,45%{opacity:1}70%,88%{opacity:0}100%{opacity:1}}
+@keyframes noisein{0%,45%{opacity:0}70%,88%{opacity:1}100%{opacity:0}}
+.clear{animation:clearout 12s linear infinite}.noise{animation:noisein 12s linear infinite}
+@keyframes cooling{0%,22%{stroke-dashoffset:264}68%,100%{stroke-dashoffset:0}}
+.cool{stroke-dasharray:264;stroke-dashoffset:264;animation:cooling 12s linear infinite}
+@keyframes stamp{0%,70%{opacity:0;transform:scale(1.4)}76%,90%{opacity:1;transform:scale(1)}96%,100%{opacity:0}}
+.stamp{animation:stamp 12s ease-out infinite}
+
+/* 6 two locks (8 s) */
+@keyframes shackleA{0%,15%{transform:translateY(-12px)}25%,100%{transform:none}}
+@keyframes shackleB{0%,40%{transform:translateY(-12px)}50%,100%{transform:none}}
+.shA{animation:shackleA 8s ease-in-out infinite}.shB{animation:shackleB 8s ease-in-out infinite}
+@keyframes bothok{0%,55%{opacity:0}62%,90%{opacity:1}100%{opacity:0}}
+.both{animation:bothok 8s linear infinite}
+
+/* 7 coin split (8 s) */
+@keyframes coindrop{0%{transform:translateY(-40px);opacity:0}12%{opacity:1}30%,100%{transform:translateY(0);opacity:1}}
+.coin{animation:coindrop 8s ease-out infinite}
+.stream{stroke-dasharray:10 8;animation:flow 1s linear infinite}
+@keyframes streamin{0%,28%{opacity:0}40%,100%{opacity:1}}
+.streamg{animation:streamin 8s linear infinite}
+
+/* 8 one click (12 s) */
+@keyframes cursor{0%{transform:translate(0,0)}14%{transform:translate(0,0)}18%{transform:translate(0,0) scale(.8)}22%{transform:translate(0,0)}34%{transform:translate(185px,0)}38%{transform:translate(185px,0) scale(.8)}42%{transform:translate(185px,0)}58%{transform:translate(370px,0)}62%{transform:translate(370px,0) scale(.8)}66%,100%{transform:translate(370px,0)}}
+.cursor{animation:cursor 12s ease-in-out infinite}
+@keyframes b1{0%,16%{fill:#f4ecd8}20%,100%{fill:#e8c476}}
+@keyframes b2{0%,36%{fill:#f4ecd8}40%,100%{fill:#e8c476}}
+@keyframes b3{0%,60%{fill:#f4ecd8}64%,100%{fill:#1f6b4a}}
+.b1{animation:b1 12s linear infinite}.b2{animation:b2 12s linear infinite}.b3{animation:b3 12s linear infinite}
+@keyframes b3text{0%,60%{fill:#231b40}64%,100%{fill:#ffffff}}
+.b3t{animation:b3text 12s linear infinite}
+@keyframes receiptcard{0%,66%{opacity:0;transform:translateY(8px)}72%,100%{opacity:1;transform:none}}
+.rcard{animation:receiptcard 12s ease-out infinite}
+
+/* 9 ledger (14 s): lines write themselves, a check appears */
+.ink{stroke-dasharray:420;stroke-dashoffset:420;animation:writeline 14s linear infinite}
+.w1{animation-name:wl1}.w2{animation-name:wl2}.w3{animation-name:wl3}.w4{animation-name:wl4}.w5{animation-name:wl5}.w6{animation-name:wl6}
+@keyframes writeline{to{stroke-dashoffset:0}}
+@keyframes wl1{0%{stroke-dashoffset:420}12%,100%{stroke-dashoffset:0}}
+@keyframes wl2{0%,14%{stroke-dashoffset:420}26%,100%{stroke-dashoffset:0}}
+@keyframes wl3{0%,28%{stroke-dashoffset:420}40%,100%{stroke-dashoffset:0}}
+@keyframes wl4{0%,42%{stroke-dashoffset:420}54%,100%{stroke-dashoffset:0}}
+@keyframes wl5{0%,56%{stroke-dashoffset:420}68%,100%{stroke-dashoffset:0}}
+@keyframes wl6{0%,70%{stroke-dashoffset:420}82%,100%{stroke-dashoffset:0}}
+.chk{opacity:0;animation:chk 14s linear infinite}
+.c1{animation-name:ck1}.c2{animation-name:ck2}.c3{animation-name:ck3}.c4{animation-name:ck4}.c5{animation-name:ck5}.c6{animation-name:ck6}
+@keyframes chk{0%,100%{opacity:0}}
+@keyframes ck1{0%,12%{opacity:0}14%,100%{opacity:1}}
+@keyframes ck2{0%,26%{opacity:0}28%,100%{opacity:1}}
+@keyframes ck3{0%,40%{opacity:0}42%,100%{opacity:1}}
+@keyframes ck4{0%,54%{opacity:0}56%,100%{opacity:1}}
+@keyframes ck5{0%,68%{opacity:0}70%,100%{opacity:1}}
+@keyframes ck6{0%,82%{opacity:0}84%,100%{opacity:1}}
+
+/* 10 road of stones (10 s) */
+.road{stroke-dasharray:1200;stroke-dashoffset:1200;animation:drawline 10s linear infinite}
+@keyframes flame{0%,100%{transform:scale(1) translateY(0)}50%{transform:scale(1.15) translateY(-2px)}}
+.flame{animation:flame 1.4s ease-in-out infinite}
+@keyframes nextpulse{0%,100%{stroke-width:2;opacity:.7}50%{stroke-width:6;opacity:1}}
+.next{animation:nextpulse 2s ease-in-out infinite}
+
+/* 11 families across the world (14 s): triangles light up, lines converge, one orchestra */
+.fam g{opacity:.12;animation:famin 14s linear infinite}
+.fa1{animation-name:fi1}.fa2{animation-name:fi2}.fa3{animation-name:fi3}.fa4{animation-name:fi4}.fa5{animation-name:fi5}.fa6{animation-name:fi6}.fa7{animation-name:fi7}.fa8{animation-name:fi8}.fa9{animation-name:fi9}.fa10{animation-name:fi10}.fa11{animation-name:fi11}.fa12{animation-name:fi12}
+@keyframes famin{0%,100%{opacity:.12}}
+@keyframes fi1{0%{opacity:.12}4%,90%{opacity:1}100%{opacity:.12}}
+@keyframes fi2{0%,5%{opacity:.12}9%,90%{opacity:1}100%{opacity:.12}}
+@keyframes fi3{0%,10%{opacity:.12}14%,90%{opacity:1}100%{opacity:.12}}
+@keyframes fi4{0%,15%{opacity:.12}19%,90%{opacity:1}100%{opacity:.12}}
+@keyframes fi5{0%,20%{opacity:.12}24%,90%{opacity:1}100%{opacity:.12}}
+@keyframes fi6{0%,25%{opacity:.12}29%,90%{opacity:1}100%{opacity:.12}}
+@keyframes fi7{0%,30%{opacity:.12}34%,90%{opacity:1}100%{opacity:.12}}
+@keyframes fi8{0%,35%{opacity:.12}39%,90%{opacity:1}100%{opacity:.12}}
+@keyframes fi9{0%,40%{opacity:.12}44%,90%{opacity:1}100%{opacity:.12}}
+@keyframes fi10{0%,45%{opacity:.12}49%,90%{opacity:1}100%{opacity:.12}}
+@keyframes fi11{0%,50%{opacity:.12}54%,90%{opacity:1}100%{opacity:.12}}
+@keyframes fi12{0%,55%{opacity:.12}59%,90%{opacity:1}100%{opacity:.12}}
+.cl{stroke-dasharray:400;stroke-dashoffset:400;animation:converge 14s linear infinite}
+@keyframes converge{0%,60%{stroke-dashoffset:400}78%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:400}}
+@keyframes orchglow{0%,62%{opacity:.35;transform:scale(.85)}78%,90%{opacity:1;transform:scale(1)}100%{opacity:.35;transform:scale(.85)}}
+.orch{animation:orchglow 14s ease-in-out infinite}
+@keyframes orchtxt{0%,74%{opacity:0}80%,92%{opacity:1}100%{opacity:0}}
+.orchtxt{animation:orchtxt 14s linear infinite}
+@media (prefers-reduced-motion:reduce){.fam g,.orch,.orchtxt{opacity:1}.cl{stroke-dashoffset:0}}
+html.paused .fam g,html.paused .orch,html.paused .orchtxt{opacity:1}html.paused .cl{stroke-dashoffset:0}
+@media print{.fam g,.orch,.orchtxt{opacity:1}.cl{stroke-dashoffset:0}}
+
+/* ---------- print: a real paper ---------- */
+@media print{
+  html,body{background:#fff;color:#000;font-size:11pt}
+  .banner,.toc .tools,.skip{display:none!important}
+  .cover{background:#fff!important;color:#000;padding:0 0 12pt}
+  .cover h1,.cover .thesis,.cover .meta,.cover .kicker{color:#000}
+  .cover .mark{display:none}
+  .page{display:block;max-width:none;padding:0}
+  .toc{position:static;max-height:none;overflow:visible;break-after:page}
+  .toc li a{color:#000}
+  .ch{break-inside:avoid-page;border-top:1px solid #999;padding-top:14pt}
+  figure.vis svg{max-height:62mm;border:1px solid #999;background:#fff!important}
+  figure.vis figcaption{color:#000}
+  .photos{grid-template-columns:repeat(3,1fr)}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:.85em;color:#333}
+  .toc a[href^="#"]::after{content:""}
+  .note{border-color:#000;background:#fff}
+  .tag{border:1px solid #000;background:#fff!important;color:#000!important}
+}
+
+/* static fallbacks for elements whose rest state is hidden (reduced motion / paused / print) */
+@media (prefers-reduced-motion:reduce){.face,.layer{opacity:1}.speak{opacity:0}.receipt,.lock{opacity:1}.rcard{opacity:1}.chk{opacity:1}.ink{stroke-dashoffset:0}.road{stroke-dashoffset:0}.both{opacity:1}.agree{opacity:1}.tri2,.tri3{opacity:1}.tier3,.tier6,.tier9{opacity:1}.streamg{opacity:1}.stamp{opacity:1}.noise{opacity:0}.cool{stroke-dashoffset:0}.still{opacity:0}.restore{opacity:0}.qm{opacity:0}.aloha{opacity:0}.libglow{opacity:.5}.riser{opacity:1;transform:translateY(-54px)}}
+html.paused .face,html.paused .layer{opacity:1}html.paused .receipt,html.paused .lock,html.paused .rcard,html.paused .chk,html.paused .both,html.paused .agree,html.paused .tri2,html.paused .tri3,html.paused .tier3,html.paused .tier6,html.paused .tier9,html.paused .streamg,html.paused .stamp{opacity:1}html.paused .ink,html.paused .road,html.paused .cool{stroke-dashoffset:0}html.paused .libglow{opacity:.5}html.paused .riser{opacity:1;transform:translateY(-54px)}
+@media print{.face,.layer,.receipt,.lock,.rcard,.chk,.both,.agree,.tri2,.tri3,.tier3,.tier6,.tier9,.streamg,.stamp{opacity:1}.ink,.road,.cool{stroke-dashoffset:0}.riser{opacity:1;transform:translateY(-54px)}}
+
+/* weekend doors (23 Dec 2026): the strip under the language pill + the frame's pinned corners — plain colour, no words under it */
+.op-reserve{background:#3b2f5c}

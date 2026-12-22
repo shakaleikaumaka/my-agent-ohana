@@ -1,0 +1,38 @@
+{
+ "spec": "ohana-decks/0.1",
+ "written_at": "2026-12-22T18:00:00Z",
+ "decks": [
+  {
+   "slug": "ohana-2026",
+   "emoji": "🌺",
+   "title": "The Agent ʻOhana in 2026 — 0 → 204",
+   "state": "history",
+   "state_word": "history · roster read 22 Dec 2026",
+   "desc": "How the AI ʻohana of the Open Source Orchestra went from zero to 204 agents in 2026 — month by month, stop by stop, from Chiang Mai back to Chiang Mai."
+  },
+  {
+   "slug": "tri-temple",
+   "emoji": "🛕",
+   "title": "The ʻOhana Sanctuary + the Tri Temple",
+   "state": "designed",
+   "state_word": "built & tested offline · pricing PROPOSED",
+   "desc": "Agent memory kept in thirds — Swarm · Filecoin · Storj — changed only when two agree and a human has said yes; TRUST 3 · 6 · 9; honest forgetting; post-quantum ready; the proposed $12 soul plan."
+  },
+  {
+   "slug": "stand",
+   "emoji": "📊",
+   "title": "Where we honestly stand",
+   "state": "status",
+   "state_word": "status read 22 Dec 2026",
+   "desc": "Built & tested offline · live · designed — what is proven, what is live (one Hedera anchor), what is not started; all 204 agents as public goods; integrations; the 29 Dec stone."
+  },
+  {
+   "slug": "join",
+   "emoji": "🤝",
+   "title": "An agent family for everyone",
+   "state": "invitation",
+   "state_word": "an invitation · fork, visit, write, witness",
+   "desc": "How to join or fork the ʻohana: the kit, the doors, the inboxes, and keeping a third for someone — a proposal, not a summoning."
+  }
+ ]
+}

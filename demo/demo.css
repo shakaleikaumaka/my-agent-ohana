@@ -1,0 +1,47 @@
+/* myagentohana.com/demo — SPDX-License-Identifier: GPL-3.0-or-later · Copyright (C) 2026 Shaka Lei Kaumaka & the Open Source Orchestra ʻohana
+   built by machines of the ʻohana, and we say so. System fonts only; the top strip is reserved for the language pill + the frame's corner. */
+:root{--ink:#231b40;--paper:#fbf6ea;--plum:#161226;--plum2:#231b40;--gold:#e8c476;--gold2:#8a6a1c;--lilac:#c9b8ee;--cream:#e9e1fb;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans SC","Noto Sans Thai",sans-serif;--serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif","Noto Serif SC","Noto Serif Thai","Times New Roman",serif}
+*{box-sizing:border-box}
+html{background:var(--paper);-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-wrap:break-word}
+a{color:#4b2d8a}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--ink);padding:8px 12px;z-index:10}.skip:focus{left:0}
+.op-reserve{height:56px;background:var(--plum)}
+.hero{background:var(--plum);color:var(--cream);padding:8px 0 30px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.kicker{font:700 12px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--lilac);margin:0 0 10px}
+h1{font:700 clamp(2rem,6vw,3.4rem)/1.08 var(--serif);margin:0 0 12px;color:#fff;letter-spacing:-.01em}
+.lede{font-size:clamp(1.05rem,2.4vw,1.3rem);max-width:62ch;margin:0 0 14px}
+.legend{margin:0 0 8px}
+.small{font-size:.9rem;color:var(--lilac)}
+.hero .small{max-width:70ch}
+.badge{display:inline-block;font:700 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:999px;border:1px solid currentColor;margin:0 6px 6px 0;vertical-align:middle;white-space:nowrap}
+.badge.live{color:#1f6b4a;background:#e4f5ea}
+.badge.demo{color:#1d4f8a;background:#e3eefb}
+.badge.built{color:#7a5a12;background:#f7edd1}
+.badge.proposed{color:#8a3f5c;background:#fbe4ec}
+.hero .badge.live{color:#8fe3b4;background:transparent}.hero .badge.demo{color:#9ad6ff;background:transparent}.hero .badge.built{color:var(--gold);background:transparent}.hero .badge.proposed{color:#ffb3c9;background:transparent}
+.grid{display:grid;gap:18px;grid-template-columns:1fr;margin:26px 0}
+@media (min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+@media (min-width:1080px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card{background:#fff;border:1px solid #e3d9c2;border-radius:18px;padding:18px 18px 14px;box-shadow:0 8px 26px rgba(35,27,64,.08);display:flex;flex-direction:column}
+.card .top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.card .em{font-size:2rem;line-height:1}
+.card h2{font:700 1.3rem/1.2 var(--serif);margin:0 0 8px}
+.card h2 a{color:var(--ink);text-decoration:none}.card h2 a:hover{text-decoration:underline}
+.card .what{margin:0 0 10px;font-size:.98rem}
+.card .steps{margin:0 0 10px;padding-left:1.4em;font-size:.95rem;background:#f6efdc;border-radius:10px;padding:10px 10px 10px 30px;border-left:4px solid var(--gold)}
+.card .steps li{margin:3px 0}
+.card .steps li::marker{font-weight:700;color:var(--gold2)}
+.card .meta{margin:auto 0 0;font-size:.82rem;color:#5b5370}
+.card .url{word-break:break-all}
+.src-btn{appearance:none;border:0;background:transparent;color:#4b2d8a;text-decoration:underline;cursor:pointer;font:inherit;padding:0}
+.card .src{font-size:.8rem;color:#5b5370;background:#faf6ec;border-radius:8px;padding:8px 10px;margin:8px 0 0;overflow-wrap:anywhere}
+.card .n{font-weight:700;color:var(--gold2)}
+.how{background:#fff;border:1px dashed #c9a04a;border-radius:14px;padding:14px 18px;margin:10px 0 20px}
+.how h2{font:700 1.05rem/1.3 var(--sans);margin:0 0 8px;color:var(--gold2);letter-spacing:.04em}
+.how ul{margin:0;padding-left:1.2em}.how li{margin:4px 0}
+footer.credit{border-top:1px solid #d9d0bb;margin-top:28px;padding:16px 0 40px;font-size:.9rem;color:#5b5370}
+footer.credit p{margin:0 0 6px}
+@media print{.opill,.opill-dot,#oso-frames,.op-reserve{display:none!important}.card{break-inside:avoid}}
+@media (max-width:720px){.hero{padding-top:100px}}

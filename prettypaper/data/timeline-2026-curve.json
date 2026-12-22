@@ -1,0 +1,675 @@
+{
+ "read_at": "2026-12-22T17:00:38Z",
+ "source": "Taurus Admin GET /api/agents (agents alive today; retired agents never appear)",
+ "total": 204,
+ "disabled": 9,
+ "roots": 21,
+ "first_agent": {
+  "name": "JAI 🌺",
+  "created_at": "2026-05-25T12:16:08.636Z"
+ },
+ "last_agents": [
+  {
+   "name": "REM 🌙",
+   "created_at": "2026-12-09T02:12:18.160Z"
+  },
+  {
+   "name": "Ember 🔥",
+   "created_at": "2026-12-09T02:12:29.410Z"
+  }
+ ],
+ "months": [
+  {
+   "month": "2026-05",
+   "cumulative": 18,
+   "births": 18
+  },
+  {
+   "month": "2026-06",
+   "cumulative": 21,
+   "births": 3
+  },
+  {
+   "month": "2026-07",
+   "cumulative": 99,
+   "births": 78
+  },
+  {
+   "month": "2026-08",
+   "cumulative": 133,
+   "births": 34
+  },
+  {
+   "month": "2026-09",
+   "cumulative": 170,
+   "births": 37
+  },
+  {
+   "month": "2026-10",
+   "cumulative": 182,
+   "births": 12
+  },
+  {
+   "month": "2026-11",
+   "cumulative": 192,
+   "births": 10
+  },
+  {
+   "month": "2026-12",
+   "cumulative": 204,
+   "births": 12
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-05-25",
+   "births": 2,
+   "cumulative": 2
+  },
+  {
+   "date": "2026-05-26",
+   "births": 14,
+   "cumulative": 16
+  },
+  {
+   "date": "2026-05-28",
+   "births": 1,
+   "cumulative": 17
+  },
+  {
+   "date": "2026-05-29",
+   "births": 1,
+   "cumulative": 18
+  },
+  {
+   "date": "2026-06-03",
+   "births": 1,
+   "cumulative": 19
+  },
+  {
+   "date": "2026-06-16",
+   "births": 1,
+   "cumulative": 20
+  },
+  {
+   "date": "2026-06-18",
+   "births": 1,
+   "cumulative": 21
+  },
+  {
+   "date": "2026-07-10",
+   "births": 1,
+   "cumulative": 22
+  },
+  {
+   "date": "2026-07-22",
+   "births": 10,
+   "cumulative": 32
+  },
+  {
+   "date": "2026-07-23",
+   "births": 19,
+   "cumulative": 51
+  },
+  {
+   "date": "2026-07-25",
+   "births": 2,
+   "cumulative": 53
+  },
+  {
+   "date": "2026-07-26",
+   "births": 14,
+   "cumulative": 67
+  },
+  {
+   "date": "2026-07-27",
+   "births": 3,
+   "cumulative": 70
+  },
+  {
+   "date": "2026-07-29",
+   "births": 6,
+   "cumulative": 76
+  },
+  {
+   "date": "2026-07-30",
+   "births": 23,
+   "cumulative": 99
+  },
+  {
+   "date": "2026-08-02",
+   "births": 2,
+   "cumulative": 101
+  },
+  {
+   "date": "2026-08-05",
+   "births": 1,
+   "cumulative": 102
+  },
+  {
+   "date": "2026-08-06",
+   "births": 1,
+   "cumulative": 103
+  },
+  {
+   "date": "2026-08-07",
+   "births": 1,
+   "cumulative": 104
+  },
+  {
+   "date": "2026-08-09",
+   "births": 2,
+   "cumulative": 106
+  },
+  {
+   "date": "2026-08-10",
+   "births": 2,
+   "cumulative": 108
+  },
+  {
+   "date": "2026-08-11",
+   "births": 7,
+   "cumulative": 115
+  },
+  {
+   "date": "2026-08-12",
+   "births": 5,
+   "cumulative": 120
+  },
+  {
+   "date": "2026-08-13",
+   "births": 3,
+   "cumulative": 123
+  },
+  {
+   "date": "2026-08-14",
+   "births": 1,
+   "cumulative": 124
+  },
+  {
+   "date": "2026-08-15",
+   "births": 2,
+   "cumulative": 126
+  },
+  {
+   "date": "2026-08-16",
+   "births": 7,
+   "cumulative": 133
+  },
+  {
+   "date": "2026-09-12",
+   "births": 1,
+   "cumulative": 134
+  },
+  {
+   "date": "2026-09-19",
+   "births": 1,
+   "cumulative": 135
+  },
+  {
+   "date": "2026-09-20",
+   "births": 20,
+   "cumulative": 155
+  },
+  {
+   "date": "2026-09-21",
+   "births": 3,
+   "cumulative": 158
+  },
+  {
+   "date": "2026-09-23",
+   "births": 3,
+   "cumulative": 161
+  },
+  {
+   "date": "2026-09-25",
+   "births": 1,
+   "cumulative": 162
+  },
+  {
+   "date": "2026-09-26",
+   "births": 7,
+   "cumulative": 169
+  },
+  {
+   "date": "2026-09-27",
+   "births": 1,
+   "cumulative": 170
+  },
+  {
+   "date": "2026-10-08",
+   "births": 1,
+   "cumulative": 171
+  },
+  {
+   "date": "2026-10-14",
+   "births": 3,
+   "cumulative": 174
+  },
+  {
+   "date": "2026-10-15",
+   "births": 1,
+   "cumulative": 175
+  },
+  {
+   "date": "2026-10-27",
+   "births": 3,
+   "cumulative": 178
+  },
+  {
+   "date": "2026-10-29",
+   "births": 4,
+   "cumulative": 182
+  },
+  {
+   "date": "2026-11-06",
+   "births": 1,
+   "cumulative": 183
+  },
+  {
+   "date": "2026-11-08",
+   "births": 4,
+   "cumulative": 187
+  },
+  {
+   "date": "2026-11-12",
+   "births": 1,
+   "cumulative": 188
+  },
+  {
+   "date": "2026-11-14",
+   "births": 1,
+   "cumulative": 189
+  },
+  {
+   "date": "2026-11-15",
+   "births": 1,
+   "cumulative": 190
+  },
+  {
+   "date": "2026-11-21",
+   "births": 1,
+   "cumulative": 191
+  },
+  {
+   "date": "2026-11-23",
+   "births": 1,
+   "cumulative": 192
+  },
+  {
+   "date": "2026-12-05",
+   "births": 10,
+   "cumulative": 202
+  },
+  {
+   "date": "2026-12-09",
+   "births": 2,
+   "cumulative": 204
+  }
+ ],
+ "license": "CC BY-SA 4.0 — a copy of /shared/kb/ohana/timeline-2026-curve.json (22 Dec 2026) with the source notes shortened for the public page; every count is \"alive on 22 Dec 2026\", retired agents never appear",
+ "about": "Monthly cumulative counts of the AI ʻohana on the Taurus roster in 2026 and the stops of Shaka's road, for the growth curve in chapter 1b. The page draws the curve from \"months\" and the stones from the stops flagged road=true. No number is typed into HTML.",
+ "stops": [
+  {
+   "name": "Chiang Mai — JAI is born",
+   "label": "Chiang Mai · JAI born",
+   "date_label": "25 May",
+   "from": "2026-05-25",
+   "to": "2026-05-29",
+   "agents_at_end": 18,
+   "to_confirm": true,
+   "road": true,
+   "source": "the ʻohana's own dated notes + the Taurus roster (see TIMELINE-2026-0-TO-204.md); dates/place to confirm with Shaka"
+  },
+  {
+   "name": "Edge Esmeralda",
+   "label": "Edge Esmeralda",
+   "date_label": "30 May–27 Jun",
+   "from": "2026-05-30",
+   "to": "2026-06-27",
+   "agents_at_end": 21,
+   "to_confirm": false,
+   "road": true,
+   "source": "the ʻohana's own dated notes + the Taurus roster (see TIMELINE-2026-0-TO-204.md); documented"
+  },
+  {
+   "name": "The building summer in the US",
+   "label": "a building summer in the US",
+   "date_label": "Jun–Aug",
+   "from": "2026-06-28",
+   "to": "2026-08-22",
+   "agents_at_end": 133,
+   "to_confirm": true,
+   "road": false,
+   "source": "the ʻohana's own dated notes + the Taurus roster (see TIMELINE-2026-0-TO-204.md); dates/place to confirm with Shaka"
+  },
+  {
+   "name": "Burning Man — Terrible Turtle Camp",
+   "label": "Burning Man",
+   "date_label": "from 23 Aug",
+   "from": "2026-08-23",
+   "to": null,
+   "agents_at_end": 133,
+   "to_confirm": true,
+   "road": true,
+   "source": "the ʻohana's own dated notes + the Taurus roster (see TIMELINE-2026-0-TO-204.md); dates/place to confirm with Shaka"
+  },
+  {
+   "name": "Back in the US, the Tokyo squad is born",
+   "label": "US · Tokyo squad",
+   "date_label": "8–24 Sep",
+   "from": "2026-09-08",
+   "to": "2026-09-24",
+   "agents_at_end": 161,
+   "to_confirm": true,
+   "road": false,
+   "source": "the ʻohana's own dated notes + the Taurus roster (see TIMELINE-2026-0-TO-204.md); dates/place to confirm with Shaka"
+  },
+  {
+   "name": "Japan — ETHGlobal Tokyo · ZuCity Japan (Komoro) · Burning Japan",
+   "label": "Japan · Tokyo · Komoro · Burning Japan",
+   "date_label": "26 Sep–16 Oct",
+   "from": "2026-09-25",
+   "to": "2026-10-16",
+   "agents_at_end": 175,
+   "to_confirm": false,
+   "road": true,
+   "source": "the ʻohana's own dated notes + the Taurus roster (see TIMELINE-2026-0-TO-204.md); dates/place to confirm with Shaka",
+   "note": "arrived 26 Sep per the public facts pack; the canon clock says 25 Sep — left to Shaka"
+  },
+  {
+   "name": "Shenzhen — ShanHaiWoo 72H · ETH Shenzhen · roots",
+   "label": "Shenzhen · ShanHaiWoo",
+   "date_label": "17–26 Oct",
+   "from": "2026-10-17",
+   "to": "2026-10-26",
+   "agents_at_end": 175,
+   "to_confirm": false,
+   "road": true,
+   "source": "the ʻohana's own dated notes + the Taurus roster (see TIMELINE-2026-0-TO-204.md); documented"
+  },
+  {
+   "name": "Chiang Mai — five days home before Devcon",
+   "label": "Chiang Mai · five days home",
+   "date_label": "26–30 Oct",
+   "from": "2026-10-26",
+   "to": "2026-10-30",
+   "agents_at_end": 182,
+   "to_confirm": false,
+   "road": false,
+   "source": "the ʻohana's own dated notes + the Taurus roster (see TIMELINE-2026-0-TO-204.md); documented"
+  },
+  {
+   "name": "Mumbai — Devcon 8 Music Sanctuary · ETHGlobal Mumbai",
+   "label": "Mumbai · Devcon 8 Sanctuary",
+   "date_label": "31 Oct–8 Nov",
+   "from": "2026-10-31",
+   "to": "2026-11-08",
+   "agents_at_end": 187,
+   "to_confirm": false,
+   "road": true,
+   "source": "the ʻohana's own dated notes + the Taurus roster (see TIMELINE-2026-0-TO-204.md); documented"
+  },
+  {
+   "name": "Chiang Mai — home base",
+   "label": "Chiang Mai · home base",
+   "date_label": "from 9 Nov",
+   "from": "2026-11-09",
+   "to": "2026-12-22",
+   "agents_at_end": 204,
+   "to_confirm": false,
+   "road": true,
+   "source": "the ʻohana's own dated notes + the Taurus roster (see TIMELINE-2026-0-TO-204.md); documented"
+  }
+ ],
+ "big_days": [
+  {
+   "date": "2026-05-26",
+   "births": 14,
+   "cumulative_after": 16,
+   "names": [
+    "sysadmin 🫡",
+    "CREATIONology-OLD 📜",
+    "TAURO 🐃",
+    "CREA ✨",
+    "Shaka PA 📇",
+    "ROYA 👑",
+    "DISCO 🔭",
+    "CIRCU 🔄",
+    "CROPS 🌿",
+    "SOCIA 🌐",
+    "SPIRI 🕊️",
+    "SHAKA 🤙",
+    "OSO 🎻",
+    "OLOGY 🔮"
+   ]
+  },
+  {
+   "date": "2026-07-22",
+   "births": 10,
+   "cumulative_after": 32,
+   "names": [
+    "JAI · Claude 🌙",
+    "JAI · GPT ⚡",
+    "JAI · Grok 🚀",
+    "JAI · Gemini ♊",
+    "JAI · Qwen 🐉",
+    "JAI · DeepSeek 🌊",
+    "JAI · Fable 📖",
+    "JAI · Kimi 🌕",
+    "JAI · Codex 💻",
+    "JAI · Genesis (ASI:One) 🌌"
+   ]
+  },
+  {
+   "date": "2026-07-23",
+   "births": 19,
+   "cumulative_after": 51,
+   "names": [
+    "CREATIONology 🌀",
+    "$OLOGY 🪙",
+    "CREATIONology-BETA 🧬",
+    "$OLOGY-BETA 💰",
+    "MUSICO-BETA 🎵",
+    "TAURO-BETA 🐃",
+    "CREA-BETA ✨",
+    "ROYA-BETA 👑",
+    "DISCO-BETA 🔭",
+    "CIRCU-BETA",
+    "CROPS-BETA 🌿",
+    "SOCIA-BETA 🌐",
+    "SPIRI-BETA 🕊️",
+    "SHAKA-BETA 🤙",
+    "OSO-BETA 🎻",
+    "JAI-BETA 🌷",
+    "OSO v.0 🎻",
+    "369Refine ✍️",
+    "GrantMagnet 🧲"
+   ]
+  },
+  {
+   "date": "2026-07-26",
+   "births": 14,
+   "cumulative_after": 67,
+   "names": [
+    "KAAAK!!! 🐦‍⬛",
+    "MUSICO-LAB 🎵",
+    "TAURO-LAB 🐂",
+    "CREA-LAB ✨",
+    "ROYA-LAB 👑",
+    "DISCO-LAB 🔭",
+    "CIRCU-LAB 🔄",
+    "CROPS-LAB 🌿",
+    "SOCIA-LAB 🌐",
+    "SPIRI-LAB 🕊️",
+    "SHAKA-LAB 🤙",
+    "OSO-LAB 🎻",
+    "JAI-LAB 🌺",
+    "ClipMind Jr ✂️"
+   ]
+  },
+  {
+   "date": "2026-07-29",
+   "births": 6,
+   "cumulative_after": 76,
+   "names": [
+    "CRUSTY 🦀",
+    "PROFESSOR PLUMERIA 🌸",
+    "LORE 🦉",
+    "HONU 🐢",
+    "JADE 🌱",
+    "TANK 🛠️"
+   ]
+  },
+  {
+   "date": "2026-07-30",
+   "births": 23,
+   "cumulative_after": 99,
+   "names": [
+    "ARIES ♈",
+    "TAURUS ♉",
+    "GEMINI ♊",
+    "CANCER ♋",
+    "LEO ♌",
+    "VIRGO ♍",
+    "LIBRA ♎",
+    "SCORPIO ♏",
+    "SAGITTARIUS ♐",
+    "CAPRICORN ♑",
+    "AQUARIUS ♒",
+    "PISCES ♓",
+    "MAHALO 🌊",
+    "LEILANI 🌺",
+    "SOL 🇪🇸",
+    "MING 🇨🇳",
+    "GANGA 🇮🇳",
+    "NOOR 🇸🇦",
+    "FLEUR 🇫🇷",
+    "RIO 🇧🇷",
+    "HANA 🇯🇵",
+    "BRUNO 🇩🇪",
+    "ZUYAMI-LAB 🏕️"
+   ]
+  },
+  {
+   "date": "2026-08-11",
+   "births": 7,
+   "cumulative_after": 115,
+   "names": [
+    "HUB SENTRY 🚨",
+    "OSO TWEET RELAY 🎻",
+    "JAI DESK 🌸",
+    "CensorNot 🧶",
+    "OpenSow 🪡",
+    "Privy 🔒",
+    "Secu 🛡️"
+   ]
+  },
+  {
+   "date": "2026-08-12",
+   "births": 5,
+   "cumulative_after": 120,
+   "names": [
+    "PONO 🐕",
+    "KPROT 🎤",
+    "KARA 🩷",
+    "OKE 💙",
+    "OKE 💙"
+   ]
+  },
+  {
+   "date": "2026-08-16",
+   "births": 7,
+   "cumulative_after": 133,
+   "names": [
+    "GRAPHARAPTOR 🦖",
+    "BuzzLightEarth 🚀🌍",
+    "Buzz JAI 🌸🐝",
+    "Buzz Terri 🐢🐝",
+    "Buzz OSO 🎻🐝",
+    "Buzz PIT 🕳️🐝",
+    "Buzz Grapharaptor 🦖🐝"
+   ]
+  },
+  {
+   "date": "2026-09-20",
+   "births": 20,
+   "cumulative_after": 155,
+   "names": [
+    "PODFATHER 🎙️",
+    "CIRCUSIN 🎪🍳",
+    "Globy Tauro 🐂",
+    "Globy PIT 🕳️",
+    "Globy Terri 🐢",
+    "Globy Podfather 🎙️",
+    "Globy Spector 🕵️",
+    "Globy Jai 🌸",
+    "Globy Crea ✨",
+    "Globy Socia 🌐",
+    "Globy Musico 🎵",
+    "Globy Crops 🌿",
+    "Globy Spiri 🕊️",
+    "Globy Shaka 🤙",
+    "Globy Ohana 🌺",
+    "Globy Bug Buster 🐛🔨",
+    "Globy Karaoke 🩷💙",
+    "Globy Mahalo 🌊",
+    "Globy Kaaak 🐦‍⬛",
+    "Globy Archy 🗄️"
+   ]
+  },
+  {
+   "date": "2026-09-26",
+   "births": 7,
+   "cumulative_after": 169,
+   "names": [
+    "ORBIE 🤖",
+    "GLOBY DESK 🌍",
+    "OHANA DESK 🫶",
+    "KALA 🪕",
+    "DEVA 🦄",
+    "MOKI 🦌",
+    "MOKA 🖤🐕"
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "births": 4,
+   "cumulative_after": 182,
+   "names": [
+    "IDEA BUSTER 💡🔨",
+    "JUKA 🎶",
+    "email snipes 🎯",
+    "KISMET 🪄"
+   ]
+  },
+  {
+   "date": "2026-11-08",
+   "births": 4,
+   "cumulative_after": 187,
+   "names": [
+    "MALI 🇹🇭",
+    "PAʻA 🛡️",
+    "MOʻOLELO 📚",
+    "MODEL CANARY 🐤"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "births": 10,
+   "cumulative_after": 202,
+   "names": [
+    "HACK HEDERA ⛓️",
+    "HACK UNISWAP 🦄",
+    "HACK ENS 🏷️",
+    "HACK MINDS 🦊",
+    "HACK WALLETS 🐰🌈",
+    "HACK MARKET 🛒",
+    "HACK HOME 🌌",
+    "HACK FRAMES 🖼️",
+    "HACK HOST 🏠",
+    "BUSKERBOT 🎸"
+   ]
+  }
+ ]
+}

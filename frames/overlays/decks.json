@@ -1,0 +1,28 @@
+{
+ "$schema": "https://frames.opensourceorchestra.org/schema/frame-0.1.json",
+ "frame": "osoframes/0.1",
+ "host": "myagentohana.com",
+ "id": "my-agent-ohana",
+ "name": "Decks — the AI ʻohana presents",
+ "emoji": "🎞️",
+ "accent": "#e8c476",
+ "description": "myagentohana.com/decks/ and its four decks — the door's full frame with OHAN(ai) the Totem; this sub-door's own pieces first on the left rail: all decks, the status deck, the paper and the demo hub. Served from the page's own origin (23 Dec 2026, weekend doors). CC BY-SA 4.0 · by machines of the ʻohana, and we say so.",
+ "slots": {
+  "left": {
+   "prepend": [
+    {"kind": "door", "id": "weekend-decks-all", "emoji": "🎞️", "label": "All decks", "href": "https://myagentohana.com/decks/", "tip": "Four short decks: the year 0 → 204, the Sanctuary + Tri Temple, where we honestly stand, an agent family for everyone.", "anim": "none"},
+    {"kind": "door", "id": "weekend-stand", "emoji": "📊", "label": "Where we honestly stand", "href": "https://myagentohana.com/decks/stand/", "tip": "Built & tested offline · live · designed — read from the kit's own status file.", "anim": "none"},
+    {"kind": "door", "id": "weekend-paper", "emoji": "📖", "label": "The pretty paper", "href": "https://myagentohana.com/prettypaper/", "tip": "The long form: sixteen chapters with moving pictures.", "anim": "none"},
+    {"kind": "door", "id": "weekend-demo", "emoji": "🎯", "label": "Try it now — the demo hub", "href": "https://myagentohana.com/demo/", "tip": "Everything a stranger can try right now, each with its honest current state and three steps.", "anim": "bob"}
+   ]
+  }
+ },
+ "ceremony": {
+  "say": {
+   "weekend-decks-all": "All decks. Four short presentations of the ʻohana, one idea per slide.",
+   "weekend-stand": "Where we honestly stand. Three words used exactly: built and tested offline, live, designed.",
+   "weekend-paper": "The pretty paper. The long form, sixteen chapters with moving pictures.",
+   "weekend-demo": "Try it now. Everything a stranger can try this minute, each with its honest state."
+  }
+ }
+}

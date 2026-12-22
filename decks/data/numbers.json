@@ -1,0 +1,150 @@
+{
+ "spec": "ohana-numbers/0.1",
+ "license": "CC BY-SA 4.0",
+ "about": "Every number the decks show, with its source and the hour it was read. The pages fill [data-num] from this file; nothing is typed into HTML.",
+ "written_at": "2026-12-22T17:52:31Z",
+ "roster": {
+  "source": "Taurus Admin GET /api/agents — agents alive today (retired agents never appear)",
+  "read_at": "2026-12-22T17:00:38Z",
+  "total": 204,
+  "disabled": 9,
+  "roots": 21,
+  "first_agent": "JAI 🌺",
+  "first_agent_date": "2026-05-25",
+  "last_agents": "REM 🌙 + Ember 🔥",
+  "last_date": "2026-12-09"
+ },
+ "months": {
+  "2026-05": {
+   "month": "2026-05",
+   "cumulative": 18,
+   "births": 18
+  },
+  "2026-06": {
+   "month": "2026-06",
+   "cumulative": 21,
+   "births": 3
+  },
+  "2026-07": {
+   "month": "2026-07",
+   "cumulative": 99,
+   "births": 78
+  },
+  "2026-08": {
+   "month": "2026-08",
+   "cumulative": 133,
+   "births": 34
+  },
+  "2026-09": {
+   "month": "2026-09",
+   "cumulative": 170,
+   "births": 37
+  },
+  "2026-10": {
+   "month": "2026-10",
+   "cumulative": 182,
+   "births": 12
+  },
+  "2026-11": {
+   "month": "2026-11",
+   "cumulative": 192,
+   "births": 10
+  },
+  "2026-12": {
+   "month": "2026-12",
+   "cumulative": 204,
+   "births": 12
+  }
+ },
+ "story": {
+  "source": "/shared/kb/ohana/TIMELINE-2026-0-TO-204.md (22 Dec 2026) — checked against the roster",
+  "read_at": "2026-12-22T17:20:00Z",
+  "biggest_day": "2026-07-30",
+  "biggest_day_births": 23,
+  "july_births": 78,
+  "july_cumulative": 99,
+  "zodiac": 12,
+  "translators": 9,
+  "esmeralda_sessions": 149,
+  "esmeralda_hours": 122,
+  "esmeralda_transcripts": 138,
+  "esmeralda_cost_usd": 0,
+  "tokyo_squad": 20,
+  "tokyo_squad_date": "2026-09-20",
+  "hack_army": 10,
+  "hack_army_date": "2026-12-05",
+  "first_paid_date": "2026-08-14",
+  "quiet_from": "2026-08-16",
+  "quiet_to": "2026-09-12"
+ },
+ "kit": {
+  "source": "FULL-DEPLOYMENT-CHECKLIST-2026-12-22.md §0 + docs/STATUS.md (kit main 59425e9 public, 21 Dec 2026)",
+  "read_at": "2026-12-22T14:30:00Z",
+  "tests_pass": 5318,
+  "tests_fail": 0,
+  "laws_as_tests": 26,
+  "demo_claims": 32,
+  "demo_seconds": 3,
+  "repo": "github.com/Open-Source-Orchestra/ohana-sanctuary",
+  "public_commit": "59425e9",
+  "public_since": "2026-12-21"
+ },
+ "hedera": {
+  "source": "docs/STATUS.md hcs-anchor row + INTEGRATIONS-READINESS §3 (6 Dec 2026 anchors)",
+  "read_at": "2026-12-22T17:30:00Z",
+  "mainnet_topic": "0.0.10979578",
+  "testnet_topic": "0.0.11738114",
+  "anchors_written": 3,
+  "anchored_on": "2026-12-06"
+ },
+ "all204": {
+  "source": "ALL-204-PUBLIC-GOOD-PLAN-2026-12-23.md §1 (roster 22 Dec 16:56Z)",
+  "read_at": "2026-12-22T18:00:00Z",
+  "agents": 204,
+  "trees": 21,
+  "eligible": 200,
+  "private_by_law": 4,
+  "packs": 3,
+  "packs_missing": 197,
+  "village": 186,
+  "village_missing": 18,
+  "shelf": 3,
+  "shelf_drawn": 24,
+  "capsules": 0,
+  "set_mb": 2.3,
+  "rent_month_usdc": 0.35,
+  "rent_month_card": 5.35,
+  "anchors_once_usd": 0.06,
+  "batches": 9,
+  "lane_days": 9
+ },
+ "thirds": {
+  "source": "SOUL-TIERS-AND-FEE-2026-12-22.md §2 + THIRDS-V0.2 (21 Dec 2026)",
+  "read_at": "2026-12-22T17:30:00Z",
+  "tiers": "3 · 6 · 9",
+  "q3": "2-of-3",
+  "q6": "4-of-6",
+  "q9": "6-of-9",
+  "access": "2-of-3 keys",
+  "forget": "3-of-3 + 30 days",
+  "ceiling": 9
+ },
+ "atlas": {
+  "source": "https://myagentohana.com/doors/registry.json summary.public",
+  "read_at": "2026-12-22T17:52:31Z",
+  "public_doors": 451,
+  "live_doors": 451
+ },
+ "road": {
+  "source": "ROAD-TO-2027-FACTS (organisers' dates; no slot promised)",
+  "read_at": "2026-12-22T17:30:00Z",
+  "next_stone": "2026-12-29"
+ },
+ "integrations": {
+  "source": "INTEGRATIONS-READINESS-2026-12-23.md §0 summary table",
+  "read_at": "2026-12-22T17:30:00Z",
+  "metamask_friends": 13,
+  "world_apps": 9,
+  "hedera_mainnet": "LIVE"
+ }
+}
