@@ -17,6 +17,10 @@
 .opill-dot:focus-visible{outline:2px solid #e8c476;outline-offset:2px}
 .op-reserve{height:56px;flex:none}
 @media (max-width:720px){.op-reserve{height:150px}}  /* phones: the frame's pinned corners stack under the pill (frames §19 f) — the band keeps them off the words */
-@media (max-width:720px){.opill{right:10px}.opill-dot{right:16px}}
+/* phones (frames §19 f): the frame's pinned 🌊 steps 8 px below our box, but ITS tiny ✕ rides 11 px above the piece — so our box carries a
+   transparent 7-px bottom border (background-clip keeps it invisible): the frame's ✕ lands below our visible pill, and the container takes no
+   taps of its own (pointer-events) — OURS NEVER ON OURS, HIT-AREA law (22 Dec 2026 live check: 3-px overlap before this) */
+@media (max-width:720px){.opill{right:10px;border-bottom:7px solid transparent;background-clip:padding-box;-webkit-backdrop-filter:none;backdrop-filter:none;pointer-events:none}.opill button{pointer-events:auto}
+  .opill-dot{right:16px;border-bottom-width:9px;border-bottom-color:transparent;background-clip:padding-box;box-sizing:content-box;height:14px;width:14px}}
 @media print{.opill,.opill-dot,.op-reserve{display:none!important}}
 @media (prefers-reduced-motion:no-preference){.opill button{transition:background .15s ease}}
