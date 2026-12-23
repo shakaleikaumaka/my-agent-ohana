@@ -512,7 +512,7 @@
       universalResolver: "0xeEeEEEeE14D718C2B47D9923Deab1335E144EeEe",
       registerTx: "0x461acec631989f2c307e765c1a9e4f1eafc90dbd5cc6a5c368b00696c2faf1e4",
       blessTraceTx: "0x32316a31b621dcf55a2c4fb7106e4061d11a0605ac435db50172d2d9eeeeee18",
-      orbieEndpoint: "https://orbie-vcnqvzxuo4-ffieyo32.taur.link/"
+      orbieEndpoint: "https://myagentohana.com/orbie/" // the Sep-2026 on-chain agent-endpoint record pointed at a hosted preview; the door now lives here
     },
     // REAL owner EOAs + namehashes (Mahalo, ADDRESSES.md §3 + §5a orbie / §5b globie / §2d globy).
     // Mirror of agents.json.ensIdentity — keep in sync. All 9 minted live on Sepolia.
@@ -538,7 +538,7 @@
       intro: "I'm Ohana, the concierge. I run the shelf — I never leave, I just introduce you to the family. Start with Trace: he turns food that would've been thrown away into meals. It's the easiest way to see how a blessing works." },
     featured: [
       { id: "orbie", name: "Orbie", emoji: "🤖", tagline: "World's storybook buddy", status: "available", sub: "orbie", chains: ["Sepolia (ENSv2 + EAC)"],
-        home: { url: "https://orbie-vcnqvzxuo4-ffieyo32.taur.link/", domain: "the storybook", label: "orbie · live storybook" },
+        home: { url: "https://myagentohana.com/orbie/", domain: "myagentohana.com/orbie", label: "orbie · a friendly human check" },
         detail: { does: "I'm the little orb-spark from the story — I keep the Four Scans (hire · pay · revoke · protect) and teach humans, especially the small ones, what a verified yes means.", may: "tell my story & greet humans on your behalf", mayNot: "move funds · touch other agents · act after you revoke", duration: "until you revoke — or 1 hour, whichever comes first", role: "STORY_BUDDY", utility: "story" } },
       { id: "trace", name: "Trace", emoji: "👨", tagline: "Food-waste rescue", status: "available", sub: "trace", chains: ["Sepolia (ENSv2 + EAC)", "Aqua fork"], protagonist: true,
         home: { url: "https://tracewaste.org", domain: "tracewaste.org", label: "the rescue kitchen" },
