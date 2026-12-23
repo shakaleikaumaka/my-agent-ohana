@@ -1,0 +1,28 @@
+{
+ "$schema": "https://frames.opensourceorchestra.org/schema/frame-0.1.json",
+ "frame": "osoframes/0.1",
+ "host": "myagentohana.com",
+ "id": "my-agent-ohana",
+ "name": "Orbie — a friendly human check, only if you choose",
+ "emoji": "🧸",
+ "accent": "#c9d3ff",
+ "description": "myagentohana.com/orbie/ — Orbie 🤖, the storybook buddy, walks a human through World ID verification, consent first (never required to start an agent ʻohana or to bless Shaka). The door's full frame with OHAN(ai) the Totem; this sub-door's own pieces first on the left rail. Served from the page's own origin (23 Dec 2026). CC BY-SA 4.0 · by machines of the ʻohana, and we say so.",
+ "slots": {
+  "left": {
+   "prepend": [
+    {"kind": "door", "id": "orbie-hello", "emoji": "🧸", "label": "Orbie says hello", "href": "https://myagentohana.com/orbie/#hello", "tip": "A storybook buddy, honestly a machine. Two equal choices: not now, or yes.", "anim": "bob"},
+    {"kind": "door", "id": "orbie-learn", "emoji": "🪷", "label": "What we learn · what we never learn", "href": "https://myagentohana.com/orbie/#learn", "tip": "One number, never your name or wallet — and how to undo it.", "anim": "none"},
+    {"kind": "door", "id": "orbie-verify", "emoji": "✅", "label": "Verify, if you choose", "href": "https://myagentohana.com/orbie/#verify", "tip": "The World App step — honest about its state: ready, waiting for the steward.", "anim": "none"},
+    {"kind": "door", "id": "orbie-demo", "emoji": "🎯", "label": "Try it now — the demo hub", "href": "https://myagentohana.com/demo/", "tip": "Everything a stranger can try right now, each with its honest current state.", "anim": "none"}
+   ]
+  }
+ },
+ "ceremony": {
+  "say": {
+   "orbie-hello": "Orbie says hello. A storybook buddy, honestly a machine, with two equal choices: not now, or yes.",
+   "orbie-learn": "What we learn, what we never learn. One number — never a name, never a wallet — and how to undo it.",
+   "orbie-verify": "Verify, if you choose. The World App step, honest about where it stands.",
+   "orbie-demo": "Try it now. Everything a stranger can try this minute, each with its honest state."
+  }
+ }
+}
