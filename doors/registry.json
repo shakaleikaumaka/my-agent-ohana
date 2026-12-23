@@ -6,11 +6,11 @@
  "summary": {
   "primary": 74,
   "alias": 31,
-  "subpath": 160,
+  "subpath": 155,
   "hub": 4,
   "taurlink": 182,
-  "public": 451,
-  "live": 451,
+  "public": 446,
+  "live": 446,
   "repair": 0,
   "assets": 2,
   "preserved": 1
@@ -1206,30 +1206,6 @@
   },
   {
    "kind": "subpath",
-   "name": "https://myagentohana.com/pulse/",
-   "url": "https://myagentohana.com/pulse/",
-   "expected": 200,
-   "status": 200,
-   "ok": true,
-   "health": "LIVE",
-   "final": "https://myagentohana.com/pulse/",
-   "title": "PULSE OF THE ʻOHANA 🫀🌺 — the live nervous system of the pad",
-   "ms": 570
-  },
-  {
-   "kind": "subpath",
-   "name": "https://myagentohana.com/shanhaiwoo/",
-   "url": "https://myagentohana.com/shanhaiwoo/",
-   "expected": 200,
-   "status": 200,
-   "ok": true,
-   "health": "LIVE",
-   "final": "https://myagentohana.com/shanhaiwoo/",
-   "title": "山海坞 · ShanHaiWoo Shenzhen Map 🗺️",
-   "ms": 618
-  },
-  {
-   "kind": "subpath",
    "name": "https://myagentohana.com/taurus/",
    "url": "https://myagentohana.com/taurus/",
    "expected": 200,
@@ -1242,18 +1218,6 @@
   },
   {
    "kind": "subpath",
-   "name": "https://myagentohana.com/team/",
-   "url": "https://myagentohana.com/team/",
-   "expected": 200,
-   "status": 200,
-   "ok": true,
-   "health": "LIVE",
-   "final": "https://myagentohana.com/team/",
-   "title": "My Agent ʻOhana — The Team · ETHGlobal Tokyo 2026",
-   "ms": 617
-  },
-  {
-   "kind": "subpath",
    "name": "https://myagentohana.com/totem/",
    "url": "https://myagentohana.com/totem/",
    "expected": 200,
@@ -1263,30 +1227,6 @@
    "final": "https://myagentohana.com/totem/",
    "title": "Talk to the Totem — public Key-12 faces · My Agent ʻOhana",
    "ms": 999
-  },
-  {
-   "kind": "subpath",
-   "name": "https://myagentohana.com/village/",
-   "url": "https://myagentohana.com/village/",
-   "expected": 200,
-   "status": 200,
-   "ok": true,
-   "health": "LIVE",
-   "final": "https://myagentohana.com/village/",
-   "title": "The Village — every agent of the ʻohana · My Agent ʻOhana",
-   "ms": 829
-  },
-  {
-   "kind": "subpath",
-   "name": "https://myagentohana.com/voice/",
-   "url": "https://myagentohana.com/voice/",
-   "expected": 200,
-   "status": 200,
-   "ok": true,
-   "health": "LIVE",
-   "final": "https://myagentohana.com/voice/",
-   "title": "Voice Prompts — Shaka's words, open source · ʻOhana",
-   "ms": 797
   },
   {
    "kind": "subpath",

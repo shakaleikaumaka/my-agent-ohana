@@ -1,0 +1,128 @@
+/* myagentohana.com/hardware — one machine for the ʻohana · SPDX-License-Identifier: GPL-3.0-or-later
+   Copyright (C) 2026 Shaka Lei Kaumaka & the Open Source Orchestra ʻohana — built by machines of the ʻohana, and we say so.
+   Same tokens as /decks and /prettypaper. Laws kept: NO COVERED TEXT (the top strip is reserved for the language pill + the frame's corner),
+   every number from data/ (never typed), no external requests except the frame engine + the ʻŌlelo bridge + the gift rail after a tap,
+   prefers-reduced-motion respected (every drawing stands still in its finished state). */
+:root{--ink:#231b40;--paper:#fbf6ea;--plum:#161226;--plum2:#231b40;--gold:#e8c476;--lilac:#c9b8ee;--cream:#e9e1fb;--green:#1f6b4a;--red:#8a3f5c;--sand:#f6efdc;--mint:#8fe3b4;--sky:#9ad6ff;--rose:#ffb3c9;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans SC","Noto Sans Thai",sans-serif;--serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif","Noto Serif SC","Noto Serif Thai","Times New Roman",serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:var(--plum);color-scheme:dark;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;color:var(--cream);background:var(--plum);font:18px/1.5 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+a{color:var(--gold)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--ink);padding:8px 12px;border-radius:0 0 8px 0;z-index:10}
+.skip:focus{left:0}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.op-reserve{height:56px;flex:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px 48px}
+.kicker{font:700 12px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--lilac);margin:0 0 10px}
+h1{font:700 clamp(2rem,6vw,3.6rem)/1.08 var(--serif);margin:0 0 14px;color:#fff;letter-spacing:-.01em}
+h2{font:700 clamp(1.5rem,4vw,2.3rem)/1.15 var(--serif);margin:0 0 12px;color:#fff;letter-spacing:-.01em}
+h3{font:700 1.15rem/1.3 var(--serif);margin:0 0 8px;color:#fff}
+p{margin:0 0 12px}
+.lede{font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--cream);max-width:62ch}
+.small{font-size:.92rem;color:var(--lilac)}
+.dim{color:var(--lilac)}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;word-break:break-all}
+.honest{display:inline-block;background:rgba(232,196,118,.12);border:1px solid rgba(232,196,118,.55);border-radius:12px;padding:10px 14px;color:#fff;margin:6px 0 14px;max-width:70ch}
+.hero{padding:18px 0 10px}
+.hero .fig{margin:18px 0 6px}
+.sec{position:relative;margin:36px 0 0;padding:26px 0 8px;border-top:1px solid rgba(201,184,238,.25)}
+.sec .n{font:700 12px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.two{display:grid;gap:22px;grid-template-columns:1fr;align-items:start}
+@media (min-width:820px){.two{grid-template-columns:3fr 2fr}.two.flip{grid-template-columns:2fr 3fr}.two.flip .fig{order:-1}}
+.fig{margin:0;background:var(--plum2);border:1px solid rgba(232,196,118,.3);border-radius:18px;padding:14px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.fig svg{display:block;width:100%;height:auto}
+.fig figcaption{font-size:.85rem;color:var(--lilac);margin-top:8px}
+ul.list{margin:0 0 12px;padding-left:1.2em}
+ul.list li{margin:5px 0}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;background:rgba(255,255,255,.08);padding:1px 6px;border-radius:6px;color:#fff}
+.badge{display:inline-block;font:700 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:999px;border:1px solid currentColor;margin:0 8px 8px 0;vertical-align:middle}
+.badge.live{color:var(--mint)}
+.badge.wish{color:var(--rose)}
+.badge.read{color:var(--sky)}
+
+/* ── tiers ── */
+.tiers{display:grid;gap:18px;grid-template-columns:1fr;margin:18px 0 8px}
+@media (min-width:900px){.tiers{grid-template-columns:1fr 1fr 1fr}}
+.tier{position:relative;background:var(--plum2);border:1px solid rgba(232,196,118,.35);border-radius:18px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.tier .em{font-size:1.9rem;line-height:1}
+.tier .price{font:700 clamp(2rem,5vw,2.8rem)/1 var(--serif);color:var(--gold);letter-spacing:-.02em;margin:4px 0 0}
+.tier .price small{display:block;font:600 .8rem/1.4 var(--sans);color:var(--lilac);letter-spacing:0;margin-top:6px}
+.tier .machine{color:#fff;font-weight:600}
+.tier dl{margin:4px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:.92rem}
+.tier dt{color:var(--lilac)}
+.tier dd{margin:0;color:var(--cream)}
+.tier .src{font-size:.82rem;color:var(--lilac);margin-top:auto;padding-top:8px;border-top:1px dashed rgba(201,184,238,.35)}
+.tier .src a{color:var(--lilac)}
+.tier .alt{font-size:.9rem;background:rgba(255,255,255,.04);border-radius:12px;padding:10px 12px}
+.tier .recipes code{display:inline-block;margin:2px 4px 2px 0}
+
+/* ── the gift door ── */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:14px;border:1px solid transparent;background:linear-gradient(90deg,#ff8fab,#ffd166);color:#1a0b2e;font:700 1rem/1 var(--sans);cursor:pointer;text-decoration:none}
+.btn:hover{filter:brightness(1.06)}.btn:active{transform:scale(.97)}
+.btn:disabled{opacity:.55;cursor:wait;transform:none}
+.btn--ghost{background:rgba(255,255,255,.06);color:#f6efff;border-color:rgba(255,255,255,.25)}
+.btn--ghost:hover{background:rgba(255,255,255,.12)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.gift-box{position:relative;background:var(--plum2);border:1px solid rgba(143,227,255,.4);border-radius:18px;padding:18px;margin:14px 0}
+.gift-box .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.35);color:#fff;font:700 18px/1 var(--sans);cursor:pointer}
+.gift-box .x:hover{background:rgba(0,0,0,.55)}
+.step{margin:14px 0}
+.lbl{font-weight:700;color:#fff;margin:0 0 8px}
+.lbl .num{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--gold);color:var(--ink);font:700 .85rem/1 var(--sans);margin-right:8px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:44px;min-width:72px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.25);color:#fff;font:700 1rem/1 var(--sans);cursor:pointer}
+.chip[aria-checked="true"]{background:linear-gradient(90deg,#ff8fab,#ffd166);color:#1a0b2e;border-color:transparent}
+.chip:active{transform:scale(.96)}
+.money{display:inline-flex;align-items:center;gap:4px;background:rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:0 10px;min-height:44px}
+.money input{width:120px;background:none;border:none;color:#fff;font:inherit;font-size:1.05rem;font-weight:700;min-height:42px}
+.money input:focus{outline:none}
+.money:focus-within{border-color:#ffd166}
+.will{display:grid;gap:14px;margin-top:12px;padding:14px;border-radius:16px;background:rgba(143,227,255,.08);border:1px solid rgba(143,227,255,.35)}
+.will ol{padding-left:1.2em;display:grid;gap:6px;font-size:.95rem;margin:0}
+.friend-big{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:.85rem;color:#bfb3d9}
+.friend-big>div{min-height:120px}
+.say{margin-top:10px;font-weight:600;min-height:1.4em;word-break:break-word}
+.say:empty{display:none}
+.teach{position:relative;margin-top:12px;padding:14px 56px 14px 14px;border-radius:16px;background:rgba(255,209,102,.08);border:1px solid rgba(255,209,102,.4)}
+.progress{margin:12px 0 4px}
+.bar{height:14px;border-radius:999px;background:rgba(255,255,255,.1);overflow:hidden;border:1px solid rgba(232,196,118,.35)}
+.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff8fab,#ffd166);transition:width .6s ease}
+@media (prefers-reduced-motion:reduce){.bar>i{transition:none}}
+.addr{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:8px 12px;margin:6px 0 10px}
+
+footer.credit{border-top:1px solid rgba(201,184,238,.3);margin-top:36px;padding-top:16px;font-size:.9rem;color:var(--lilac)}
+footer.credit p{margin:0 0 6px}
+
+/* ── the four drawings (CSS animations; still under reduced motion) ── */
+.totem-face{opacity:.25;animation:face 6s ease-in-out infinite}
+.totem-face:nth-child(1){animation-delay:0s}.totem-face:nth-child(2){animation-delay:1s}.totem-face:nth-child(3){animation-delay:2s}
+.totem-face:nth-child(4){animation-delay:3s}.totem-face:nth-child(5){animation-delay:4s}.totem-face:nth-child(6){animation-delay:5s}
+@keyframes face{0%,100%{opacity:.25}16%{opacity:1}40%{opacity:.35}}
+.totem-glow{opacity:.5;animation:glow 6s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:.4}50%{opacity:.9}}
+.cloud{animation:cloud 9s ease-in-out infinite}
+@keyframes cloud{0%,30%{fill:#c9b8ee;opacity:.95}50%,80%{fill:#3a3352;opacity:.55}100%{fill:#c9b8ee;opacity:.95}}
+.cloud-x{opacity:0;animation:cloudx 9s ease-in-out infinite}
+@keyframes cloudx{0%,38%{opacity:0}50%,78%{opacity:1}90%,100%{opacity:0}}
+.bell{transform-origin:50% 12%;animation:ring 1.6s ease-in-out infinite}
+@keyframes ring{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}
+.box-led{animation:led 1.2s steps(2,end) infinite}
+@keyframes led{to{opacity:.3}}
+.hand{transform-origin:100px 100px;animation:spin 24s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hand-h{transform-origin:100px 100px;animation:spin 288s linear infinite}
+.grow{transform-origin:50% 100%;animation:grow 2.4s cubic-bezier(.2,.8,.2,1) both}
+.grow.g2{animation-delay:.4s}.grow.g3{animation-delay:.8s}
+@keyframes grow{from{transform:scaleY(.08)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){
+  .totem-face,.totem-glow,.cloud,.cloud-x,.bell,.box-led,.hand,.hand-h,.grow{animation:none!important}
+  .totem-face{opacity:1}.totem-glow{opacity:.8}.cloud{fill:#3a3352;opacity:.55}.cloud-x{opacity:1}.grow{transform:none}
+}
+@media (max-width:720px){.hero{padding-top:18px}}
+
+/* the kit's wallet-friends picker on this dark page */
+.wf-picker{color:#1a0b2e}
+.wf-picker-title{color:#1a0b2e!important}

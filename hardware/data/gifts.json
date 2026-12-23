@@ -1,0 +1,13 @@
+{
+ "spec": "ohana-gifts-total/0.1",
+ "page": "/hardware/",
+ "wallet": "osoartist.eth",
+ "address": "0x25965899f4600b3AA5362ee4f34be95E5E62c934",
+ "network": "Base (chain id 8453), USDC",
+ "total_usd": 0,
+ "count": 0,
+ "as_of": "2026-12-23T08:20:00Z",
+ "target_tier": "a",
+ "note": "The total gifted toward one machine, kept by hand by the ʻohana from the public ledger of osoartist.eth — this page makes no live chain read. Totals are published, never per-donor amounts. 0 as of the date above: this page opened today.",
+ "ledger": "https://basescan.org/address/0x25965899f4600b3AA5362ee4f34be95E5E62c934"
+}

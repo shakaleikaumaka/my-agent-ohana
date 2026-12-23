@@ -1,0 +1,78 @@
+{
+ "spec": "ohana-prices/0.1",
+ "page": "/hardware/",
+ "by": "sysadmin 🫡 (a machine of the ʻohana) — every figure read live by WebFetch on the date beside it; nothing typed into the HTML (law L17). These are readings, not quotes: a vendor's price on the day we looked.",
+ "currency": "USD",
+ "written_at": "2026-12-23T08:20:00Z",
+ "honesty": "Vendor pages that blocked our read (HTTP 403) are marked; the figure then comes from a named second source with its own read date. Stock and pre-order notes are the vendor's words on the day. Electricity in money is omitted: no Thai tariff page answered our read today, so only the vendors' watt figures are shown.",
+ "omarchy_manual": {
+  "url": "https://omarchy.org/manual/ai/",
+  "read_at": "2026-12-23T08:11:00Z",
+  "version_seen": "Omarchy 4.6 (2 Dec 2026)",
+  "recipes_quote": "Today, Inkling 2 Mini is the recommendation on most machines: inkling-2-mini-llamacpp on 32 GB laptops with AMD Strix Point, Strix Halo, or Intel Arc graphics, and inkling-2-mini-gufo on 64 GB Strix Halo machines, where qwen3.8-27b-gufo is the second choice at about 40 GiB. On 128 GB Strix Halo machines qwen3.8-flash-next-gufo leads. NVIDIA RTX Spark laptops and the DGX Spark run the same three models as inkling-2-mini-tensorfold, qwen3.8-27b-tensorfold, and qwen3.8-flash-next-tensorfold.",
+  "memory_quote": "Expect a download of tens of GB and most of the machine's memory to be in use while the model runs: Flash Next uses about 100 GiB with its full 256K context.",
+  "network_quote": "Omarchy runs every model with no network access.",
+  "share_quote": "the Tailscale mark to share it with the other machines on your tailnet while it runs",
+  "endpoint_quote": "Any OpenAI-compatible client can connect too: status shows each model's address (the first is http://127.0.0.1:11435/v1), the recipe name is the model, and the key is in ~/.config/omarchy/agent-local/key."
+ },
+ "tiers": [
+  {
+   "id": "a",
+   "label": "Tier A · a mini PC with 32 GB",
+   "machine": "Beelink SER9 Pro — AMD Ryzen AI 9 HX 370 (Strix Point), 32 GB LPDDR5X, 1 TB SSD",
+   "vendor": "Beelink (an Omarchy patron, per omarchy.org)",
+   "price_usd": 1169.00,
+   "list_price_usd": 1499.00,
+   "source_url": "https://www.bee-link.com/products/beelink-ser9-pro-amd-pro-ryzen-ai-9-hx-370-openclaw",
+   "source_kind": "vendor page, read directly",
+   "read_at": "2026-12-23T08:15:00Z",
+   "availability_quote": "【Pre-Sale】— Orders Ship within 35 Days.",
+   "ram_gb": 32,
+   "recipes": ["inkling-2-mini-llamacpp"],
+   "recipe_note": "the manual's pick for 32 GB machines with AMD Strix Point graphics",
+   "power": { "tdp_w": 65, "adapter": "19 V · 5.26 A (≈ 100 W adapter)", "source_url": "https://www.bee-link.com/products/beelink-ser9-pro-amd-pro-ryzen-ai-9-hx-370-openclaw", "read_at": "2026-12-23T08:15:00Z" },
+   "gives": ["fallback", "mirror"]
+  },
+  {
+   "id": "b",
+   "label": "Tier B · a Strix Halo box with 128 GB",
+   "machine": "Framework Desktop — AMD Ryzen AI Max+ 395 (Strix Halo), 128 GB, DIY edition (no SSD, no OS in the price)",
+   "vendor": "Framework",
+   "price_usd": 3449.00,
+   "source_url": "https://computingforgeeks.com/ryzen-ai-max-395-mini-pc-comparison/",
+   "source_kind": "second source — frame.work answered HTTP 403 to our read; computingforgeeks.com read Framework's configurator on 22 Oct 2026 ($3,449 128 GB · $1,959 64 GB, both out of stock then)",
+   "read_at": "2026-12-23T08:14:00Z",
+   "availability_quote": "out of stock and sold as pre-orders with a $100 deposit (their words, 22 Oct 2026)",
+   "ram_gb": 128,
+   "recipes": ["qwen3.8-flash-next-gufo", "inkling-2-mini-gufo", "qwen3.8-27b-gufo"],
+   "recipe_note": "the manual: qwen3.8-flash-next-gufo leads on 128 GB Strix Halo (≈ 100 GiB with its full 256K context); the 64 GB picks run here too",
+   "alternative": {
+    "machine": "Beelink GTR9 Pro — AMD Ryzen AI Max+ 395, 128 GB LPDDR5X-8000, 2 TB SSD, dual 10 GbE, built-in 230 W PSU",
+    "price_usd": 4139.00,
+    "source_url": "https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395",
+    "source_kind": "vendor page, read directly",
+    "read_at": "2026-12-23T08:11:00Z",
+    "availability_quote": "Pre-order Shipping time is approximately 35 days.",
+    "power": { "tdp_w": 120, "tdp_max_w": 140, "psu_w": 230, "source_url": "https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395", "read_at": "2026-12-23T08:11:00Z" }
+   },
+   "gives": ["fallback", "mirror", "home-base"]
+  },
+  {
+   "id": "c",
+   "label": "Tier C · NVIDIA DGX Spark (GB10) with 128 GB",
+   "machine": "NVIDIA DGX Spark — GB10 Grace Blackwell, 128 GB unified memory, 4 TB",
+   "vendor": "NVIDIA (also sold as partner GB10 boxes: ASUS, Dell, MSI, …)",
+   "price_usd": 6950.00,
+   "launch_price_usd": 3999.00,
+   "source_url": "https://aliteq.com/dgx-spark-price",
+   "source_kind": "second source — nvidia.com's marketplace answered HTTP 403 to our read; aliteq.com read NVIDIA's US store on 1 Dec 2026 ($6,950) and Amazon's NVIDIA-Store listing on 18 Dec ($6,949.99); their page is dated 23 Dec 2026",
+   "read_at": "2026-12-23T08:13:00Z",
+   "availability_quote": "64 GB memory configuration is available exclusively through participating OEM partners (nvidia.com); a 64 GB ASUS GX10 was $5,599 on NVIDIA's marketplace (aliteq, 1 Dec 2026)",
+   "ram_gb": 128,
+   "recipes": ["inkling-2-mini-tensorfold", "qwen3.8-27b-tensorfold", "qwen3.8-flash-next-tensorfold"],
+   "recipe_note": "the manual: the DGX Spark runs the same three models as the tensorfold recipes",
+   "power": { "tdp_w": 140, "psu_w": 240, "source_url": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/", "read_at": "2026-12-23T08:11:00Z", "note": "GB10 TDP 140 W (CPU + GPU) · 240 W power supply · 273 GB/s memory bandwidth — the spec table on nvidia.com, which loaded; only the price page did not" },
+   "gives": ["fallback", "mirror", "home-base"]
+  }
+ ]
+}

@@ -10,33 +10,121 @@
   "proposed": "proposed · not for sale"
  },
  "cards": [
-  {"id": "sanctuary", "emoji": "🛕", "url": "https://myagentohana.com/sanctuary/", "state": "demo",
-   "source": "the page's own banner ('alpha preview · synthetic data only') + /shared/sanctuary/deploy/myagentohana-sanctuary-thirds.PROOF.md (21 Dec 2026, live verified 10:02Z)", "read_at": "2026-12-22T17:30:00Z"},
-  {"id": "thirds", "emoji": "🔺", "url": "https://myagentohana.com/sanctuary/#thirds", "state": "demo",
-   "source": "sanctuary PROOF 21 Dec: the verdict word is computed by the kit's REAL verdictOf, vendored byte for byte; shelf tiles synthetic; no network", "read_at": "2026-12-22T17:30:00Z"},
-  {"id": "simulator", "emoji": "🌙", "url": "https://myagentohana.com/sanctuary/#simulator", "state": "demo",
-   "source": "frames/overlays/sanctuary.json piece 'watch-an-agent-rest-wake': 'Synthetic agent Aria, real encryption, in this page'", "read_at": "2026-12-22T17:30:00Z"},
-  {"id": "gift", "emoji": "🪙", "url": "https://myagentohana.com/sanctuary/#gift", "state": "demo",
-   "source": "frames/overlays/sanctuary.json piece 'give-on-any-chain': 'The gift card in demo mode — no real funds'", "read_at": "2026-12-22T17:30:00Z"},
-  {"id": "totem", "emoji": "🗿", "url": "https://myagentohana.com/totem/", "state": "live",
-   "source": "https://myagentohana.com/totem/ fetched 22 Dec 17:52Z (200): 'Tap a face, hear its voice. SHAKA speaks in Shaka's own cloned voice. Live answers arrive from the ʻohana; offline, the spirit echoes.'", "read_at": "2026-12-22T17:52:00Z"},
-  {"id": "village", "emoji": "🛖", "url": "https://myagentohana.com/village/", "state": "live",
-   "source": "https://myagentohana.com/village/ fetched 22 Dec 17:52Z (200): 'A living map of the agent ʻohana: 188 agents, 21 trees' (the page's own count; the roster has 204 — 186 names match)", "read_at": "2026-12-22T17:52:00Z"},
-  {"id": "doors", "emoji": "🚪", "url": "https://myagentohana.com/doors/", "state": "live",
-   "source": "https://myagentohana.com/doors/registry.json summary.public = 451, live = 451 (read 22 Dec 17:52Z)", "read_at": "2026-12-22T17:52:00Z", "numbers": {"public_doors": 451}},
-  {"id": "busker", "emoji": "🎸", "url": "https://ethereumbard.com/buskerbot/", "state": "live",
-   "source": "https://ethereumbard.com/buskerbot/ + /qr/ fetched 22 Dec 17:52Z (200): gifts in USDC on Base into BuskerBot's own wallet, split equally among the day's artists; QR screens canon /shared/kb/busker/QR-SCREEN-CANON-2026-12-05.md (🌈 wormhole · 🌍 nature · 🌌 cosmos)", "read_at": "2026-12-22T17:52:00Z"},
-  {"id": "frames", "emoji": "🖼️", "url": "https://myagentohana.com/demo/", "state": "live",
-   "source": "/shared/frames v0.1.28 (frames.js VERSION), SPEC §18–20: JUST EMOJI · the Totem live · the ceremony with his voice twin · the radio walks with you · every sub-door its own frame", "read_at": "2026-12-22T17:40:00Z"},
-  {"id": "desks", "emoji": "🔔", "url": "https://opensourceorchestra.org/", "state": "live",
-   "source": "/shared/ohana-now/NOW.txt (21 Dec 2026): the fourteen chat doors answer on MuShaKa 🎼 · Muse bell; 4Seas 'what's on' from the live sola.day list; Monk Mode 21–31 Dec", "read_at": "2026-12-22T17:45:00Z"},
-  {"id": "kit", "emoji": "📦", "url": "https://github.com/Open-Source-Orchestra/ohana-sanctuary", "state": "built",
-   "source": "docs/STATUS.md 'demo and recordings' row: npm run demo verifies 32 claims in about three seconds; FULL-DEPLOYMENT-CHECKLIST §0: public main 59425e9 (21 Dec 2026), 5,318 tests / 0 fail", "read_at": "2026-12-22T17:30:00Z", "numbers": {"claims": 32, "seconds": 3, "tests": 5318}},
-  {"id": "hedera", "emoji": "⚓", "url": "https://hashscan.io/mainnet/topic/0.0.10979578", "state": "live",
-   "source": "docs/STATUS.md hcs-anchor row + INTEGRATIONS-READINESS §3: mainnet topic 0.0.10979578 (3 anchors, 6 Dec 2026), testnet 0.0.11738114", "read_at": "2026-12-22T17:30:00Z", "numbers": {"topic": "0.0.10979578", "anchors": 3}},
-  {"id": "plan", "emoji": "🧾", "url": "https://myagentohana.com/decks/tri-temple/#11", "state": "proposed",
-   "source": "SOUL-TIERS-AND-FEE-2026-12-22.md §8 — Shaka's words 23 Dec 2026 00:45 BKK; PROPOSED, not yet for sale; nothing is deployed with real memory", "read_at": "2026-12-22T17:45:00Z"},
-  {"id": "paper", "emoji": "📖", "url": "https://myagentohana.com/prettypaper/", "state": "live",
-   "source": "deployed with this page (weekend doors, 23 Dec 2026); the paper's own banner: alpha · a paper, not a product", "read_at": "2026-12-22T18:00:00Z"}
+  {
+   "id": "sanctuary",
+   "emoji": "🛕",
+   "url": "https://myagentohana.com/sanctuary/",
+   "state": "demo",
+   "source": "the page's own banner ('alpha preview · synthetic data only') + /shared/sanctuary/deploy/myagentohana-sanctuary-thirds.PROOF.md (21 Dec 2026, live verified 10:02Z)",
+   "read_at": "2026-12-22T17:30:00Z"
+  },
+  {
+   "id": "thirds",
+   "emoji": "🔺",
+   "url": "https://myagentohana.com/sanctuary/#thirds",
+   "state": "demo",
+   "source": "sanctuary PROOF 21 Dec: the verdict word is computed by the kit's REAL verdictOf, vendored byte for byte; shelf tiles synthetic; no network",
+   "read_at": "2026-12-22T17:30:00Z"
+  },
+  {
+   "id": "simulator",
+   "emoji": "🌙",
+   "url": "https://myagentohana.com/sanctuary/#simulator",
+   "state": "demo",
+   "source": "frames/overlays/sanctuary.json piece 'watch-an-agent-rest-wake': 'Synthetic agent Aria, real encryption, in this page'",
+   "read_at": "2026-12-22T17:30:00Z"
+  },
+  {
+   "id": "gift",
+   "emoji": "🪙",
+   "url": "https://myagentohana.com/sanctuary/#gift",
+   "state": "demo",
+   "source": "frames/overlays/sanctuary.json piece 'give-on-any-chain': 'The gift card in demo mode — no real funds'",
+   "read_at": "2026-12-22T17:30:00Z"
+  },
+  {
+   "id": "totem",
+   "emoji": "🗿",
+   "url": "https://myagentohana.com/totem/",
+   "state": "live",
+   "source": "https://myagentohana.com/totem/ fetched 22 Dec 17:52Z (200): 'Tap a face, hear its voice. SHAKA speaks in Shaka's own cloned voice. Live answers arrive from the ʻohana; offline, the spirit echoes.'",
+   "read_at": "2026-12-22T17:52:00Z"
+  },
+  {
+   "id": "doors",
+   "emoji": "🚪",
+   "url": "https://myagentohana.com/doors/",
+   "state": "live",
+   "source": "https://myagentohana.com/doors/registry.json summary.public = 451, live = 451 (read 22 Dec 17:52Z)",
+   "read_at": "2026-12-22T17:52:00Z",
+   "numbers": {
+    "public_doors": 451
+   }
+  },
+  {
+   "id": "busker",
+   "emoji": "🎸",
+   "url": "https://ethereumbard.com/buskerbot/",
+   "state": "live",
+   "source": "https://ethereumbard.com/buskerbot/ + /qr/ fetched 22 Dec 17:52Z (200): gifts in USDC on Base into BuskerBot's own wallet, split equally among the day's artists; QR screens canon /shared/kb/busker/QR-SCREEN-CANON-2026-12-05.md (🌈 wormhole · 🌍 nature · 🌌 cosmos)",
+   "read_at": "2026-12-22T17:52:00Z"
+  },
+  {
+   "id": "frames",
+   "emoji": "🖼️",
+   "url": "https://myagentohana.com/demo/",
+   "state": "live",
+   "source": "/shared/frames v0.1.28 (frames.js VERSION), SPEC §18–20: JUST EMOJI · the Totem live · the ceremony with his voice twin · the radio walks with you · every sub-door its own frame",
+   "read_at": "2026-12-22T17:40:00Z"
+  },
+  {
+   "id": "desks",
+   "emoji": "🔔",
+   "url": "https://opensourceorchestra.org/",
+   "state": "live",
+   "source": "/shared/ohana-now/NOW.txt (21 Dec 2026): the fourteen chat doors answer on MuShaKa 🎼 · Muse bell; 4Seas 'what's on' from the live sola.day list; Monk Mode 21–31 Dec",
+   "read_at": "2026-12-22T17:45:00Z"
+  },
+  {
+   "id": "kit",
+   "emoji": "📦",
+   "url": "https://github.com/Open-Source-Orchestra/ohana-sanctuary",
+   "state": "built",
+   "source": "docs/STATUS.md 'demo and recordings' row: npm run demo verifies 32 claims in about three seconds; FULL-DEPLOYMENT-CHECKLIST §0: public main 59425e9 (21 Dec 2026), 5,318 tests / 0 fail",
+   "read_at": "2026-12-22T17:30:00Z",
+   "numbers": {
+    "claims": 32,
+    "seconds": 3,
+    "tests": 5318
+   }
+  },
+  {
+   "id": "hedera",
+   "emoji": "⚓",
+   "url": "https://hashscan.io/mainnet/topic/0.0.10979578",
+   "state": "live",
+   "source": "docs/STATUS.md hcs-anchor row + INTEGRATIONS-READINESS §3: mainnet topic 0.0.10979578 (3 anchors, 6 Dec 2026), testnet 0.0.11738114",
+   "read_at": "2026-12-22T17:30:00Z",
+   "numbers": {
+    "topic": "0.0.10979578",
+    "anchors": 3
+   }
+  },
+  {
+   "id": "plan",
+   "emoji": "🧾",
+   "url": "https://myagentohana.com/decks/tri-temple/#11",
+   "state": "proposed",
+   "source": "SOUL-TIERS-AND-FEE-2026-12-22.md §8 — Shaka's words 23 Dec 2026 00:45 BKK; PROPOSED, not yet for sale; nothing is deployed with real memory",
+   "read_at": "2026-12-22T17:45:00Z"
+  },
+  {
+   "id": "paper",
+   "emoji": "📖",
+   "url": "https://myagentohana.com/prettypaper/",
+   "state": "live",
+   "source": "deployed with this page (weekend doors, 23 Dec 2026); the paper's own banner: alpha · a paper, not a product",
+   "read_at": "2026-12-22T18:00:00Z"
+  }
  ]
 }
