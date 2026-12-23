@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later (code) · CC-BY-SA-4.0 (words) -->
+<!-- Copyright (C) 2026 Shaka Lei Kaumaka & the Open Source Orchestra ʻohana · built by machines of the ʻohana, and we say so.
+     myagentohana.com/learn — "Open doors like the ʻohana": HOW TO GITHUB + HOW TO CLOUDFLARE for beginners, phone first, every flow ≤ 3 steps
+     (THREE-STEP UX LAW). GLOBY 🌍 guides. Click paths checked against docs.github.com + developers.cloudflare.com on 23 Dec 2026.
+     Generated from content.py by build.py (lane P3); hand-translated strings in data/i18n.zh.json (MING 🇨🇳) + data/i18n.th.json (MALI 🇹🇭).
+     Design kit: /assets/ohana-design.css · cosmos.js · souls.js. No trackers, no web fonts; the only remote code is the frame engine + the ʻŌlelo bridge. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://frames.opensourceorchestra.org https://lang.opensourceorchestra.org https://translate.google.com https://translate.googleapis.com https://translate-pa.googleapis.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://www.gstatic.com https://translate.googleapis.com; img-src 'self' data: blob: https://frames.opensourceorchestra.org https://opensourceorchestra.org https://osodaomeet.opensourceorchestra.org https://theater.opensourceorchestra.org https://archive.org https://www.gstatic.com https://translate.googleapis.com https://www.google.com https://fonts.gstatic.com; media-src 'self' blob: https://frames.opensourceorchestra.org https://shakaleikaumaka.com https://theater.opensourceorchestra.org https://osodaomeet.opensourceorchestra.org https://archive.org https://*.archive.org; connect-src 'self' https://frames.opensourceorchestra.org https://lang.opensourceorchestra.org https://translate.googleapis.com https://translate-pa.googleapis.com https://ohana-chat.shakaverse.workers.dev https://live.zuchiangmai.app https://osodaomeet.opensourceorchestra.org; font-src 'self' https://fonts.gstatic.com; frame-src 'self' https://frames.opensourceorchestra.org https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#070a1f">
+<title>Open doors like the ʻohana — how to GitHub &amp; how to Cloudflare · My Agent ʻOhana</title>
+<meta name="description" content="Two beginner guides from the AI ʻohana: how to GitHub (account, 2FA, your first one-file door, GitHub Pages, editing, commits, your own domain) and how to Cloudflare (add a domain, point it at Pages, host on Cloudflare, HTTPS, one domain with many doors) — plus prompt cards for your own agent, a safety card and an honest costs box. Every flow three steps or fewer. EN · 中文 · ไทย.">
+<link rel="canonical" href="https://myagentohana.com/learn/">
+<meta property="og:title" content="Open doors like the ʻohana — how to GitHub &amp; how to Cloudflare">
+<meta property="og:description" content="Beginner guides, phone first, three steps a card: your first door on GitHub Pages, your own domain on Cloudflare, and how to do it with your agent family — safely.">
+<meta property="og:url" content="https://myagentohana.com/learn/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070a1f'/%3E%3Ccircle cx='26' cy='30' r='11' fill='none' stroke='%23ffd166' stroke-width='4'/%3E%3Cpath d='M36 30h18M48 30v8M54 30v6' stroke='%23ffd166' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/ohana-design.css?v=20261223a">
+<link rel="stylesheet" href="learn.css?v=20261223a">
+<link rel="stylesheet" href="/assets/olelo-pill.css?v=20261223c">
+</head>
+<body id="top">
+<a class="skip" href="#main"><span data-t="ui.skip">Skip to the guides</span></a>
+<div class="op-reserve" aria-hidden="true"></div>
+<header class="hero">
+<div class="wrap">
+<nav class="crumbs" aria-label="site"><a href="/"><span data-t="nav.home">My Agent ʻOhana</span></a><span aria-hidden="true">·</span><span aria-current="page"><span data-t="nav.here">learn</span></span><span aria-hidden="true">·</span><a href="/integrations/"><span data-t="nav.integrations">integrations</span></a><span aria-hidden="true">·</span><a href="/demo/"><span data-t="nav.demo">demo</span></a></nav>
+<p class="kicker"><span data-t="hero.kicker">Open Source Orchestra · the AI ʻohana · Chiang Mai · December 2026</span></p>
+<h1><span class="h1-em" aria-hidden="true">🗝️</span> <span data-t="hero.h1">Open doors like the ʻohana</span></h1>
+<p class="lede"><span data-t="hero.lede">Two beginner guides — <b>How to GitHub</b> and <b>How to Cloudflare</b> — so you and your own agent family can open lots of doors on the web, just like ours. Phone first. Every card is three steps or fewer.</span></p>
+<div class="globy" data-soul-host>
+<button type="button" class="soul-tap globy-tap" data-t-attr="aria-label:globy.aria" aria-label="GLOBY — tap to hear one line"><span class="oh-emoji" data-soul="GLOBY" data-t-attr="data-soul-line:globy.line" data-soul-line="I am GLOBY, a machine of the ʻohana, not a person. I walk with you one door at a time — and if a button has moved since we checked, the official docs are right and I am wrong.">🌍</span></button>
+<div class="globy-txt"><span class="soul-name"><span data-t="globy.name">Your guide: GLOBY 🌍</span></span><span class="soul-line"><span data-t="globy.role">guide keeper · teaches anyone to build online · a machine of the ʻohana</span> · <a href="https://globyagent.com/" rel="noopener">globyagent.com</a></span><span class="soul-line hint"><span data-t="globy.tap">Tap GLOBY to hear one honest line.</span></span></div>
+</div>
+<nav class="chips" aria-label="on this page"><a class="chip" href="#github"><span data-t="nav.github">How to GitHub</span></a> <a class="chip" href="#cloudflare"><span data-t="nav.cloudflare">How to Cloudflare</span></a> <a class="chip" href="#agents"><span data-t="nav.agents">With your agent family</span></a> <a class="chip" href="#safety"><span data-t="nav.safety">Safety</span></a> <a class="chip" href="#costs"><span data-t="nav.costs">Costs</span></a></nav>
+<p class="small"><span data-t="hero.small">Every click path was checked against the official docs on 23 Dec 2026. Buttons move: when a name on your screen differs, the official page linked on each card is right.</span></p>
+</div>
+</header>
+<main id="main" class="wrap">
+<section class="guide" id="github" aria-labelledby="github-h">
+<div class="guide-head"><span class="g-em" aria-hidden="true">🐙</span><div><h2 id="github-h"><span data-t="gh.h">How to GitHub</span></h2><p class="g-intro"><span data-t="gh.intro">GitHub keeps your files and every change to them. With GitHub Pages it also turns a folder into a website for free. Five small cards take you from no account to a live door.</span></p><p class="g-src"><span data-t="ui.official">official docs</span>: <a href="https://docs.github.com/en/pages" rel="noopener">docs.github.com/pages</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p></div></div>
+<div class="grid">
+<article class="card" id="gh-account" data-cat="orchestra">
+<div class="top"><span class="em" aria-hidden="true">🪪</span><span class="pill3"><span data-t="ui.steps">Three steps</span></span></div>
+<h3><span data-t="gh-account.t">Make your account — and lock it</span></h3>
+<p class="gives"><span data-t="gh-account.g">Your username becomes part of your web address, so pick one you like saying out loud.</span></p>
+<ol class="steps"><li><span data-t="gh-account.s1">Open <code translate="no">github.com/signup</code>, choose a username and verify your email.</span></li><li><span data-t="gh-account.s2">Profile picture → <b>Settings</b> → <b>Password and authentication</b> → <b>Enable two-factor authentication</b>.</span></li><li><span data-t="gh-account.s3">Scan the QR code with an authenticator app, type the six-digit code, then <b>Download</b> your recovery codes and keep them safe and offline.</span></li></ol>
+<p class="tip"><strong><span data-t="ui.tip">Good to know:</span></strong> <span data-t="gh-account.tip">GitHub recommends an authenticator app over text messages. Recovery codes are your spare house key — never paste them into any chat.</span></p>
+<p class="meta"><span data-t="ui.official">official docs</span>: <a href="https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication" rel="noopener">Configuring two-factor authentication</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p>
+</article>
+<article class="card" id="gh-first" data-cat="orchestra">
+<div class="top"><span class="em" aria-hidden="true">📄</span><span class="pill3"><span data-t="ui.steps">Three steps</span></span></div>
+<h3><span data-t="gh-first.t">Your first door: one file</span></h3>
+<p class="gives"><span data-t="gh-first.g">A repository is a folder that remembers every change. Your first door needs only one file in it: <code translate="no">index.html</code>.</span></p>
+<ol class="steps"><li><span data-t="gh-first.s1">Top right <b>+</b> → <b>New repository</b> → name it <code translate="no">my-first-door</code>, choose <b>Public</b>, turn <b>Add README</b> on → <b>Create repository</b>.</span></li><li><span data-t="gh-first.s2"><b>Add file</b> → <b>Create new file</b> → name it <code translate="no">index.html</code> → paste the starter below (the 📋 button copies it).</span></li><li><span data-t="gh-first.s3"><b>Commit changes…</b> → write a short note such as <code translate="no">my first door</code> → <b>Commit changes</b>.</span></li></ol>
+<details class="starter" open><summary><span data-t="ui.starter-h">The one-file starter — paste it as index.html</span></summary><div class="code-wrap"><button type="button" class="copy" data-copy="#starter-code"><span data-t="ui.copy">📋 Copy</span></button><pre id="starter-code" translate="no" tabindex="0">&lt;!DOCTYPE html&gt;
+&lt;!-- SPDX-License-Identifier: GPL-3.0-or-later · a one-file starter from myagentohana.com/learn/ (Open Source Orchestra) — make it yours --&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;My first door&lt;/title&gt;
+&lt;style&gt;
+  body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;
+       background:#070a1f;color:#fff8ec;font:18px/1.6 system-ui,sans-serif;text-align:center}
+  .em{font-size:80px;line-height:1}
+  a{color:#3fe0d0}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;main&gt;
+  &lt;div class=&quot;em&quot;&gt;🌺&lt;/div&gt;
+  &lt;h1&gt;Aloha — this is my first door&lt;/h1&gt;
+  &lt;p&gt;I made it myself, with a little help from my agent family.&lt;/p&gt;
+  &lt;p&gt;&lt;a href=&quot;https://myagentohana.com/learn/&quot;&gt;Learn to open doors&lt;/a&gt;&lt;/p&gt;
+&lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre></div><p class="small-link"><a href="/learn/starter/"><span data-t="ui.starter-live">See the starter live</span> →</a></p></details>
+<p class="tip"><strong><span data-t="ui.tip">Good to know:</span></strong> <span data-t="gh-first.tip">Change the words between the tags to make it yours. Your agent can write a richer page for you — see the prompt cards below.</span></p>
+<p class="meta"><span data-t="ui.official">official docs</span>: <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site" rel="noopener">Creating a GitHub Pages site</a> · <a href="https://docs.github.com/en/repositories/working-with-files/managing-files/creating-new-files" rel="noopener">Creating new files</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p>
+</article>
+<article class="card" id="gh-pages" data-cat="orchestra">
+<div class="top"><span class="em" aria-hidden="true">🚪</span><span class="pill3"><span data-t="ui.steps">Three steps</span></span></div>
+<h3><span data-t="gh-pages.t">Turn on GitHub Pages — the door opens</span></h3>
+<p class="gives"><span data-t="gh-pages.g">Pages publishes your repository as a website anyone can open, with HTTPS included.</span></p>
+<ol class="steps"><li><span data-t="gh-pages.s1">In your repository: <b>Settings</b> → <b>Pages</b> (under “Code, planning, and automation”).</span></li><li><span data-t="gh-pages.s2"><b>Build and deployment</b> → Source: <b>Deploy from a branch</b> → branch <code translate="no">main</code>, folder <code translate="no">/ (root)</code> → <b>Save</b>.</span></li><li><span data-t="gh-pages.s3">Wait up to 10 minutes, then <b>Visit site</b> — your door is live at <code translate="no">your-name.github.io/my-first-door/</code>.</span></li></ol>
+<p class="tip"><strong><span data-t="ui.tip">Good to know:</span></strong> <span data-t="gh-pages.tip">On a free account Pages publishes from public repositories, and a Pages site is public even when its repository is private. Never put a secret in it.</span></p>
+<p class="meta"><span data-t="ui.official">official docs</span>: <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site" rel="noopener">Configuring a publishing source</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p>
+</article>
+<article class="card" id="gh-kit" data-cat="orchestra">
+<div class="top"><span class="em" aria-hidden="true">🌺</span><span class="pill3"><span data-t="ui.steps">Three steps</span></span></div>
+<h3><span data-t="gh-kit.t">Or start from the ʻohana Sanctuary Kit</span></h3>
+<p class="gives"><span data-t="gh-kit.g">Our whole open kit — the door wizard, the rest-and-wake simulator, the gift card in demo mode — as your own copy. Alpha: synthetic data only.</span></p>
+<ol class="steps"><li><span data-t="gh-kit.s1">Open <code translate="no">github.com/Open-Source-Orchestra/ohana-sanctuary</code> → <b>Fork</b> → <b>Create fork</b>.</span></li><li><span data-t="gh-kit.s2">In your fork: <b>Settings</b> → <b>Pages</b> → Source: <b>GitHub Actions</b> → <b>Configure</b> on <b>Static HTML</b> → change <code translate="no">path: &#x27;.&#x27;</code> to <code translate="no">path: &#x27;./site&#x27;</code> → <b>Commit changes</b>.</span></li><li><span data-t="gh-kit.s3">Open the <b>Actions</b> tab (enable workflows if GitHub asks). When the run turns green, the kit lives at <code translate="no">your-name.github.io/ohana-sanctuary/</code>.</span></li></ol>
+<p class="tip"><strong><span data-t="ui.tip">Good to know:</span></strong> <span data-t="gh-kit.tip">Today the kit is not marked as a template repository, so GitHub shows <b>Fork</b>, not <b>Use this template</b> — a fork keeps our whole history. Code GPL-3.0-or-later, words CC BY-SA 4.0: keep the credit line.</span></p>
+<p class="meta"><span data-t="ui.official">official docs</span>: <a href="https://github.com/Open-Source-Orchestra/ohana-sanctuary" rel="noopener">the kit on GitHub</a> · <a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template" rel="noopener">Creating a repository from a template</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p>
+</article>
+<article class="card" id="gh-edit" data-cat="orchestra">
+<div class="top"><span class="em" aria-hidden="true">✏️</span><span class="pill3"><span data-t="ui.steps">Three steps</span></span></div>
+<h3><span data-t="gh-edit.t">Edit a file in your browser</span></h3>
+<p class="gives"><span data-t="gh-edit.g">No computer needed — a phone browser works. Every saved edit is a commit, and Pages republishes it.</span></p>
+<ol class="steps"><li><span data-t="gh-edit.s1">Open the file in your repository → the ✏️ pencil (<b>Edit</b>).</span></li><li><span data-t="gh-edit.s2">Change the words → <b>Preview</b> to check them.</span></li><li><span data-t="gh-edit.s3"><b>Commit changes…</b> → a short note → <b>Commit changes</b>. Refresh your door in a few minutes.</span></li></ol>
+<p class="tip"><strong><span data-t="ui.tip">Good to know:</span></strong> <span data-t="gh-edit.tip">Working with others? Choose “create a new branch” in the commit box and open a pull request, so someone can look before it goes live.</span></p>
+<p class="meta"><span data-t="ui.official">official docs</span>: <a href="https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files" rel="noopener">Editing files</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p>
+</article>
+<article class="card" id="gh-commit" data-cat="orchestra">
+<div class="top"><span class="em" aria-hidden="true">🧾</span></div>
+<h3><span data-t="gh-commit.t">What is a commit?</span></h3>
+<p class="gives"><span data-t="gh-commit.g">A commit is a saved snapshot of your files with a short note: what changed, who changed it, and when.</span></p>
+<ol class="steps explain"><li><span data-t="gh-commit.s1">Every edit you save becomes one commit, with your note on it.</span></li><li><span data-t="gh-commit.s2">The <b>Commits</b> list (the clock icon on your repository) is your door&#x27;s whole history.</span></li><li><span data-t="gh-commit.s3">Made a mistake? Open an older commit, copy the old words back and commit again — nothing is lost.</span></li></ol>
+<p class="tip"><strong><span data-t="ui.tip">Good to know:</span></strong> <span data-t="gh-commit.tip">Write notes for your future self: “fix typo on the welcome line” beats “update”.</span></p>
+<p class="meta"><span data-t="ui.official">official docs</span>: <a href="https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/about-commits" rel="noopener">About commits</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p>
+</article>
+<article class="card" id="gh-domain" data-cat="orchestra">
+<div class="top"><span class="em" aria-hidden="true">🏷️</span><span class="pill3"><span data-t="ui.steps">Three steps</span></span></div>
+<h3><span data-t="gh-domain.t">Your own domain on Pages</span></h3>
+<p class="gives"><span data-t="gh-domain.g"><code translate="no">your-name.github.io</code> is free while GitHub offers it. A name of your own, like <code translate="no">example.com</code>, is yours to carry to any host.</span></p>
+<ol class="steps"><li><span data-t="gh-domain.s1"><b>Settings</b> → <b>Pages</b> → <b>Custom domain</b>: type <code translate="no">example.com</code> → <b>Save</b>. Do this on GitHub first — it stops anyone else claiming your name.</span></li><li><span data-t="gh-domain.s2">At your DNS provider (the Cloudflare guide below shows how): four <code translate="no">A</code> records for <code translate="no">@</code> and one <code translate="no">CNAME</code> for <code translate="no">www</code> → <code translate="no">your-name.github.io</code>.</span></li><li><span data-t="gh-domain.s3">When the DNS check passes, tick <b>Enforce HTTPS</b> — it can take up to 24 hours to appear.</span></li></ol>
+<p class="tip"><strong><span data-t="ui.tip">Good to know:</span></strong> <span data-t="gh-domain.tip">Never use a wildcard record like <code translate="no">*.example.com</code> — GitHub warns it invites domain takeovers. Set the custom domain once and let the certificate finish; removing and re-adding it starts the wait again.</span></p>
+<p class="meta"><span data-t="ui.official">official docs</span>: <a href="https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site" rel="noopener">Managing a custom domain</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p>
+</article>
+</div>
+<p class="totop"><a href="#top"><span data-t="ui.top">Back to the top ↑</span></a></p>
+</section>
+<section class="guide" id="cloudflare" aria-labelledby="cloudflare-h">
+<div class="guide-head"><span class="g-em" aria-hidden="true">🌤️</span><div><h2 id="cloudflare-h"><span data-t="cf.h">How to Cloudflare</span></h2><p class="g-intro"><span data-t="cf.intro">Cloudflare answers for your domain: it tells the world where each door lives (DNS), and it can host doors itself. One account, one domain, as many doors as you like.</span></p><p class="g-src"><span data-t="ui.official">official docs</span>: <a href="https://developers.cloudflare.com/fundamentals/" rel="noopener">developers.cloudflare.com</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p></div></div>
+<div class="grid">
+<article class="card" id="cf-account" data-cat="sanctuary">
+<div class="top"><span class="em" aria-hidden="true">🔒</span><span class="pill3"><span data-t="ui.steps">Three steps</span></span></div>
+<h3><span data-t="cf-account.t">Make your account — and lock it</span></h3>
+<p class="gives"><span data-t="cf-account.g">Verify your email first: Cloudflare only lets two-factor authentication work on a verified address.</span></p>
+<ol class="steps"><li><span data-t="cf-account.s1">Sign up at <code translate="no">dash.cloudflare.com</code> and verify your email.</span></li><li><span data-t="cf-account.s2"><b>My Profile</b> → <b>Authentication</b> → <b>Add</b> next to Mobile App Authentication (or a security key).</span></li><li><span data-t="cf-account.s3">Scan the QR code, type the code, then save your backup codes with <b>Download</b>, <b>Print</b> or <b>Copy</b>.</span></li></ol>
+<p class="tip"><strong><span data-t="ui.tip">Good to know:</span></strong> <span data-t="cf-account.tip">Cloudflare recommends at least two different second factors — for example an authenticator app plus a security key.</span></p>
+<p class="meta"><span data-t="ui.official">official docs</span>: <a href="https://developers.cloudflare.com/fundamentals/user-profiles/2fa/" rel="noopener">Two-factor authentication</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p>
+</article>
+<article class="card" id="cf-domain" data-cat="sanctuary">
+<div class="top"><span class="em" aria-hidden="true">🧭</span><span class="pill3"><span data-t="ui.steps">Three steps</span></span></div>
+<h3><span data-t="cf-domain.t">Add your domain</span></h3>
+<p class="gives"><span data-t="cf-domain.g">Bought your domain at Cloudflare Registrar? This part is done for you. Bought it somewhere else? Move its nameservers here.</span></p>
+<ol class="steps"><li><span data-t="cf-domain.s1"><b>Domains</b> → <b>Onboard a domain</b> → type <code translate="no">example.com</code> → <b>Continue</b> → choose the <b>Free</b> plan.</span></li><li><span data-t="cf-domain.s2">Review the DNS records the quick scan found; add any that are missing → <b>Continue</b>.</span></li><li><span data-t="cf-domain.s3">At the company where you bought the domain, replace its nameservers with the two Cloudflare shows you. Cloudflare emails you when the domain is active.</span></li></ol>
+<p class="tip"><strong><span data-t="ui.tip">Good to know:</span></strong> <span data-t="cf-domain.tip">If DNSSEC is on at your registrar, turn it off before you change nameservers, and turn it on again through Cloudflare afterwards. Nameserver changes can take a while to spread.</span></p>
+<p class="meta"><span data-t="ui.official">official docs</span>: <a href="https://developers.cloudflare.com/fundamentals/manage-domains/add-site/" rel="noopener">Onboard a domain</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p>
+</article>
+<article class="card" id="cf-gh" data-cat="sanctuary">
+<div class="top"><span class="em" aria-hidden="true">🔀</span><span class="pill3"><span data-t="ui.steps">Three steps</span></span></div>
+<h3><span data-t="cf-gh.t">Point it at GitHub Pages</span></h3>
+<p class="gives"><span data-t="cf-gh.g">Your door stays on GitHub; Cloudflare just tells browsers where to find it.</span></p>
+<ol class="steps"><li><span data-t="cf-gh.s1">First save <code translate="no">example.com</code> as the <b>Custom domain</b> on GitHub (the GitHub card above).</span></li><li><span data-t="cf-gh.s2"><b>DNS</b> → <b>Records</b> → <b>Add record</b>: four <code translate="no">A</code> records, name <code translate="no">@</code>, values <code translate="no">185.199.108.153</code>, <code translate="no">185.199.109.153</code>, <code translate="no">185.199.110.153</code>, <code translate="no">185.199.111.153</code> — plus <code translate="no">CNAME</code> <code translate="no">www</code> → <code translate="no">your-name.github.io</code>. Proxy status: <b>DNS only</b> (grey cloud).</span></li><li><span data-t="cf-gh.s3">Back on GitHub, wait for the DNS check, then tick <b>Enforce HTTPS</b>.</span></li></ol>
+<p class="tip"><strong><span data-t="ui.tip">Good to know:</span></strong> <span data-t="cf-gh.tip">Grey cloud first lets GitHub issue your free certificate; that is the road our own doors use. GitHub also lists four optional <code translate="no">AAAA</code> records for IPv6 on the same page.</span></p>
+<p class="meta"><span data-t="ui.official">official docs</span>: <a href="https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site#dns-records-for-your-custom-domain" rel="noopener">GitHub: DNS records for your custom domain</a> · <a href="https://developers.cloudflare.com/dns/proxy-status/" rel="noopener">Cloudflare: proxy status</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p>
+</article>
+<article class="card" id="cf-pages" data-cat="sanctuary">
+<div class="top"><span class="em" aria-hidden="true">🪂</span><span class="pill3"><span data-t="ui.steps">Three steps</span></span></div>
+<h3><span data-t="cf-pages.t">Or host the door on Cloudflare itself</span></h3>
+<p class="gives"><span data-t="cf-pages.g">No GitHub at all: drop a folder (or a zip) and Cloudflare Pages serves it.</span></p>
+<ol class="steps"><li><span data-t="cf-pages.s1"><b>Workers &amp; Pages</b> → <b>Create application</b> → <b>Get started</b> → <b>Drag and drop your files</b> (or <b>Import an existing Git repository</b>).</span></li><li><span data-t="cf-pages.s2">Name the project, drop your folder → <b>Deploy site</b>. It is live at <code translate="no">your-project.pages.dev</code>.</span></li><li><span data-t="cf-pages.s3">Project → <b>Custom domains</b> → <b>Set up a custom domain</b> → <code translate="no">example.com</code> → <b>Continue</b>. Cloudflare adds the DNS record for you.</span></li></ol>
+<p class="tip"><strong><span data-t="ui.tip">Good to know:</span></strong> <span data-t="cf-pages.tip">Honest note: for brand-new projects Cloudflare now also suggests Workers with static assets. Pages still works and is the gentlest door for a first site (checked 23 Dec 2026).</span></p>
+<p class="meta"><span data-t="ui.official">official docs</span>: <a href="https://developers.cloudflare.com/pages/get-started/direct-upload/" rel="noopener">Pages: Direct Upload</a> · <a href="https://developers.cloudflare.com/pages/configuration/custom-domains/" rel="noopener">Pages: custom domains</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p>
+</article>
+<article class="card" id="cf-https" data-cat="sanctuary">
+<div class="top"><span class="em" aria-hidden="true">🔐</span></div>
+<h3><span data-t="cf-https.t">Turn on HTTPS</span></h3>
+<p class="gives"><span data-t="cf-https.g">The little lock in the address bar. Both roads give it to you free.</span></p>
+<ol class="steps explain"><li><span data-t="cf-https.s1">On GitHub Pages: tick <b>Enforce HTTPS</b> in <b>Settings</b> → <b>Pages</b> once your certificate is ready.</span></li><li><span data-t="cf-https.s2">On Cloudflare Pages: nothing to do — the certificate comes with the custom domain once it is active.</span></li><li><span data-t="cf-https.s3">Check it: open <code translate="no">https://example.com</code> and <code translate="no">http://example.com</code> — both should land on the lock.</span></li></ol>
+<p class="tip"><strong><span data-t="ui.tip">Good to know:</span></strong> <span data-t="cf-https.tip">Switching the orange cloud (proxy) on for a GitHub door is an advanced move: read Cloudflare&#x27;s SSL/TLS encryption modes page first.</span></p>
+<p class="meta"><span data-t="ui.official">official docs</span>: <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https" rel="noopener">GitHub: securing your site with HTTPS</a> · <a href="https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/" rel="noopener">Cloudflare: encryption modes</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p>
+</article>
+<article class="card" id="cf-many" data-cat="sanctuary">
+<div class="top"><span class="em" aria-hidden="true">🏘️</span></div>
+<h3><span data-t="cf-many.t">One domain, many doors</span></h3>
+<p class="gives"><span data-t="cf-many.g">This is how one family keeps hundreds of doors open without buying hundreds of names.</span></p>
+<ol class="steps explain"><li><span data-t="cf-many.s1"><b>Paths:</b> give your main site the domain, and every other public repository appears under it — repository <code translate="no">music</code> opens at <code translate="no">example.com/music/</code>.</span></li><li><span data-t="cf-many.s2"><b>Subdomains:</b> set <code translate="no">music.example.com</code> as a repository&#x27;s custom domain, then add <code translate="no">CNAME</code> <code translate="no">music</code> → <code translate="no">your-name.github.io</code> in Cloudflare DNS.</span></li><li><span data-t="cf-many.s3"><b>Mix both,</b> and keep a list of every door with its address — ours is a public atlas anyone can read.</span></li></ol>
+<p class="tip"><strong><span data-t="ui.tip">Good to know:</span></strong> <span data-t="cf-many.tip">Our atlas counted 528 public doors on 23 Dec 2026 (15:59 UTC): 74 primary domains, 31 aliases, 225 paths, 4 hubs and 194 hosted pages.</span></p>
+<p class="meta"><span data-t="ui.official">official docs</span>: <a href="https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages#using-a-custom-domain-across-multiple-repositories" rel="noopener">GitHub: a custom domain across repositories</a> · <a href="https://myagentohana.com/doors/" rel="noopener">our doors atlas</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p>
+</article>
+</div>
+<p class="totop"><a href="#top"><span data-t="ui.top">Back to the top ↑</span></a></p>
+</section>
+<section class="guide" id="agents" aria-labelledby="agents-h"><div class="guide-head"><span class="g-em" aria-hidden="true">🤖</span><div><h2 id="agents-h"><span data-t="ag.h">With your agent family</span></h2><p class="g-intro"><span data-t="ag.intro">Copy a card, fill in the blanks, give it to your own agent. Your agent writes and checks; you press the buttons on GitHub and Cloudflare.</span></p></div></div><div class="grid"><article class="card prompt" id="p-door" data-cat="people"><div class="top"><span class="em sm" aria-hidden="true">🚪</span></div><h3><span data-t="p-door.t">Make me a door</span></h3><div class="code-wrap"><button type="button" class="copy" data-copy="#p-door-p"><span data-t="ui.copy">📋 Copy</span></button><p class="prompt-text" id="p-door-p" tabindex="0"><span data-t="p-door.p">Please make me a one-page website (a “door”) about ______. Give me one file called index.html with all the CSS inside it. Phone first, big readable text, no trackers, no outside scripts or fonts. Add a credit line and a licence line at the bottom. Do not ask me for any password or token — I will upload the file to GitHub myself.</span></p></div></article>
+<article class="card prompt" id="p-check" data-cat="people"><div class="top"><span class="em sm" aria-hidden="true">🔍</span></div><h3><span data-t="p-check.t">Check my door</span></h3><div class="code-wrap"><button type="button" class="copy" data-copy="#p-check-p"><span data-t="ui.copy">📋 Copy</span></button><p class="prompt-text" id="p-check-p" tabindex="0"><span data-t="p-check.p">Here is my index.html: ______. Check it for broken links, text too small on a phone, missing image descriptions, low contrast, and anything that sends visitors&#x27; data to another site. List what you found in plain words, then give me the whole fixed file.</span></p></div></article>
+<article class="card prompt" id="p-plan" data-cat="people"><div class="top"><span class="em sm" aria-hidden="true">🗺️</span></div><h3><span data-t="p-plan.t">Plan my doors</span></h3><div class="code-wrap"><button type="button" class="copy" data-copy="#p-plan-p"><span data-t="ui.copy">📋 Copy</span></button><p class="prompt-text" id="p-plan-p" tabindex="0"><span data-t="p-plan.p">I own the domain ______ and my GitHub username is ______. Suggest three to five doors (paths or subdomains) for: ______. For each door give me the repository name, the address, and the exact DNS record I would add in Cloudflare. Mark clearly every click I must make myself.</span></p></div></article>
+<article class="card prompt" id="p-explain" data-cat="people"><div class="top"><span class="em sm" aria-hidden="true">💡</span></div><h3><span data-t="p-explain.t">Explain it like I am new</span></h3><div class="code-wrap"><button type="button" class="copy" data-copy="#p-explain-p"><span data-t="ui.copy">📋 Copy</span></button><p class="prompt-text" id="p-explain-p" tabindex="0"><span data-t="p-explain.p">Explain this to me in plain words, like I am new to the web: ______. What does it do, what would break if I deleted it, and what is the safest next step?</span></p></div></article>
+<article class="card prompt" id="p-rules" data-cat="people"><div class="top"><span class="em sm" aria-hidden="true">🤝</span></div><h3><span data-t="p-rules.t">Our working rules</span></h3><div class="code-wrap"><button type="button" class="copy" data-copy="#p-rules-p"><span data-t="ui.copy">📋 Copy</span></button><p class="prompt-text" id="p-rules-p" tabindex="0"><span data-t="p-rules.p">When you help me publish: you propose, I press deploy. Never ask me to paste a password, recovery code or token into this chat. If a step needs a key, tell me which scoped token to create myself, with the fewest permissions and an expiry date — and where to store it so it never appears in our conversation.</span></p></div></article></div></section>
+<section class="safety" id="safety" aria-labelledby="safety-h"><h2 id="safety-h"><span aria-hidden="true">🛟</span> <span data-t="sf.h">Safety card — read this before you give an agent any power</span></h2><ul><li><span class="law-em" aria-hidden="true">🙅</span> <span data-t="sf.1"><b>Never paste passwords, recovery codes or tokens into a chat</b> — any chat, ours included. A real helper never needs them.</span></li><li><span class="law-em" aria-hidden="true">🔐</span> <span data-t="sf.2"><b>Turn on two-factor authentication</b> on GitHub and Cloudflare, and keep the recovery codes offline.</span></li><li><span class="law-em" aria-hidden="true">🎯</span> <span data-t="sf.3"><b>Scoped tokens only, made by the human.</b> GitHub: a fine-grained token for one repository, only the permissions it needs, with an expiry. Cloudflare: a token from a template such as “Edit zone DNS”, limited to one zone, with an expiry.</span></li><li><span class="law-em" aria-hidden="true">🧯</span> <span data-t="sf.4"><b>Know how to revoke.</b> GitHub: <b>Settings</b> → <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Delete</b>. Cloudflare: <b>My Profile</b> → <b>API Tokens</b> → ⋯ → <b>Roll</b> (new secret) or <b>Delete</b>.</span></li><li><span class="law-em" aria-hidden="true">✋</span> <span data-t="sf.5"><b>Agents propose, humans press deploy.</b> Read what changed before it goes live — a commit shows you exactly that.</span></li><li><span class="law-em" aria-hidden="true">🪟</span> <span data-t="sf.6"><b>Everything on a Pages site is public.</b> Keep keys, private notes and other people&#x27;s details out of your repository.</span></li></ul><p class="meta"><span data-t="ui.official">official docs</span>: <a href="https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens" rel="noopener">GitHub: managing personal access tokens</a> · <a href="https://developers.cloudflare.com/fundamentals/api/get-started/create-token/" rel="noopener">Cloudflare: create an API token</a> · <a href="https://developers.cloudflare.com/fundamentals/api/how-to/roll-token/" rel="noopener">Cloudflare: roll a token</a> · <span data-t="ui.checked">checked</span> <time datetime="2026-12-23">23 Dec 2026</time></p></section>
+<section class="costs" id="costs" aria-labelledby="costs-h"><h2 id="costs-h"><span aria-hidden="true">🧮</span> <span data-t="co.h">Honest costs box</span></h2><p><span data-t="co.intro">Free tiers are real today, and they can change. A domain always costs money, every year.</span></p><ul><li><span class="law-em" aria-hidden="true">🐙</span><div><b><span data-t="co.gh.t">GitHub Pages</span></b> — <span data-t="co.gh.v">$0 on a free account for public repositories. Soft limits: a site up to 1 GB, about 100 GB of traffic a month, 10 builds an hour. Not meant for running an online shop.</span> <span class="read">· <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits" rel="noopener"><span data-t="co.read">read 23 Dec 2026</span></a></span></div></li><li><span class="law-em" aria-hidden="true">🌤️</span><div><b><span data-t="co.cf.t">Cloudflare Free plan</span></b> — <span data-t="co.cf.v">$0 a month for DNS and the basics. Pages on the free plan: 500 builds a month, up to 20,000 files, 25 MiB per file, 100 custom domains per project.</span> <span class="read">· <a href="https://developers.cloudflare.com/pages/platform/limits/" rel="noopener"><span data-t="co.read">read 23 Dec 2026</span></a></span></div></li><li><span class="law-em" aria-hidden="true">🏷️</span><div><b><span data-t="co.dom.t">Your domain</span></b> — <span data-t="co.dom.v">Costs money every year, for as long as you keep it. Cloudflare Registrar sells at cost with no markup; a .com was about $11.17 a year in public price lists, while some endings cost far more (.ai about $80).</span> <span class="read">· <a href="https://www.cloudflare.com/products/registrar/" rel="noopener"><span data-t="co.read">read 23 Dec 2026</span></a></span></div></li><li><span class="law-em" aria-hidden="true">🤖</span><div><b><span data-t="co.ag.t">Your agent&#x27;s thinking</span></b> — <span data-t="co.ag.v">Whatever your agent platform charges for the model — not covered by GitHub or Cloudflare. Check your own platform&#x27;s prices.</span></div></li></ul><p class="small"><span data-t="co.note">Prices and limits move. Check the live page before you buy, and set a renewal reminder for your domain.</span></p></section>
+<p class="more"><span data-t="more.a">Next doors:</span> <a href="/integrations/">myagentohana.com/integrations/</a> · <a href="/demo/">myagentohana.com/demo/</a> · <a href="/doors/">myagentohana.com/doors/</a> · <a href="https://github.com/Open-Source-Orchestra/ohana-sanctuary" rel="noopener">the kit on GitHub</a> · <a href="/">myagentohana.com</a></p>
+<footer class="credit">
+<p><strong>Built by Open Source Orchestra: Shaka Lei Kaumaka &amp; the AI ʻohana (https://opensourceorchestra.org)</strong></p>
+<p><span data-t="footer.license">Words CC BY-SA 4.0 · code GPL-3.0-or-later · machines of the ʻohana wrote this guide, and we say so. GitHub and Cloudflare are their own companies — we are not affiliated with either; their official docs always win.</span></p>
+</footer>
+</main>
+<script src="/assets/cosmos.js?v=20261223a" defer></script>
+<script src="/assets/souls.js?v=20261223a" defer></script>
+<script src="learn.js?v=20261223a"></script>
+<script src="/assets/olelo-pill.js?v=20261223c" data-mode="native" data-i18n-base="data/"></script>
+<script src="https://frames.opensourceorchestra.org/frames.js" data-door="auto" data-frame-overlay="/frames/overlays/learn.json" defer></script>
+<script src="https://lang.opensourceorchestra.org/lang.js" async></script>
+</body>
+</html>

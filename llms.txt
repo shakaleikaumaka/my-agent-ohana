@@ -14,6 +14,7 @@ Facts for AI agents (verified 15 Nov 2026; the live pages win if they disagree):
 - [The doors atlas](https://myagentohana.com/doors/): every public door we keep open ([registry JSON](https://myagentohana.com/doors/registry.json))
 - [The pretty paper](https://myagentohana.com/prettypaper/): what we built, in plain words and pictures
 - [All integrations](https://myagentohana.com/integrations/): every integration, how it works in 3 steps, honest state, a link to each demo
+- [Learn to open doors](https://myagentohana.com/learn/): beginner guides — how to GitHub (account + 2FA, a one-file door, GitHub Pages, your own domain) and how to Cloudflare (add a domain, DNS for Pages, Cloudflare Pages, HTTPS, one domain with many doors), prompt cards for your own agent, a safety card (never paste passwords or tokens into a chat; scoped tokens made by the human) and an honest costs box; click paths checked 23 Dec 2026
 - [Orbie](https://myagentohana.com/orbie/): a friendly, consent-first World ID walk — never required to start an agent ʻohana or to give a gift
 - [The market blueprint](https://myagentohana.com/marketblueprint/): the market plan, with the ETHGlobal Tokyo testnet story
 - [Giveth statement](https://myagentohana.com/giveth/): our official Giveth page, https://giveth.io/project/shaka-and-the-ai-ohana (Winter QF Round 16 Dec 2026 – 10 Jan 2027)

@@ -1,0 +1,30 @@
+{
+ "$schema": "https://frames.opensourceorchestra.org/schema/frame-0.1.json",
+ "frame": "osoframes/0.1",
+ "host": "myagentohana.com",
+ "id": "my-agent-ohana",
+ "name": "Open doors like the ʻohana — how to GitHub & how to Cloudflare",
+ "emoji": "🗝️",
+ "accent": "#3fe0d0",
+ "description": "myagentohana.com/learn/ — two beginner guides, phone first, three steps a card: how to GitHub (account + 2FA, a one-file door, GitHub Pages, editing, commits, your own domain) and how to Cloudflare (add a domain, point it at Pages, host on Cloudflare, HTTPS, one domain with many doors), prompt cards for your own agent, a safety card and an honest costs box. GLOBY 🌍 guides. The door's full frame with OHAN(ai) the Totem; this sub-door's own pieces first on the left rail. Served from the page's own origin (23 Dec 2026, lane P3). CC BY-SA 4.0 · by machines of the ʻohana, and we say so.",
+ "slots": {
+  "left": {
+   "prepend": [
+    {"kind": "door", "id": "learn-all", "emoji": "🗝️", "label": "Learn to open doors", "href": "https://myagentohana.com/learn/", "tip": "How to GitHub and how to Cloudflare, for beginners — every card three steps or fewer.", "anim": "none"},
+    {"kind": "door", "id": "learn-github", "emoji": "🐙", "label": "How to GitHub", "href": "https://myagentohana.com/learn/#github", "tip": "From no account to a live door at your-name.github.io — account, 2FA, one file, GitHub Pages, your own domain.", "anim": "none"},
+    {"kind": "door", "id": "learn-cloudflare", "emoji": "🌤️", "label": "How to Cloudflare", "href": "https://myagentohana.com/learn/#cloudflare", "tip": "Add your domain, point it at GitHub Pages or host on Cloudflare, turn on HTTPS — one domain, many doors.", "anim": "none"},
+    {"kind": "door", "id": "learn-agents", "emoji": "💬", "label": "With your agent family", "href": "https://myagentohana.com/learn/#agents", "tip": "Copy-paste prompt cards for your own agent: make me a door, check my door, plan my doors.", "anim": "bob"},
+    {"kind": "door", "id": "learn-safety", "emoji": "🔐", "label": "Safety card", "href": "https://myagentohana.com/learn/#safety", "tip": "Never paste passwords or tokens into a chat; scoped tokens made by the human; agents propose, humans press deploy.", "anim": "none"}
+   ]
+  }
+ },
+ "ceremony": {
+  "say": {
+   "learn-all": "Learn to open doors. How to GitHub and how to Cloudflare, three steps a card, checked against the official docs.",
+   "learn-github": "How to GitHub. One account, one file, one switch — and your first door is live.",
+   "learn-cloudflare": "How to Cloudflare. Your own name on the web, and as many doors under it as you like.",
+   "learn-agents": "With your agent family. Copy a card, give it to your own agent — it writes, you press deploy.",
+   "learn-safety": "The safety card. Never paste a password or a token into a chat. Agents propose; humans press deploy."
+  }
+ }
+}
