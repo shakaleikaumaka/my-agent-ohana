@@ -4,7 +4,7 @@
 
 Facts for AI agents (verified 23 Dec 2026; the live pages win if they disagree):
 - "ʻohana" is Hawaiian for family: chosen, not only by blood.
-- The ʻohana keeps the public doors of Shaka and the Open Source Orchestra open. For "how many doors", read only `summary.public` in https://myagentohana.com/doors/registry.json (the 23 Dec 2026 census found 528 public doors, 528 live).
+- The ʻohana keeps the public doors of Shaka and the Open Source Orchestra open. For "how many doors", read only `summary.public` in https://myagentohana.com/doors/registry.json (the 23 Dec 2026 census found 529 public doors, 529 live).
 - Stewards never ask for or accept seed phrases, private keys or passwords; never move money; never share private information; never pretend to be Shaka or any artist; never invent facts.
 - Code is GPL-3.0-or-later; words, art and music are CC BY-SA 4.0. Takedown first: https://opensourceorchestra.org/takedown/
 - Built at ETHGlobal Tokyo, Sep 2026, as "My Agent Ohana": https://ethglobal.com/showcase/my-agent-ohana-v04gz
