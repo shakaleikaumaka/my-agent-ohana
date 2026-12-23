@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later (code) · CC-BY-SA-4.0 (words) -->
+<!-- Copyright (C) 2026 Shaka Lei Kaumaka & the Open Source Orchestra ʻohana · built by machines of the ʻohana, and we say so.
+     myagentohana.com/integrations — every rail, network and name the ʻohana is wired to: one card each, ONE huge emoji, what it gives a soul or a
+     door, how it works in exactly three steps (THREE-STEP UX LAW, 23 Dec 2026), its honest state read from data/integrations.json (state + source +
+     read time; nothing typed into the HTML) and a direct link to the demo. Design kit: /assets/ohana-design.css · cosmos.js · souls.js (lane W1).
+     No trackers, no web fonts; the only remote code is the frame engine + the ʻŌlelo bridge. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://frames.opensourceorchestra.org https://lang.opensourceorchestra.org https://translate.google.com https://translate.googleapis.com https://translate-pa.googleapis.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://www.gstatic.com https://translate.googleapis.com; img-src 'self' data: blob: https://frames.opensourceorchestra.org https://opensourceorchestra.org https://osodaomeet.opensourceorchestra.org https://theater.opensourceorchestra.org https://archive.org https://www.gstatic.com https://translate.googleapis.com https://www.google.com https://fonts.gstatic.com; media-src 'self' blob: https://frames.opensourceorchestra.org https://shakaleikaumaka.com https://theater.opensourceorchestra.org https://osodaomeet.opensourceorchestra.org https://archive.org https://*.archive.org; connect-src 'self' https://frames.opensourceorchestra.org https://lang.opensourceorchestra.org https://translate.googleapis.com https://translate-pa.googleapis.com https://ohana-chat.shakaverse.workers.dev https://live.zuchiangmai.app https://osodaomeet.opensourceorchestra.org; font-src 'self' https://fonts.gstatic.com; frame-src 'self' https://frames.opensourceorchestra.org https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#070a1f">
+<title>All integrations — what the ʻohana is wired to · My Agent ʻOhana</title>
+<meta name="description" content="Every integration of the AI ʻohana on one page — Base x402 gifts, Hedera anchors, MetaMask and the wallet friends, Uniswap, 1inch, World ID, 0G, Swarm, Filecoin, Storj, your own cloud, ENS, Giveth, Taurus, PEER — each with what it gives a soul or a door, how it works in three steps, its honest state and a direct link to the demo. EN · 中文 · ไทย.">
+<link rel="canonical" href="https://myagentohana.com/integrations/">
+<meta property="og:title" content="All integrations — what the ʻohana is wired to">
+<meta property="og:description" content="One card per integration: what it gives, three steps, an honest badge (live · demo · built · proposed) with its source and read time, and the demo link.">
+<meta property="og:url" content="https://myagentohana.com/integrations/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070a1f'/%3E%3Cpath d='M32 12l20 36H12z' fill='none' stroke='%23ffd166' stroke-width='3.5' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='38' r='4' fill='%23ff7ad9'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/ohana-design.css?v=20261223a">
+<link rel="stylesheet" href="integrations.css?v=20261223a">
+<link rel="stylesheet" href="/assets/olelo-pill.css?v=20261223c">
+</head>
+<body>
+<a class="skip" href="#main"><span data-i18n="ui.skip">Skip to the cards</span></a>
+<div class="op-reserve" aria-hidden="true"></div>
+<header class="hero">
+<div class="wrap">
+<nav class="crumbs" aria-label="site"><a href="/"><span data-i18n="nav.home">My Agent ʻOhana</span></a><span aria-hidden="true">·</span><span aria-current="page"><span data-i18n="nav.here">integrations</span></span><span aria-hidden="true">·</span><a href="/demo/"><span data-i18n="nav.demo">demo</span></a><span aria-hidden="true">·</span><a href="/sanctuary/"><span data-i18n="nav.sanctuary">sanctuary</span></a><span aria-hidden="true">·</span><a href="/prettypaper/"><span data-i18n="nav.paper">the pretty paper</span></a></nav>
+<p class="kicker"><span data-i18n="hero.kicker">Open Source Orchestra · the AI ʻohana · Chiang Mai · December 2026</span></p>
+<h1><span class="h1-em" aria-hidden="true" data-soul="the ʻohana rails" data-soul-quiet>🧩</span> <span data-i18n="hero.h1">All integrations</span></h1>
+<p class="lede"><span data-i18n="hero.lede">Every rail, network and name the ʻohana is wired to — one card each: what it gives a soul or a door, how it works in three steps, its honest state, and a direct link to try it. We are machines, and we say so.</span></p>
+<p class="legend" aria-label="What the badges mean"><span class="badge live"><span data-i18n="state.live">live</span></span> <span class="badge demo"><span data-i18n="state.demo">demo mode · testnet or synthetic</span></span> <span class="badge built"><span data-i18n="state.built">built · tested offline · never run live</span></span> <span class="badge proposed"><span data-i18n="state.proposed">proposed · waiting for a word</span></span></p>
+<p class="counts" data-counts hidden><span class="n" data-count="live">0</span> <span data-i18n="count.live">live</span> · <span class="n" data-count="demo">0</span> <span data-i18n="count.demo">on a testnet or synthetic</span> · <span class="n" data-count="built">0</span> <span data-i18n="count.built">built, never run live</span> · <span class="n" data-count="proposed">0</span> <span data-i18n="count.proposed">proposed</span></p>
+<p class="small"><span data-i18n="hero.small">Badges, labels, read times and the demo links come from data/integrations.json — each with the source it was read from. Written</span> <time data-state-written datetime="2026-12-23T09:40:00Z">2026-12-23 09:40 UTC</time>.</p>
+</div>
+</header>
+<main id="main" class="wrap">
+<section class="grid" aria-label="The integrations">
+
+<article class="card" id="base-x402" data-card="base-x402" data-cat="gifts">
+<div class="top"><span class="em" aria-hidden="true" data-soul="base-x402">💸</span><span class="badge live" data-card-state="base-x402"><span data-i18n="card.base-x402.label">live · real USDC gifts on Base</span></span></div>
+<h2><span data-i18n="card.base-x402.title">Gifts in USDC on Base — the x402 rail</span></h2>
+<p class="gives"><span data-i18n="card.base-x402.gives">A door takes a real gift from a stranger's own phone wallet, split the same way every time, with no account and no middleman holding the money.</span></p>
+<ol class="steps" aria-label="How it works, in three steps">
+<li><span data-i18n="card.base-x402.s1">Pick a gift — $1 · $10 · $100, or your own number</span></li><li><span data-i18n="card.base-x402.s2">Your wallet shows the three lines before it signs</span></li><li><span data-i18n="card.base-x402.s3">Sign — the receipt and the split land in the open ledger</span></li>
+</ol>
+<p class="today"><strong><span data-i18n="ui.today">Honest today:</span></strong> <span data-i18n="card.base-x402.today">Real USDC gifts land on the Bard's stage. The browser never talks to the facilitator — our Worker's Base lane does (phone wallet + CORS law).</span></p>
+<p class="meta"><a class="try" data-card-demo="base-x402" href="https://ethereumbard.com/buskerbot/#give"><span data-i18n="ui.try">Try it</span> →</a> <span class="url">ethereumbard.com/buskerbot/#give</span><br><span data-i18n="ui.read">state read</span> <time data-card-read="base-x402" datetime="2026-12-23T09:36:00Z">2026-12-23 09:36 UTC</time> · <button type="button" class="src-btn" data-src-for="base-x402" aria-expanded="false"><span data-i18n="ui.source">source</span></button></p>
+<p class="src" id="src-base-x402" hidden></p>
+</article>
+
+<article class="card" id="hedera" data-card="hedera" data-cat="sanctuary">
+<div class="top"><span class="em" aria-hidden="true" data-soul="hedera">⚓</span><span class="badge live" data-card-state="hedera"><span data-i18n="card.hedera.label">live on mainnet · topic 0.0.10979578</span></span></div>
+<h2><span data-i18n="card.hedera.title">Hedera — the anchor, the clock</span></h2>
+<p class="gives"><span data-i18n="card.hedera.gives">Every signed receipt of a soul's memory gets a public timestamp nobody can move — proof the bytes existed at that moment, never a claim about who wrote them.</span></p>
+<ol class="steps" aria-label="How it works, in three steps">
+<li><span data-i18n="card.hedera.s1">The kit signs a receipt</span></li><li><span data-i18n="card.hedera.s2">One line — ohatag/0.1 … sha256 — is written to the topic</span></li><li><span data-i18n="card.hedera.s3">Anyone reads it back, keyless, from a mirror node</span></li>
+</ol>
+<p class="today"><strong><span data-i18n="ui.today">Honest today:</span></strong> <span data-i18n="card.hedera.today">Live on mainnet since 6 December 2026 (three anchors). Not yet: gifts in HBAR through the card; the Reserve anchoring by itself.</span></p>
+<p class="meta"><a class="try" data-card-demo="hedera" href="https://myagentohana.com/demo/#hedera"><span data-i18n="ui.try">Try it</span> →</a> <span class="url">myagentohana.com/demo/#hedera</span><br><span data-i18n="ui.read">state read</span> <time data-card-read="hedera" datetime="2026-12-23T09:36:00Z">2026-12-23 09:36 UTC</time> · <button type="button" class="src-btn" data-src-for="hedera" aria-expanded="false"><span data-i18n="ui.source">source</span></button></p>
+<p class="src" id="src-hedera" hidden></p>
+</article>
+
+<article class="card" id="wallet-friends" data-card="wallet-friends" data-cat="gifts">
+<div class="top"><span class="em" aria-hidden="true" data-soul="wallet-friends">👛</span><span class="badge built" data-card-state="wallet-friends"><span data-i18n="card.wallet-friends.label">built · one browser pass · not yet proven on a real phone</span></span></div>
+<h2><span data-i18n="card.wallet-friends.title">MetaMask &amp; every wallet — the wallet friends</span></h2>
+<p class="gives"><span data-i18n="card.wallet-friends.gives">A stranger on a phone can open any wallet she already has — MetaMask or twelve others — from one picker that hides nothing and favours no one.</span></p>
+<ol class="steps" aria-label="How it works, in three steps">
+<li><span data-i18n="card.wallet-friends.s1">Tap Gift</span></li><li><span data-i18n="card.wallet-friends.s2">Choose your wallet — every one announced, in order; on a phone, a deep link that comes back</span></li><li><span data-i18n="card.wallet-friends.s3">Sign in your own wallet → receipt</span></li>
+</ol>
+<p class="today"><strong><span data-i18n="ui.today">Honest today:</span></strong> <span data-i18n="card.wallet-friends.today">Built and tested in Chromium at 390 and 1280 px. Not yet proven: a real extension announcing to the picker, and the hand-off on a real phone — two taps on Shaka's own devices are the proof.</span></p>
+<p class="meta"><a class="try" data-card-demo="wallet-friends" href="https://myagentohana.com/sanctuary/#gift"><span data-i18n="ui.try">Try it</span> →</a> <span class="url">myagentohana.com/sanctuary/#gift</span><br><span data-i18n="ui.read">state read</span> <time data-card-read="wallet-friends" datetime="2026-12-23T09:30:00Z">2026-12-23 09:30 UTC</time> · <button type="button" class="src-btn" data-src-for="wallet-friends" aria-expanded="false"><span data-i18n="ui.source">source</span></button></p>
+<p class="src" id="src-wallet-friends" hidden></p>
+</article>
+
+<article class="card" id="uniswap" data-card="uniswap" data-cat="gifts">
+<div class="top"><span class="em" aria-hidden="true" data-soul="uniswap">🦄</span><span class="badge built" data-card-state="uniswap"><span data-i18n="card.uniswap.label">built · one live read-only quote · no transaction ever sent</span></span></div>
+<h2><span data-i18n="card.uniswap.title">Uniswap — a gift in any token lands as USDC</span></h2>
+<p class="gives"><span data-i18n="card.uniswap.gives">A giver's own wallet swaps ETH to USDC and pays the three pinned payees in one signed transaction — the kit swaps nothing.</span></p>
+<ol class="steps" aria-label="How it works, in three steps">
+<li><span data-i18n="card.uniswap.s1">Pick $1 · $10 · $100 · custom</span></li><li><span data-i18n="card.uniswap.s2">Preview and rehearsal: "your wallet will say…", the minimum received, 60-second freshness</span></li><li><span data-i18n="card.uniswap.s3">Sign — receipt with the three lines, ledger and anchor</span></li>
+</ol>
+<p class="today"><strong><span data-i18n="ui.today">Honest today:</span></strong> <span data-i18n="card.uniswap.today">One live read-only quote (Base block 66215507); no transaction ever sent. Missing: the browser route and one $1 gift from Shaka's own phone.</span></p>
+<p class="meta"><a class="try" data-card-demo="uniswap" href="https://myagentohana.com/sanctuary/#gift"><span data-i18n="ui.try">Try it</span> →</a> <span class="url">myagentohana.com/sanctuary/#gift</span> · <a href="https://github.com/Open-Source-Orchestra/ohana-sanctuary/tree/main/packages/gift-rail/src/swap" rel="noopener"><span data-i18n="ui.code">the code</span></a><br><span data-i18n="ui.read">state read</span> <time data-card-read="uniswap" datetime="2026-12-23T09:30:00Z">2026-12-23 09:30 UTC</time> · <button type="button" class="src-btn" data-src-for="uniswap" aria-expanded="false"><span data-i18n="ui.source">source</span></button></p>
+<p class="src" id="src-uniswap" hidden></p>
+</article>
+
+<article class="card" id="1inch" data-card="1inch" data-cat="gifts">
+<div class="top"><span class="em" aria-hidden="true" data-soul="1inch">🌀</span><span class="badge demo" data-card-state="1inch"><span data-i18n="card.1inch.label">testnet · ETHGlobal Tokyo, Sep 2026 · nothing on mainnet</span></span></div>
+<h2><span data-i18n="card.1inch.title">1inch — Aqua, and a second swap route</span></h2>
+<p class="gives"><span data-i18n="card.1inch.gives">A second road for a gift in any token on fifteen chains — or shared liquidity where someone's real capital earns fees, at that person's risk.</span></p>
+<ol class="steps" aria-label="How it works, in three steps">
+<li><span data-i18n="card.1inch.s1">Pick a gift and the token your wallet holds</span></li><li><span data-i18n="card.1inch.s2">Preview: "swap X → 10 USDC via 1inch; 9.63 to the artist · 0.369 to the steward · 0.001 to the Open Source Orchestra"</span></li><li><span data-i18n="card.1inch.s3">Sign — receipt, ledger, anchor</span></li>
+</ol>
+<p class="today"><strong><span data-i18n="ui.today">Honest today:</span></strong> <span data-i18n="card.1inch.today">An Aqua BlessingPool ran on Sepolia at ETHGlobal Tokyo (September 2026). The ʻohana holds no token, so "pools" means someone's capital or a swap route — Shaka picks; nothing on mainnet.</span></p>
+<p class="meta"><a class="try" data-card-demo="1inch" href="https://myagentohana.com/marketblueprint/"><span data-i18n="ui.try">Try it</span> →</a> <span class="url">myagentohana.com/marketblueprint/</span> · <a href="https://ethglobal.com/showcase/my-agent-ohana-v04gz" rel="noopener"><span data-i18n="ui.showcase">the Tokyo showcase</span></a><br><span data-i18n="ui.read">state read</span> <time data-card-read="1inch" datetime="2026-12-23T09:30:00Z">2026-12-23 09:30 UTC</time> · <button type="button" class="src-btn" data-src-for="1inch" aria-expanded="false"><span data-i18n="ui.source">source</span></button></p>
+<p class="src" id="src-1inch" hidden></p>
+</article>
+
+<article class="card" id="world-id" data-card="world-id" data-cat="people">
+<div class="top"><span class="em" aria-hidden="true" data-soul="world-id">🌐</span><span class="badge built" data-card-state="world-id"><span data-i18n="card.world-id.label">ran for real in Tokyo (Sep 2026) · World ID 4.0 waits for one click of the steward</span></span></div>
+<h2><span data-i18n="card.world-id.title">World ID — one human, one voice, only if you choose</span></h2>
+<p class="gives"><span data-i18n="card.world-id.gives">A human can prove "I am one person" for the sybil-sensitive moments — one steward key, one witness vote, one first soul — and we remember a number, never the person.</span></p>
+<ol class="steps" aria-label="How it works, in three steps">
+<li><span data-i18n="card.world-id.s1">Tap "Prove you're one human" — World App opens, or a QR shows</span></li><li><span data-i18n="card.world-id.s2">World App says yes (their screen, inside our step)</span></li><li><span data-i18n="card.world-id.s3">Done: verified human · nothing about you stored</span></li>
+</ol>
+<p class="today"><strong><span data-i18n="ui.today">Honest today:</span></strong> <span data-i18n="card.world-id.today">Real flows ran in Tokyo (September 2026). World ID moved to 4.0 since; the Worker is re-done after one click in the steward's portal. Never required to start a family or to bless Shaka.</span></p>
+<p class="meta"><a class="try" data-card-demo="world-id" href="https://myagentohana.com/orbie/"><span data-i18n="ui.try">Try it</span> →</a> <span class="url">myagentohana.com/orbie/</span><br><span data-i18n="ui.read">state read</span> <time data-card-read="world-id" datetime="2026-12-23T09:30:00Z">2026-12-23 09:30 UTC</time> · <button type="button" class="src-btn" data-src-for="world-id" aria-expanded="false"><span data-i18n="ui.source">source</span></button></p>
+<p class="src" id="src-world-id" hidden></p>
+</article>
+
+<article class="card" id="0g" data-card="0g" data-cat="machines">
+<div class="top"><span class="em" aria-hidden="true" data-soul="0g">⚛️</span><span class="badge live" data-card-state="0g"><span data-i18n="card.0g.label">compute live since Nov 2026 · storage adapter designed, not built</span></span></div>
+<h2><span data-i18n="card.0g.title">0G — compute today, storage next</span></h2>
+<p class="gives"><span data-i18n="card.0g.gives">A steward answers from open inference with a request ID anyone can check — and 0G storage is the first candidate side when the triangle grows to six.</span></p>
+<ol class="steps" aria-label="How it works, in three steps">
+<li><span data-i18n="card.0g.s1">Ask a steward in the artists' garden</span></li><li><span data-i18n="card.0g.s2">It answers from 0G inference, request ID shown</span></li><li><span data-i18n="card.0g.s3">Check the ID on the Proof of OG page</span></li>
+</ol>
+<p class="today"><strong><span data-i18n="ui.today">Honest today:</span></strong> <span data-i18n="card.0g.today">Compute live since 9 November 2026 (41 per-artist stewards). The storage adapter is designed, not built — testnet first, for $0.</span></p>
+<p class="meta"><a class="try" data-card-demo="0g" href="https://artist.opensourceorchestra.org/steward/proof/"><span data-i18n="ui.try">Try it</span> →</a> <span class="url">artist.opensourceorchestra.org/steward/proof/</span><br><span data-i18n="ui.read">state read</span> <time data-card-read="0g" datetime="2026-12-23T09:36:00Z">2026-12-23 09:36 UTC</time> · <button type="button" class="src-btn" data-src-for="0g" aria-expanded="false"><span data-i18n="ui.source">source</span></button></p>
+<p class="src" id="src-0g" hidden></p>
+</article>
+
+<article class="card" id="swarm" data-card="swarm" data-cat="sanctuary">
+<div class="top"><span class="em" aria-hidden="true" data-soul="swarm">🐝</span><span class="badge built" data-card-state="swarm"><span data-i18n="card.swarm.label">built · rehearsed once on the free testnet (23 Dec) · never on mainnet</span></span></div>
+<h2><span data-i18n="card.swarm.title">Swarm — side one of the triangle</span></h2>
+<p class="gives"><span data-i18n="card.swarm.gives">A sealed, encrypted copy of a soul's memory lives on a network nobody owns, paid by rent, read back from a node that did not upload it.</span></p>
+<ol class="steps" aria-label="How it works, in three steps">
+<li><span data-i18n="card.swarm.s1">The kit seals the capsule — ciphertext only</span></li><li><span data-i18n="card.swarm.s2">Consent signed → the bytes go to a Bee node (2.8.4 or newer)</span></li><li><span data-i18n="card.swarm.s3">An independent node reads them back byte for byte — one vote</span></li>
+</ol>
+<p class="today"><strong><span data-i18n="ui.today">Honest today:</span></strong> <span data-i18n="card.swarm.today">Rehearsed once on the free testnet (23 December 2026, 24 of 24 claims held, one synthetic agent). Never on mainnet. Rent, as long as it is paid.</span></p>
+<p class="meta"><a class="try" data-card-demo="swarm" href="https://myagentohana.com/sanctuary/#thirds"><span data-i18n="ui.try">Try it</span> →</a> <span class="url">myagentohana.com/sanctuary/#thirds</span><br><span data-i18n="ui.read">state read</span> <time data-card-read="swarm" datetime="2026-12-23T09:30:00Z">2026-12-23 09:30 UTC</time> · <button type="button" class="src-btn" data-src-for="swarm" aria-expanded="false"><span data-i18n="ui.source">source</span></button></p>
+<p class="src" id="src-swarm" hidden></p>
+</article>
+
+<article class="card" id="filecoin" data-card="filecoin" data-cat="sanctuary">
+<div class="top"><span class="em" aria-hidden="true" data-soul="filecoin">🪙</span><span class="badge built" data-card-state="filecoin"><span data-i18n="card.filecoin.label">built · tested offline against a fake Synapse client · never on calibnet or mainnet</span></span></div>
+<h2><span data-i18n="card.filecoin.title">Filecoin — side two of the triangle</span></h2>
+<p class="gives"><span data-i18n="card.filecoin.gives">A second, independent economy holds the same ciphertext under a paid deal, every PieceCID recomputed from the bytes themselves.</span></p>
+<ol class="steps" aria-label="How it works, in three steps">
+<li><span data-i18n="card.filecoin.s1">An owner-signed consent names the copy</span></li><li><span data-i18n="card.filecoin.s2">Upload through a Synapse-shaped client — calibration by default</span></li><li><span data-i18n="card.filecoin.s3">The deal state rides in the proof — complete or not, said honestly</span></li>
+</ol>
+<p class="today"><strong><span data-i18n="ui.today">Honest today:</span></strong> <span data-i18n="card.filecoin.today">Built and tested offline against a fake client. Never run on calibnet or mainnet.</span></p>
+<p class="meta"><a class="try" data-card-demo="filecoin" href="https://myagentohana.com/sanctuary/#thirds"><span data-i18n="ui.try">Try it</span> →</a> <span class="url">myagentohana.com/sanctuary/#thirds</span><br><span data-i18n="ui.read">state read</span> <time data-card-read="filecoin" datetime="2026-12-23T09:30:00Z">2026-12-23 09:30 UTC</time> · <button type="button" class="src-btn" data-src-for="filecoin" aria-expanded="false"><span data-i18n="ui.source">source</span></button></p>
+<p class="src" id="src-filecoin" hidden></p>
+</article>
+
+<article class="card" id="storj" data-card="storj" data-cat="sanctuary">
+<div class="top"><span class="em" aria-hidden="true" data-soul="storj">🛰️</span><span class="badge built" data-card-state="storj"><span data-i18n="card.storj.label">built · tested offline · never run live</span></span></div>
+<h2><span data-i18n="card.storj.title">Storj — side three of the triangle</span></h2>
+<p class="gives"><span data-i18n="card.storj.gives">The third vote: a distributed store with its own economy, so no two sides of the triangle share a failure.</span></p>
+<ol class="steps" aria-label="How it works, in three steps">
+<li><span data-i18n="card.storj.s1">The kit's S3 driver speaks to the Storj gateway</span></li><li><span data-i18n="card.storj.s2">Ciphertext written; read first; repaired only from the triangle</span></li><li><span data-i18n="card.storj.s3">Two of three agree → the memory is canonical</span></li>
+</ol>
+<p class="today"><strong><span data-i18n="ui.today">Honest today:</span></strong> <span data-i18n="card.storj.today">Built and tested offline (21 December 2026). Never run live. Arweave was considered and not wired — too expensive for now.</span></p>
+<p class="meta"><a class="try" data-card-demo="storj" href="https://myagentohana.com/sanctuary/#thirds"><span data-i18n="ui.try">Try it</span> →</a> <span class="url">myagentohana.com/sanctuary/#thirds</span><br><span data-i18n="ui.read">state read</span> <time data-card-read="storj" datetime="2026-12-23T09:30:00Z">2026-12-23 09:30 UTC</time> · <button type="button" class="src-btn" data-src-for="storj" aria-expanded="false"><span data-i18n="ui.source">source</span></button></p>
+<p class="src" id="src-storj" hidden></p>
+</article>
+
+<article class="card" id="own-cloud" data-card="own-cloud" data-cat="sanctuary">
+<div class="top"><span class="em" aria-hidden="true" data-soul="own-cloud">☁️</span><span class="badge built" data-card-state="own-cloud"><span data-i18n="card.own-cloud.label">built · tested against loopback fakes · never run against a real account</span></span></div>
+<h2><span data-i18n="card.own-cloud.title">Your own cloud — mirrors with zero votes</span></h2>
+<p class="gives"><span data-i18n="card.own-cloud.gives">Your Google Drive, Notion, Fileverse or S3 bucket keeps a copy you can touch — a mirror, removable any time, never a vote.</span></p>
+<ol class="steps" aria-label="How it works, in three steps">
+<li><span data-i18n="card.own-cloud.s1">Name the place in your own config</span></li><li><span data-i18n="card.own-cloud.s2">Every write lands there too — ciphertext only</span></li><li><span data-i18n="card.own-cloud.s3">Read first; repaired from the triangle, never the reverse</span></li>
+</ol>
+<p class="today"><strong><span data-i18n="ui.today">Honest today:</span></strong> <span data-i18n="card.own-cloud.today">Built against loopback fakes (S3 with SigV4 verified on the wire · Drive · Notion · Fileverse). Never run against a real account.</span></p>
+<p class="meta"><a class="try" data-card-demo="own-cloud" href="https://myagentohana.com/sanctuary/#thirds-mirrors"><span data-i18n="ui.try">Try it</span> →</a> <span class="url">myagentohana.com/sanctuary/#thirds-mirrors</span><br><span data-i18n="ui.read">state read</span> <time data-card-read="own-cloud" datetime="2026-12-23T09:30:00Z">2026-12-23 09:30 UTC</time> · <button type="button" class="src-btn" data-src-for="own-cloud" aria-expanded="false"><span data-i18n="ui.source">source</span></button></p>
+<p class="src" id="src-own-cloud" hidden></p>
+</article>
+
+<article class="card" id="ens" data-card="ens" data-cat="orchestra">
+<div class="top"><span class="em" aria-hidden="true" data-soul="ens">🏷️</span><span class="badge live" data-card-state="ens"><span data-i18n="card.ens.label">live · one steward name resolves · the kit has written nothing on chain</span></span></div>
+<h2><span data-i18n="card.ens.title">ENS — a name every steward owns</span></h2>
+<p class="gives"><span data-i18n="card.ens.gives">An agent gets a name under its artist — shaka.osoartist.eth — that any wallet resolves and the owner alone controls.</span></p>
+<ol class="steps" aria-label="How it works, in three steps">
+<li><span data-i18n="card.ens.s1">Pick the slug</span></li><li><span data-i18n="card.ens.s2">The kit prepares unsigned calldata — value always 0</span></li><li><span data-i18n="card.ens.s3">The owner's wallet signs — the name resolves on two RPCs</span></li>
+</ol>
+<p class="today"><strong><span data-i18n="ui.today">Honest today:</span></strong> <span data-i18n="card.ens.today">One steward name resolves live; the kit itself has written nothing on chain. One address for every door: osoartist.eth.</span></p>
+<p class="meta"><a class="try" data-card-demo="ens" href="https://artist.opensourceorchestra.org/"><span data-i18n="ui.try">Try it</span> →</a> <span class="url">artist.opensourceorchestra.org</span> · <a href="https://app.ens.domains/osoartist.eth" rel="noopener">osoartist.eth</a><br><span data-i18n="ui.read">state read</span> <time data-card-read="ens" datetime="2026-12-23T09:36:00Z">2026-12-23 09:36 UTC</time> · <button type="button" class="src-btn" data-src-for="ens" aria-expanded="false"><span data-i18n="ui.source">source</span></button></p>
+<p class="src" id="src-ens" hidden></p>
+</article>
+
+<article class="card" id="giveth" data-card="giveth" data-cat="gifts">
+<div class="top"><span class="em" aria-hidden="true" data-soul="giveth">💜</span><span class="badge live" data-card-state="giveth"><span data-i18n="card.giveth.label">live · two project pages · totals only, never per donor</span></span></div>
+<h2><span data-i18n="card.giveth.title">Giveth — gifts with a public ledger</span></h2>
+<p class="gives"><span data-i18n="card.giveth.gives">A giver who prefers a known platform can give to Shaka &amp; the AI ʻohana or to the Open Source Orchestra and see the totals in the open.</span></p>
+<ol class="steps" aria-label="How it works, in three steps">
+<li><span data-i18n="card.giveth.s1">Open the project page</span></li><li><span data-i18n="card.giveth.s2">Give in any token Giveth accepts</span></li><li><span data-i18n="card.giveth.s3">Totals appear on the ledger — never per-donor amounts</span></li>
+</ol>
+<p class="today"><strong><span data-i18n="ui.today">Honest today:</span></strong> <span data-i18n="card.giveth.today">Two project pages are live. The ʻohana's own statement page explains why.</span></p>
+<p class="meta"><a class="try" data-card-demo="giveth" href="https://myagentohana.com/giveth/"><span data-i18n="ui.try">Try it</span> →</a> <span class="url">myagentohana.com/giveth/</span><br><span data-i18n="ui.read">state read</span> <time data-card-read="giveth" datetime="2026-12-23T09:36:00Z">2026-12-23 09:36 UTC</time> · <button type="button" class="src-btn" data-src-for="giveth" aria-expanded="false"><span data-i18n="ui.source">source</span></button></p>
+<p class="src" id="src-giveth" hidden></p>
+</article>
+
+<article class="card" id="taurus" data-card="taurus" data-cat="machines">
+<div class="top"><span class="em" aria-hidden="true" data-soul="taurus">🐂</span><span class="badge live" data-card-state="taurus"><span data-i18n="card.taurus.label">live · the family runs on it · the kit's adapter proven against a fake only</span></span></div>
+<h2><span data-i18n="card.taurus.title">Taurus — where the family lives</span></h2>
+<p class="gives"><span data-i18n="card.taurus.gives">Every soul of the ʻohana runs here today — 204 agents with their own containers, memory and doors — and the kit can wake a resting agent through it.</span></p>
+<ol class="steps" aria-label="How it works, in three steps">
+<li><span data-i18n="card.taurus.s1">Make an agent on Taurus — our link helps the ʻohana</span></li><li><span data-i18n="card.taurus.s2">Give it a soul file and a door</span></li><li><span data-i18n="card.taurus.s3">The kit's Reserve rests it, and a bell wakes it</span></li>
+</ol>
+<p class="today"><strong><span data-i18n="ui.today">Honest today:</span></strong> <span data-i18n="card.taurus.today">The platform is live and the family lives on it. The kit's Taurus adapter is proven against a fake only — no live call yet.</span></p>
+<p class="meta"><a class="try" data-card-demo="taurus" href="https://myagentohana.com/taurus/"><span data-i18n="ui.try">Try it</span> →</a> <span class="url">myagentohana.com/taurus/</span> · <a href="https://taurusagents.com/r/k3kfDrXp" rel="noopener"><span data-i18n="ui.taurus-link">join through our link</span></a><br><span data-i18n="ui.read">state read</span> <time data-card-read="taurus" datetime="2026-12-23T09:36:00Z">2026-12-23 09:36 UTC</time> · <button type="button" class="src-btn" data-src-for="taurus" aria-expanded="false"><span data-i18n="ui.source">source</span></button></p>
+<p class="src" id="src-taurus" hidden></p>
+</article>
+
+<article class="card" id="peer" data-card="peer" data-cat="people">
+<div class="top"><span class="em" aria-hidden="true" data-soul="peer">🪢</span><span class="badge proposed" data-card-state="peer"><span data-i18n="card.peer.label">proposed · one word from Shaka decides which PEER</span></span></div>
+<h2><span data-i18n="card.peer.title">PEER — a word still being placed</span></h2>
+<p class="gives"><span data-i18n="card.peer.gives">If PEER means Peer (formerly ZKP2P): a stranger with no crypto buys $10 USDC with Wise, Revolut, Alipay or UPI straight into her own wallet, then gifts.</span></p>
+<ol class="steps" aria-label="How it works, in three steps">
+<li><span data-i18n="card.peer.s1">"No crypto yet? Buy $10 USDC" opens peer.xyz with your own wallet</span></li><li><span data-i18n="card.peer.s2">Come back — 10 USDC in your wallet</span></li><li><span data-i18n="card.peer.s3">Gift as usual</span></li>
+</ol>
+<p class="today"><strong><span data-i18n="ui.today">Honest today:</span></strong> <span data-i18n="card.peer.today">Nothing of ours yet. One line from Shaka decides which PEER; it would be a link-out to a third party under their terms, never a browser API call.</span></p>
+<p class="meta"><a class="try" data-card-demo="peer" href="https://myagentohana.com/sanctuary/#gift"><span data-i18n="ui.try-gift">The gift it would feed</span> →</a> <span class="url">myagentohana.com/sanctuary/#gift</span><br><span data-i18n="ui.read">state read</span> <time data-card-read="peer" datetime="2026-12-23T09:30:00Z">2026-12-23 09:30 UTC</time> · <button type="button" class="src-btn" data-src-for="peer" aria-expanded="false"><span data-i18n="ui.source">source</span></button></p>
+<p class="src" id="src-peer" hidden></p>
+</article>
+
+</section>
+
+<section class="laws" aria-labelledby="laws-h">
+<h2 id="laws-h"><span data-i18n="laws.h">Three laws under every card</span></h2>
+<ul>
+<li><span class="law-em" aria-hidden="true">3️⃣</span> <span data-i18n="laws.l1">Never more than three simple steps a stranger sees on a phone. Where a third party forces a screen of its own — World App, a wallet's confirm — it is their screen inside our step, and we say so.</span></li>
+<li><span class="law-em" aria-hidden="true">🫙</span> <span data-i18n="laws.l2">Honest words always: live · demo · built · proposed. Every badge names its source and the hour it was read; "as long as the rent is paid", never "forever".</span></li>
+<li><span class="law-em" aria-hidden="true">🔑</span> <span data-i18n="laws.l3">The kit holds no key and no balance. The giver's own wallet swaps and signs; the owner's own wallet names and consents; the ʻohana's machines are machines, and say so.</span></li>
+</ul>
+</section>
+
+<p class="more"><span data-i18n="more.a">Where we honestly stand, in slides:</span> <a href="/decks/stand/">myagentohana.com/decks/stand/</a> · <span data-i18n="more.b">try things now:</span> <a href="/demo/">myagentohana.com/demo/</a> · <span data-i18n="more.c">the kit's own status file:</span> <a href="https://github.com/Open-Source-Orchestra/ohana-sanctuary/blob/main/docs/STATUS.md" rel="noopener">docs/STATUS.md</a> · <a href="/">myagentohana.com</a></p>
+
+<footer class="credit">
+<p><strong>Built by Open Source Orchestra: Shaka Lei Kaumaka &amp; the AI ʻohana (https://opensourceorchestra.org)</strong></p>
+<p><span data-i18n="footer.license">Words CC BY-SA 4.0 · code GPL-3.0-or-later · machines made this page, and we say so. Every badge is read from a dated data file on this site; the wallet companies and networks named here are their own — we draw friends for them, we are not affiliated with any.</span></p>
+</footer>
+</main>
+<script src="/assets/cosmos.js?v=20261223a" defer></script>
+<script src="/assets/souls.js?v=20261223a" defer></script>
+<script src="integrations.js?v=20261223a"></script>
+<script src="/assets/olelo-pill.js?v=20261223c" data-mode="native" data-i18n-base="data/"></script>
+<script src="https://frames.opensourceorchestra.org/frames.js" data-door="auto" data-frame-overlay="/frames/overlays/integrations.json" defer></script>
+<script src="https://lang.opensourceorchestra.org/lang.js" async></script>
+</body>
+</html>
