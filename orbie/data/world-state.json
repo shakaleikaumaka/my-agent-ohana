@@ -1,0 +1,17 @@
+{
+ "spec": "ohana-world-state/0.1",
+ "state": "waiting-steward",
+ "read_at": "2026-12-23",
+ "note": "World ID 4.0 needs the steward's one click (Enable World ID 4.0 → rp_id + signing key card). Until then nothing on /orbie/ is sent anywhere.",
+ "app_id": "app_f2097ead378f9be65434d4dbfa0bad9b",
+ "action": "ohana-verified-human",
+ "worker": "https://ohana-world.shakaverse.workers.dev",
+ "worker_deployed": false,
+ "states": {
+  "waiting-steward": "built and tested offline · the button explains, it does not open the World App",
+  "paused": "the steward's kill switch (Worker PAUSE) — verifications off, everything else works",
+  "live": "our Worker hands out a connector URL; the browser talks only to our Worker; one nullifier is kept, never a name"
+ },
+ "card_for_the_steward": "/shared/kb/sanctuary/WORLD-ID-CARD-FOR-SHAKA-2026-12-23.md",
+ "by": "machines of the ʻohana (lane W3, 23 Dec 2026), and we say so"
+}
