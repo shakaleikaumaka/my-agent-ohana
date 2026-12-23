@@ -453,3 +453,9 @@ section.tokyo .tk-lede b{color:#fff}
 /* the kit's canvas paints its own opaque sky: let a little of the blueprint's violet show through, and drop our painted star dots (no double stars) */
 body.has-cosmos{background:linear-gradient(180deg,var(--night) 0%,var(--night2) 52%,var(--violet-deep) 100%)}
 body.has-cosmos canvas.oh-cosmos{opacity:.86}
+/* phones: the nav rides one scrollable line so the sticky header stays short (no words hidden under it) */
+@media (max-width:640px){
+  .sitenav{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .sitenav::-webkit-scrollbar{display:none}
+  .sitenav a{flex:0 0 auto;min-height:36px;padding:6px 12px}
+}

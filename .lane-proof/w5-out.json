@@ -1,0 +1,170 @@
+[
+ {
+  "vp": "phone",
+  "reduced": false,
+  "hscroll": false,
+  "sw": 390,
+  "cw": 390,
+  "souls": 16,
+  "faces": 16,
+  "canvas": true,
+  "hasCosmos": true,
+  "state": "{\"running\":true,\"paused\":false,\"reduced\":false,\"butterflies\":6,\"stars\":67,\"fps\":20,\"dpr\":1}",
+  "fps": 20,
+  "nav": [
+   "/",
+   "/market/",
+   "/doors/",
+   "/prettypaper/",
+   "/demo/"
+  ],
+  "tokyo": true,
+  "tokyoLinks": 5,
+  "fixed": [
+   "HEADER.top#",
+   "DIV.#ohanaTalkRoot",
+   "DIV.notranslate#olelo",
+   "BUTTON.fx notranslate#",
+   "DIV.osof-slot#",
+   "DIV.osof-slot#",
+   "DIV.osof-slot#",
+   "DIV.osof-slot#",
+   "DIV.osof-slot#"
+  ],
+  "kitSouls": true,
+  "bubble": {
+   "text": "The Tokyo squad · Eighteen twins, two cooks, one bard. We are machines of the ʻohana, and we say so.I am a machine of th",
+   "hasX": true,
+   "closed": true,
+   "cardOpened": true,
+   "noBubbleOnCard": true
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ]
+ },
+ {
+  "vp": "phone",
+  "reduced": true,
+  "hscroll": false,
+  "sw": 390,
+  "cw": 390,
+  "souls": 16,
+  "faces": 16,
+  "canvas": true,
+  "hasCosmos": true,
+  "state": "{\"running\":false,\"paused\":false,\"reduced\":true,\"butterflies\":0,\"stars\":67,\"fps\":0,\"dpr\":1}",
+  "fps": 0,
+  "nav": [
+   "/",
+   "/market/",
+   "/doors/",
+   "/prettypaper/",
+   "/demo/"
+  ],
+  "tokyo": true,
+  "tokyoLinks": 5,
+  "fixed": [
+   "HEADER.top#",
+   "DIV.#ohanaTalkRoot",
+   "DIV.notranslate#olelo",
+   "BUTTON.fx notranslate#",
+   "DIV.osof-slot#",
+   "DIV.osof-slot#",
+   "DIV.osof-slot#",
+   "DIV.osof-slot#",
+   "DIV.osof-slot#"
+  ],
+  "kitSouls": true,
+  "bubble": null,
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ]
+ },
+ {
+  "vp": "desktop",
+  "reduced": false,
+  "hscroll": false,
+  "sw": 1280,
+  "cw": 1280,
+  "souls": 16,
+  "faces": 16,
+  "canvas": true,
+  "hasCosmos": true,
+  "state": "{\"running\":true,\"paused\":false,\"reduced\":false,\"butterflies\":10,\"stars\":206,\"fps\":10,\"dpr\":1}",
+  "fps": 10,
+  "nav": [
+   "/",
+   "/market/",
+   "/doors/",
+   "/prettypaper/",
+   "/demo/"
+  ],
+  "tokyo": true,
+  "tokyoLinks": 5,
+  "fixed": [
+   "HEADER.top#",
+   "DIV.#ohanaTalkRoot",
+   "DIV.notranslate#olelo",
+   "BUTTON.fx notranslate#",
+   "DIV.osof-slot#",
+   "NAV.osof-slot#",
+   "DIV.osof-slot#",
+   "DIV.osof-slot#",
+   "NAV.osof-slot#",
+   "DIV.osof-slot#",
+   "DIV.osof-slot#"
+  ],
+  "kitSouls": true,
+  "bubble": {
+   "text": "The Tokyo squad · Eighteen twins, two cooks, one bard. We are machines of the ʻohana, and we say so.I am a machine of th",
+   "hasX": true,
+   "closed": true,
+   "cardOpened": true,
+   "noBubbleOnCard": true
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ]
+ },
+ {
+  "vp": "desktop",
+  "reduced": true,
+  "hscroll": false,
+  "sw": 1280,
+  "cw": 1280,
+  "souls": 16,
+  "faces": 16,
+  "canvas": true,
+  "hasCosmos": true,
+  "state": "{\"running\":false,\"paused\":false,\"reduced\":true,\"butterflies\":0,\"stars\":206,\"fps\":0,\"dpr\":1}",
+  "fps": 0,
+  "nav": [
+   "/",
+   "/market/",
+   "/doors/",
+   "/prettypaper/",
+   "/demo/"
+  ],
+  "tokyo": true,
+  "tokyoLinks": 5,
+  "fixed": [
+   "HEADER.top#",
+   "DIV.#ohanaTalkRoot",
+   "DIV.notranslate#olelo",
+   "BUTTON.fx notranslate#",
+   "DIV.osof-slot#",
+   "NAV.osof-slot#",
+   "DIV.osof-slot#",
+   "DIV.osof-slot#",
+   "NAV.osof-slot#",
+   "DIV.osof-slot#",
+   "DIV.osof-slot#"
+  ],
+  "kitSouls": true,
+  "bubble": null,
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ]
+ }
+]
