@@ -33,7 +33,4 @@
       p.hidden = !p.hidden; b.setAttribute('aria-expanded', p.hidden ? 'false' : 'true');
     });
   });
-  // Souls: if the shared kit (/assets/souls.js, lane W1) is present, let it breathe the emojis; our CSS already does so without it.
-  function souls() { var K = window.OhanaSouls || window.ohanaSouls; if (!K) return false; try { if (typeof K.init === 'function') K.init(); else if (typeof K.breathe === 'function') $$('.soul').forEach(function (el) { K.breathe(el); }); } catch (e) { } return true; }
-  if (!souls()) window.addEventListener('load', souls);
 })();
