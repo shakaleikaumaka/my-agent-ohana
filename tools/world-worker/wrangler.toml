@@ -1,0 +1,19 @@
+# ohana-world — World ID 4.0 Worker behind myagentohana.com/orbie/ · DRAFT 23 Dec 2026 · NOT DEPLOYED
+# Deploy only after Shaka's portal click (WORLD-ID-CARD-FOR-SHAKA-2026-12-23.md) and a PAʻA review.
+name = "ohana-world"
+main = "src/worker.mjs"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+WORLD_APP_ID = "app_f2097ead378f9be65434d4dbfa0bad9b"   # public
+WORLD_RP_ID = ""                                        # public, from the portal after "Enable World ID 4.0" (rp_…)
+WORLD_ACTION = "ohana-verified-human"                   # chosen once, never changed (the nullifier is per action)
+WORLD_ENV = "production"                                # "staging" with the simulator only
+ALLOWED_ORIGINS = "https://myagentohana.com"
+WORLD_PAUSED = "0"                                      # "1" = kill switch (or put KV key PAUSE)
+
+# secrets (never in this file): wrangler secret put WORLD_SIGNING_KEY  ·  wrangler secret put SALT
+[[kv_namespaces]]
+binding = "WORLD_KV"
+id = ""            # created at deploy: wrangler kv namespace create WORLD_KV

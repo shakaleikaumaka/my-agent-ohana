@@ -1,0 +1,11 @@
+{
+  "name": "ohana-world-worker",
+  "version": "0.1.0-draft",
+  "private": true,
+  "type": "module",
+  "description": "World ID 4.0 Worker behind myagentohana.com/orbie/ — nullifier only, consent first. DRAFT, not deployed.",
+  "license": "GPL-3.0-or-later",
+  "scripts": { "test": "node --test test/", "deploy": "echo 'NOT YET: needs the steward\\'s rp_id + signing key (see WORLD-ID-CARD-FOR-SHAKA-2026-12-23.md)' && exit 1" },
+  "dependencies": { "@worldcoin/idkit-core": "^4.8.0" },
+  "devDependencies": { "wrangler": "^4" }
+}
