@@ -102,3 +102,6 @@ footer.credit p{margin:0 0 6px}
 @media print{.bar,.opill,.opill-dot,#oso-frames,.op-reserve{display:none!important}.slide,.slide[hidden]{display:flex;min-height:0;break-inside:avoid;border:1px solid #777;margin-bottom:14pt;background:#fff;color:#111}.notes{display:block;position:static;background:#f6efdc}}
 @media (prefers-reduced-motion:no-preference){.slide{animation:in .35s ease}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
 @media (max-width:720px){.slide{padding-top:150px}.hero{padding-top:100px}}
+
+/* bottom gutter (23 Dec 2026, NO COVERED TEXT law): on phones the frame's fixed pieces sit in the bottom corners — the last lines (credit + licence footer) can always scroll clear of them */
+@media (max-width:720px){body{padding-bottom:calc(128px + env(safe-area-inset-bottom))}}

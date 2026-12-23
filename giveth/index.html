@@ -29,6 +29,8 @@
   @media (max-width:600px){.wrap{padding-top:140px}}
   footer{margin-top:36px;color:var(--muted);font:13px/1.6 ui-sans-serif,system-ui,sans-serif;border-top:1px solid #e7ddc9;padding-top:16px}
   a{color:var(--sea)}
+/* bottom gutter (23 Dec 2026, NO COVERED TEXT law): on phones the frame's fixed pieces sit in the bottom corners — the last lines (credit + licence footer) can always scroll clear of them */
+@media (max-width:720px){body{padding-bottom:calc(128px + env(safe-area-inset-bottom))}}
 </style>
 </head>
 <body>
