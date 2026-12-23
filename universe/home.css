@@ -148,3 +148,15 @@ h1 .lei{background:linear-gradient(90deg,var(--hibiscus),var(--mango) 35%,var(--
 footer.site{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);color:var(--dim);font-size:13px;line-height:1.8;text-align:center}
 footer.site a{color:var(--sky)}
 footer.site .credit{color:var(--ink);font-weight:700}
+
+/* 🌱 Start your own ʻohana (23 Dec 2026): three steps, one card each — the THREE-STEP UX law */
+.btn.grow{border-color:var(--lime)}
+.start{margin:26px auto 0;max-width:980px;scroll-margin-top:24px}
+@media (max-width:720px){.start{scroll-margin-top:124px}}   /* the frame's top band of pieces: the heading lands below it after the 🌱 jump */
+.start h2{font-size:clamp(1.4rem,3.4vw,2rem);font-weight:900;margin-bottom:12px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.step{position:relative;display:flex;gap:12px;align-items:flex-start;padding:18px 16px;border-radius:var(--r-card,22px);border:1px solid var(--oh-line,var(--line));background:rgba(15,20,64,.82)}
+.step .n{flex:none;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--lime);color:#10220a;font-weight:900;font-size:17px}
+.step h3{font-size:1.1rem;margin:4px 0 6px}
+.step p{font-size:.95rem;line-height:1.5;color:var(--ink)}
+.step a,.start .note a{color:var(--sea)}
