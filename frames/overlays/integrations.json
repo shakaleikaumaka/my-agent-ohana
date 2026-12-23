@@ -1,0 +1,28 @@
+{
+ "$schema": "https://frames.opensourceorchestra.org/schema/frame-0.1.json",
+ "frame": "osoframes/0.1",
+ "host": "myagentohana.com",
+ "id": "my-agent-ohana",
+ "name": "All integrations — what the ʻohana is wired to",
+ "emoji": "🔗",
+ "accent": "#9b6bff",
+ "description": "myagentohana.com/integrations/ — every rail, network and name the ʻohana is wired to, one card each with an honest badge and a direct demo link. The door's full frame with OHAN(ai) the Totem; this sub-door's own pieces first on the left rail: all integrations, the one live anchor, the live gift rail, the memory triangle. Served from the page's own origin (23 Dec 2026, the 3-hour build). CC BY-SA 4.0 · by machines of the ʻohana, and we say so.",
+ "slots": {
+  "left": {
+   "prepend": [
+    {"kind": "door", "id": "integrations-all", "emoji": "🔗", "label": "All integrations", "href": "https://myagentohana.com/integrations/", "tip": "Fifteen cards: what each gives a soul or a door, three steps, an honest badge — live · demo · built · proposed — and a link to try it.", "anim": "none"},
+    {"kind": "door", "id": "integrations-anchor", "emoji": "⚓", "label": "Hedera — the one live anchor", "href": "https://myagentohana.com/demo/#hedera", "tip": "Mainnet topic 0.0.10979578: proof that bytes existed at a consensus time, read back keyless.", "anim": "none"},
+    {"kind": "door", "id": "integrations-rail", "emoji": "💸", "label": "The live gift rail", "href": "https://ethereumbard.com/buskerbot/#give", "tip": "Real USDC gifts on Base from your own phone wallet — on the Bard's stage.", "anim": "bob"},
+    {"kind": "door", "id": "integrations-triangle", "emoji": "🐝", "label": "Swarm · Filecoin · Storj", "href": "https://myagentohana.com/sanctuary/#thirds", "tip": "The memory triangle: three public networks vote, your own cloud mirrors with zero votes — built and tested offline, never run live.", "anim": "none"}
+   ]
+  }
+ },
+ "ceremony": {
+  "say": {
+   "integrations-all": "All integrations. Every rail, network and name the ʻohana is wired to — one card each, honest words on every badge.",
+   "integrations-anchor": "Hedera, the anchor. The one thing already live on mainnet: proof that bytes existed at a moment, never a claim about who wrote them.",
+   "integrations-rail": "The gift rail. Real gifts in USDC on Base, from your own wallet, split the same way every time — on the Bard's stage.",
+   "integrations-triangle": "The triangle. Swarm, Filecoin, Storj — three votes, one memory; built and tested offline, never yet run live."
+  }
+ }
+}

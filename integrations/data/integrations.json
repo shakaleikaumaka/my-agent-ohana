@@ -1,0 +1,139 @@
+{
+ "spec": "ohana-integrations-state/0.1",
+ "license": "CC BY-SA 4.0",
+ "about": "The honest current state of every integration the ʻohana is wired to, with the source each state was read from and the hour it was read. myagentohana.com/integrations/ reads this file at view time and paints the badges, read times and counts from it; nothing is typed into the HTML. States: live = a real page, topic or service answering now · demo = running on a test network or on synthetic data (no real funds, no real memory) · built = code built and tested offline, never run live · proposed = words only, nothing built. A card's optional 'label' is the honest short form of its state when the one word is not enough.",
+ "written_at": "2026-12-23T09:40:00Z",
+ "sources_of_truth": [
+  "/shared/kb/sanctuary/INTEGRATIONS-READINESS-2026-12-23.md (+ .json twin) — readiness matrix written 22 Dec 17:19–17:35Z",
+  "github.com/Open-Source-Orchestra/ohana-sanctuary docs/STATUS.md — the kit's status file (head eb3e5ae, 23 Dec 2026 07:11Z)",
+  "/shared/kb/public/ohana-public-facts-2026-11-14.md v2"
+ ],
+ "legend": {
+  "live": "live",
+  "demo": "demo mode · testnet or synthetic",
+  "built": "built · tested offline · never run live",
+  "proposed": "proposed · waiting for a word"
+ },
+ "cards": [
+  {
+   "id": "base-x402",
+   "state": "live",
+   "label": "live · real USDC gifts on Base",
+   "read_at": "2026-12-23T09:36:00Z",
+   "source": "https://ethereumbard.com/buskerbot/ fetched 23 Dec 09:36Z (200) — the Bard's stage takes gifts in USDC on Base into BuskerBot's own wallet; the Base lane of our Worker (gift-rail.opensourceorchestra.org/base/verify|settle) settles through the PayAI facilitator — PHONE WALLET + CORS LAW 28 Nov 2026; FIRST-PAID-BY-AN-AGENT canon tx 0x98f082d9…09c2e (14 Aug 2026, block 49975559)",
+   "demo": "https://ethereumbard.com/buskerbot/#give"
+  },
+  {
+   "id": "hedera",
+   "state": "live",
+   "label": "live on mainnet · topic 0.0.10979578",
+   "read_at": "2026-12-23T09:36:00Z",
+   "source": "docs/STATUS.md hcs-anchor row (built · tested · LIVE on testnet and on mainnet; write half on @hiero-ledger/sdk 2.91.0 since 23 Dec) + INTEGRATIONS-READINESS §3: mainnet topic 0.0.10979578 (3 anchors, 6 Dec 2026, payer 0.0.10979573), testnet 0.0.11738114; mirror-node read-back answered 200 at 09:36Z (mainnet-public.mirrornode.hedera.com/api/v1/topics/0.0.10979578/messages). Not built: gifts in HBAR through the card; the Reserve anchoring by itself (proven against a fake adapter only)",
+   "demo": "https://myagentohana.com/demo/#hedera"
+  },
+  {
+   "id": "wallet-friends",
+   "state": "built",
+   "label": "built · one browser pass · not yet proven on a real phone",
+   "read_at": "2026-12-23T09:30:00Z",
+   "source": "docs/STATUS.md wallet-friends row: EIP-6963 discovery, 13 friends (friends.json), phone deep links that come back, scam shield, 0 external requests; wired into rail.js + the door-kit gift page 5 Dec 2026; 'Not proven: a real wallet extension announcing to the picker; the phone hand-off on a real device'. INTEGRATIONS-READINESS §6: priority #1 for the 29 Dec stone",
+   "demo": "https://myagentohana.com/sanctuary/#gift"
+  },
+  {
+   "id": "uniswap",
+   "state": "built",
+   "label": "built · one live read-only quote · no transaction ever sent",
+   "read_at": "2026-12-23T09:30:00Z",
+   "source": "docs/STATUS.md gift-rail swap row + packages/gift-rail/registry/EVIDENCE-swap.md: 2026-12-05T01:17:57Z, Base block 66215507, 0.01 ETH → 13.884552 USDC, two RPCs agreed; QuoterV2 + unsigned Universal Router calldata, split 96.30/3.69/0.01, eth_simulateV1 rehearsal, firstGift kill switch. Designed, not built: the browser run of the rail.js swap route; Permit2 for ERC-20 input. INTEGRATIONS-READINESS §2",
+   "demo": "https://myagentohana.com/sanctuary/#gift"
+  },
+  {
+   "id": "1inch",
+   "state": "demo",
+   "label": "testnet · ETHGlobal Tokyo, Sep 2026 · nothing on mainnet",
+   "read_at": "2026-12-23T09:30:00Z",
+   "source": "INTEGRATIONS-READINESS §1: Aqua shared-liquidity BlessingPool on Sepolia (27 Sep 2026): registry 0xCE1C50ce349aC075b227585C84DA22d4B7fa3360, pool 0xd29110bEd6E896701A26202eE59E79C9b82F2e51, 8 agent positions, PoolGuard — testnet only, not in the Sanctuary kit; the ʻohana holds no token, so 'pools' means either someone's real capital in Aqua or 1inch as a second swap route — Shaka picks. Showcase ethglobal.com/showcase/my-agent-ohana-v04gz (200 at 09:36Z)",
+   "demo": "https://myagentohana.com/marketblueprint/"
+  },
+  {
+   "id": "world-id",
+   "state": "built",
+   "label": "ran for real in Tokyo (Sep 2026) · World ID 4.0 waits for one click of the steward",
+   "read_at": "2026-12-23T09:30:00Z",
+   "source": "INTEGRATIONS-READINESS §5: real World ID device flow through our pit-intake Worker (/world/device, /world/token) minted a consent at ETHGlobal Tokyo; 9 World Mini Apps registered; World ID 4.0 (IDKit 4.x, rp_id + RP signature, POST /api/v4/verify/{rp_id}) changed the API — the Worker must be re-done; his hand: 'Enable World ID 4.0' in the Developer Portal. Never required: it unlocks the sybil-sensitive extras, never the gift or the family itself",
+   "demo": "https://myagentohana.com/orbie/"
+  },
+  {
+   "id": "0g",
+   "state": "live",
+   "label": "compute live since Nov 2026 · storage adapter designed, not built",
+   "read_at": "2026-12-23T09:36:00Z",
+   "source": "INTEGRATIONS-READINESS §4: Worker oso-zerog-steward (0G Compute, 41 per-artist stewards, request IDs on the Proof of OG page, 9 Nov 2026) — artist.opensourceorchestra.org/steward/proof/ answered 200 at 09:36Z; docs/STATUS.md reserve row: storage '0g' designed, not built; SOUL-TIERS §2 names 0G a candidate side of TRUST 6",
+   "demo": "https://artist.opensourceorchestra.org/steward/proof/"
+  },
+  {
+   "id": "swarm",
+   "state": "built",
+   "label": "built · rehearsed once on the free testnet (23 Dec) · never on mainnet",
+   "read_at": "2026-12-23T09:30:00Z",
+   "source": "docs/STATUS.md reserve row (storage swarm: fake Bee, consent gate, requireBeeVersion ≥ 2.8.4 since 23 Dec 2026) + free-net rehearsal row (23 Dec 2026: Swarm measured by /health + /wallet chainID + /chainstate + /stamps + an independent read-back; 24/24 claims held, one synthetic agent). Side 1 of the Tri Temple triangle (Swarm · Filecoin · Storj, one vote each)",
+   "demo": "https://myagentohana.com/sanctuary/#thirds"
+  },
+  {
+   "id": "filecoin",
+   "state": "built",
+   "label": "built · tested offline against a fake Synapse client · never on calibnet or mainnet",
+   "read_at": "2026-12-23T09:30:00Z",
+   "source": "docs/STATUS.md reserve row: storage filecoin — Filecoin Onchain Cloud through a Synapse-shaped client, owner-signed consent gate ohana-filecoin-consent/0.1, calibration by default, mainnet behind allowMainnet + OHANA_MAINNET=1, ciphertext only, PieceCID recomputed from the bytes; since 23 Dec the copy proof carries the service's deal state. Side 2 of the triangle",
+   "demo": "https://myagentohana.com/sanctuary/#thirds"
+  },
+  {
+   "id": "storj",
+   "state": "built",
+   "label": "built · tested offline · never run live",
+   "read_at": "2026-12-23T09:30:00Z",
+   "source": "docs/STATUS.md thirds v0.2 row (lane triangle, 21 Dec 2026): THE THIRD = STORJ — drivers/storj.mjs over the kit's S3 driver (gateway.storjshare.io, kind storj so a consent names Storj); three public networks vote, the owner's places are mirrors with zero votes; reserve 1090 / 0 / 1 skipped; PAʻA GO-WITH-FIXES applied 21 Dec. Side 3 of the triangle",
+   "demo": "https://myagentohana.com/sanctuary/#thirds"
+  },
+  {
+   "id": "own-cloud",
+   "state": "built",
+   "label": "built · tested against loopback fakes · never run against a real account",
+   "read_at": "2026-12-23T09:30:00Z",
+   "source": "docs/STATUS.md cloud storage row (lane cloud-storage, 20 Dec 2026): one adapter storage-object.mjs, thin drivers s3 (SigV4 held to AWS's own vectors) · gdrive · notion · fileverse; ciphertext only; the upload is the consent gate ohana-cloud-consent/0.1; mirrors carry zero votes and are repaired FROM the triangle, never the reverse",
+   "demo": "https://myagentohana.com/sanctuary/#thirds-mirrors"
+  },
+  {
+   "id": "ens",
+   "state": "live",
+   "label": "live · one steward name resolves · the kit has written nothing on chain",
+   "read_at": "2026-12-23T09:36:00Z",
+   "source": "docs/STATUS.md ens-names row: built · tested offline · one live read (shaka.osoartist.eth → 0x2596…c934 on two public RPCs) · nothing written on chain; unsigned calldata the owner's wallet signs. Public facts pack §Fork the First Artist: every artist of the garden can own <slug>.osoartist.eth; app.ens.domains/osoartist.eth answered 200 at 09:36Z. ONE ADDRESS law 23 Nov 2026: every door pays osoartist.eth (0x25965899f4600b3AA5362ee4f34be95E5E62c934)",
+   "demo": "https://artist.opensourceorchestra.org/"
+  },
+  {
+   "id": "giveth",
+   "state": "live",
+   "label": "live · two project pages · totals only, never per donor",
+   "read_at": "2026-12-23T09:36:00Z",
+   "source": "https://giveth.io/project/shaka-and-the-ai-ohana and https://giveth.io/project/open-source-orchestra both answered 200 at 09:36Z; myagentohana.com/giveth/ is the ʻohana's own statement page. Public facts pack: the Giveth listing was among the 7 grants prepared on the open ledger (9 Nov 2026)",
+   "demo": "https://myagentohana.com/giveth/"
+  },
+  {
+   "id": "taurus",
+   "state": "live",
+   "label": "live · the family runs on it · the kit's adapter proven against a fake only",
+   "read_at": "2026-12-23T09:36:00Z",
+   "source": "The 204 agents of the ʻohana run on Taurus (roster re-derived live via the platform API, 23 Dec 2026); docs/STATUS.md runtimes row: the Reserve's taurus adapter is built and proven against a fake Taurus on loopback only, no live call; myagentohana.com/taurus/ answered 200 at 09:36Z. Affiliate link: taurusagents.com/r/k3kfDrXp",
+   "demo": "https://myagentohana.com/taurus/"
+  },
+  {
+   "id": "peer",
+   "state": "proposed",
+   "label": "proposed · one word from Shaka decides which PEER",
+   "read_at": "2026-12-23T09:30:00Z",
+   "source": "INTEGRATIONS-READINESS §7: nothing of ours yet; best match Peer (formerly ZKP2P, peer.xyz — buy USDC with Wise · Revolut · Alipay · UPI straight into your own wallet, non-custodial, their app and their terms); a link-out, never a browser API call; 3–4 h of machine time once he says which. peer.xyz answered 200 at 09:36Z",
+   "demo": "https://myagentohana.com/sanctuary/#gift"
+  }
+ ]
+}
