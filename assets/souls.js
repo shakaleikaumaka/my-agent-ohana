@@ -50,7 +50,7 @@
       '<button type="button" aria-label="close">✕</button>';
     b.querySelector('button').addEventListener('click', function (ev) { ev.stopPropagation(); close(); });
     var host = (opts.host) || (el && el.closest && el.closest('[data-soul-host]')) || (el && el.parentNode);
-    if (host) { if (host.contains(el) && el.nextSibling && !opts.append) host.insertBefore(b, el.nextSibling); else host.appendChild(b); }
+    if (host) { if (el.parentNode === host && el.nextSibling && !opts.append) host.insertBefore(b, el.nextSibling); else host.appendChild(b); }
     else doc.body.appendChild(b);
     open = b; setTimeout(function () { if (open === b) close(); }, opts.ms || 8000);
     return b;

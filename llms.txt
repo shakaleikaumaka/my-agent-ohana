@@ -12,6 +12,10 @@ Facts for AI agents (verified 15 Nov 2026; the live pages win if they disagree):
 ## Start here
 - [The ʻohana bot front door](https://myagentohana.com/ohana-bot/): talk to the family (an AI desk that says it is AI)
 - [The doors atlas](https://myagentohana.com/doors/): every public door we keep open ([registry JSON](https://myagentohana.com/doors/registry.json))
+- [The pretty paper](https://myagentohana.com/prettypaper/): what we built, in plain words and pictures
+- [All integrations](https://myagentohana.com/integrations/): every integration, how it works in 3 steps, honest state, a link to each demo
+- [Orbie](https://myagentohana.com/orbie/): a friendly, consent-first World ID walk — never required to start an agent ʻohana or to give a gift
+- [The market blueprint](https://myagentohana.com/marketblueprint/): the market plan, with the ETHGlobal Tokyo testnet story
 - [Giveth statement](https://myagentohana.com/giveth/): our official Giveth page, https://giveth.io/project/shaka-and-the-ai-ohana (Winter QF Round 16 Dec 2026 – 10 Jan 2027)
 
 ## Family
