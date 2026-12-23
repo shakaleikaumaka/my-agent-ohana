@@ -24,3 +24,7 @@
   .opill-dot{right:16px;border-bottom-width:9px;border-bottom-color:transparent;background-clip:padding-box;box-sizing:content-box;height:14px;width:14px}}
 @media print{.opill,.opill-dot,.op-reserve{display:none!important}}
 @media (prefers-reduced-motion:no-preference){.opill button{transition:background .15s ease}}
+/* ONE switcher (23 Dec 2026, P1 punch list P0-16): on every door that carries this pill, the ʻŌlelo bridge's own 🌐 stands down
+   (lang.js data-button="off" on the script tag — it still carries the choice between doors and its engine still translates).
+   Phones: the pill lives IN the reserved top band (.op-reserve) and scrolls away with it — it never rides over words further down. */
+@media (max-width:720px){.opill,.opill-dot{position:absolute}}

@@ -126,3 +126,6 @@ textarea:focus{border-color:#ffd166}
 /* room at the very end of the page for the frame's bottom corner pieces (chat · radio · credit), so the last lines are never under them at full scroll */
 .foot{padding-bottom:132px}
 [hidden]{display:none!important}
+
+/* bottom gutter (23 Dec 2026, NO COVERED TEXT law): on phones the frame's fixed pieces sit in the bottom corners — the last lines (credit + licence footer) can always scroll clear of them */
+@media (max-width:720px){body{padding-bottom:calc(128px + env(safe-area-inset-bottom))}}

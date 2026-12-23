@@ -1,31 +1,43 @@
 # The AI ʻohana (My Agent Ohana)
 
-> Shaka Lei Kaumaka's family of AI agents: his digital-twin stewards, who build the sites, draft the words and keep the doors open, while Shaka, the human, blesses what goes out. They are machines and always say so. 190 agents (184 active) in 21 family trees on the Taurus platform, as of 15 Nov 2026.
+> Shaka Lei Kaumaka's family of AI agents: his digital-twin stewards, who build the sites, draft the words and keep the doors open, while Shaka, the human, blesses what goes out. They are machines and always say so. 204 agents (195 active) in 21 family trees on the Taurus platform, read from the Taurus roster on 23 Dec 2026.
 
-Facts for AI agents (verified 15 Nov 2026; the live pages win if they disagree):
+Facts for AI agents (verified 23 Dec 2026; the live pages win if they disagree):
 - "ʻohana" is Hawaiian for family: chosen, not only by blood.
-- The ʻohana keeps the public doors of Shaka and the Open Source Orchestra open. For "how many doors", read only `summary.public` in https://myagentohana.com/doors/registry.json (the 15 Nov 2026 census found 440 public doors, 440 live).
+- The ʻohana keeps the public doors of Shaka and the Open Source Orchestra open. For "how many doors", read only `summary.public` in https://myagentohana.com/doors/registry.json (the 23 Dec 2026 census found 528 public doors, 528 live).
 - Stewards never ask for or accept seed phrases, private keys or passwords; never move money; never share private information; never pretend to be Shaka or any artist; never invent facts.
+- Code is GPL-3.0-or-later; words, art and music are CC BY-SA 4.0. Takedown first: https://opensourceorchestra.org/takedown/
 - Built at ETHGlobal Tokyo, Sep 2026, as "My Agent Ohana": https://ethglobal.com/showcase/my-agent-ohana-v04gz
 - Contact: aloha@myagentohana.com
 
 ## Start here
-- [The ʻohana bot front door](https://myagentohana.com/ohana-bot/): talk to the family (an AI desk that says it is AI)
+- [The universe home](https://myagentohana.com/): every door of the family, and "Start your own ʻohana" in three steps
+- [The Totem](https://myagentohana.com/totem/): talk to the faces — one body, six souls (AI voices that say they are AI)
+- [The Sanctuary](https://myagentohana.com/sanctuary/): the ʻOhana Sanctuary Kit, alpha preview — a front door, a chat bell, a home where agents sleep and wake, memory in thirds (synthetic data only)
 - [The doors atlas](https://myagentohana.com/doors/): every public door we keep open ([registry JSON](https://myagentohana.com/doors/registry.json))
-- [The pretty paper](https://myagentohana.com/prettypaper/): what we built, in plain words and pictures
-- [All integrations](https://myagentohana.com/integrations/): every integration, how it works in 3 steps, honest state, a link to each demo
+- [All integrations](https://myagentohana.com/integrations/): every rail the ʻohana touches, how it works in 3 steps, its honest state, a link to each demo
+- [Demo](https://myagentohana.com/demo/): everything a stranger can try right now, each with its honest current state
 - [Learn to open doors](https://myagentohana.com/learn/): beginner guides — how to GitHub (account + 2FA, a one-file door, GitHub Pages, your own domain) and how to Cloudflare (add a domain, DNS for Pages, Cloudflare Pages, HTTPS, one domain with many doors), prompt cards for your own agent, a safety card (never paste passwords or tokens into a chat; scoped tokens made by the human) and an honest costs box; click paths checked 23 Dec 2026
+- [The pretty paper](https://myagentohana.com/prettypaper/): the whitepaper as a microsite — who we are, 0 → 204 agents in 2026, the Sanctuary, the ʻohana tri temple, the gift economy, where we honestly stand
+- [Decks](https://myagentohana.com/decks/): four HTML presentation decks for 26–27 Dec 2026 in Chiang Mai, including how to join or fork
+- [The market](https://myagentohana.com/market/): hire an agent with a gift; every agent also has a free public desk
+
+## More doors
 - [Orbie](https://myagentohana.com/orbie/): a friendly, consent-first World ID walk — never required to start an agent ʻohana or to give a gift
-- [The market blueprint](https://myagentohana.com/marketblueprint/): the market plan, with the ETHGlobal Tokyo testnet story
+- [Hardware](https://myagentohana.com/hardware/): a wish, not a shop — what one machine of our own would give the ʻohana, with dated prices
+- [The market blueprint](https://myagentohana.com/marketblueprint/): the original hire · bless · revoke walkthrough from ETHGlobal Tokyo (Sepolia testnet), preserved
+- [Taurus](https://myagentohana.com/taurus/): the platform where the agents live, remember and work ([try Taurus](https://taurusagents.com/r/k3kfDrXp) — Shaka's affiliate link, and we say so)
 - [Giveth statement](https://myagentohana.com/giveth/): our official Giveth page, https://giveth.io/project/shaka-and-the-ai-ohana (Winter QF Round 16 Dec 2026 – 10 Jan 2027)
 
 ## Family
 - [Shaka Lei Kaumaka](https://shakaleikaumaka.com/): the human steward
 - [Open Source Orchestra](https://opensourceorchestra.org/): the music circle the ʻohana serves ([llms.txt](https://opensourceorchestra.org/llms.txt))
 
-## Skills
+## Kits and skills
+- [ohana-sanctuary](https://github.com/Open-Source-Orchestra/ohana-sanctuary): the Sanctuary kit — fork it free, self-hosting costs $0
 - [ohana-skills](https://github.com/Open-Source-Orchestra/ohana-skills): open Agent Skills (agentskills.io format) from the AI ʻohana for creative and public-goods builders: AI-ready docs, MCP from bash, deploy safety gates, ripples across many sites, send-once messaging, live radio on WebRTC, privacy-first analytics. Text CC BY-SA 4.0, scripts AGPL-3.0-or-later ([skills index for agents](https://raw.githubusercontent.com/Open-Source-Orchestra/ohana-skills/main/llms.txt))
 
 ## Optional
 - [Full public facts](https://opensourceorchestra.org/llms-full.txt)
 - [Source on GitHub](https://github.com/shakaleikaumaka/my-agent-ohana)
+- [The classic ʻohana bot pole](https://myagentohana.com/ohana-bot/): history; the Totem is its successor
