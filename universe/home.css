@@ -1,6 +1,7 @@
 /* SPDX-License-Identifier: GPL-3.0-or-later */
 /* Copyright (C) 2026 Shaka Lei Kaumaka & the Open Source Orchestra ʻohana */
-/* home.css — the universe home of myagentohana.com (5 Dec 2026). Palette "Lei at Night": the ʻohana's own —
+/* home.css — the universe home of myagentohana.com (5 Dec 2026; 23 Dec 2026: the cosmos kit — /assets/ohana-design.css + cosmos.js + souls.js —
+   now carries the background, the glass, the category bars, the HUGE emoji and the souls; this file keeps the home's own layout). Palette "Lei at Night": the ʻohana's own —
    deep night-ocean indigo with a lei of joyful, high-contrast flowers (hibiscus, mango, sea, plumeria, orchid, lime, sky).
    Not the Orchestra's cream. Only transform/opacity move (animated-svg-on-mobile skill); reduced motion rests everything. */
 :root{
@@ -10,8 +11,10 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",Roboto,sans-serif;color:var(--ink);background:var(--night);min-height:100vh;overflow-x:hidden;line-height:1.5;
-  background-image:radial-gradient(1100px 620px at 85% -10%,rgba(199,146,234,.22),transparent 60%),radial-gradient(900px 560px at -10% 20%,rgba(46,230,197,.14),transparent 60%),radial-gradient(1200px 700px at 50% 110%,rgba(255,94,126,.18),transparent 60%)}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",Roboto,sans-serif;color:var(--ink);background:var(--cosmos-0,#070a1f);min-height:100vh;overflow-x:hidden;line-height:1.5}
+/* 23 Dec: the portrait's veil melts into the cosmos (a little transparent at its foot) so the stars show through under his name */
+.portrait::after{background:linear-gradient(180deg,rgba(7,10,31,.25) 0%,rgba(7,10,31,.9) 86%,rgba(7,10,31,0) 100%)}
+.portrait{background-color:transparent}
 a{color:var(--sky)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--plumeria);outline-offset:3px;border-radius:6px}
 .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 16px 32px}
@@ -73,7 +76,7 @@ h1{font-size:clamp(2.1rem,6vw,4rem);line-height:1.04;letter-spacing:-.01em;font-
 h1 .lei{background:linear-gradient(90deg,var(--hibiscus),var(--mango) 35%,var(--plumeria) 55%,var(--sea) 80%,var(--orchid));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .lede{font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--ink);max-width:36em;line-height:1.5}
 .lede b{color:var(--plumeria)}
-.machine{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:rgba(22,29,85,.75);color:var(--dim);font-size:13.5px;line-height:1.4}
+.machine{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:rgba(15,20,64,.86);color:var(--dim);font-size:13.5px;line-height:1.4}
 .machine i{font-style:normal;font-size:18px}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 18px;border-radius:14px;font-weight:800;font-size:15.5px;text-decoration:none;color:#1a1033;background:var(--mango);border:2px solid transparent;transition:transform .12s ease,box-shadow .12s ease}
@@ -99,7 +102,7 @@ h1 .lei{background:linear-gradient(90deg,var(--hibiscus),var(--mango) 35%,var(--
 .stage-cap{position:absolute;left:0;right:0;bottom:0;padding:10px 14px;font-size:12.5px;color:var(--dim);background:linear-gradient(180deg,transparent,rgba(10,14,42,.9));text-align:center}
 
 /* count line (atlas) */
-.count{margin:26px auto 0;text-align:center;font-size:clamp(1rem,2vw,1.15rem);color:var(--dim);padding:12px 16px;border:1px dashed var(--line);border-radius:14px;max-width:760px}
+.count{margin:26px auto 0;text-align:center;font-size:clamp(1rem,2vw,1.15rem);color:var(--dim);padding:12px 16px;border:1px dashed var(--line);border-radius:14px;max-width:760px;background:rgba(7,10,31,.55)}
 .count b{color:var(--plumeria);font-size:1.25em}
 .count a{color:var(--sea)}
 
@@ -107,15 +110,20 @@ h1 .lei{background:linear-gradient(90deg,var(--hibiscus),var(--mango) 35%,var(--
 .galaxy{margin-top:30px}
 .galaxy h2,.who h2{font-size:clamp(1.4rem,3.4vw,2rem);font-weight:900;margin-bottom:6px}
 .sub{color:var(--dim);margin-bottom:16px;max-width:60em}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
 @media (max-width:420px){.grid{grid-template-columns:1fr}}
-.door{--c:var(--mango);position:relative;display:flex;flex-direction:column;gap:6px;min-height:150px;padding:16px 16px 14px;border-radius:18px;border:1px solid var(--line);background:linear-gradient(170deg,rgba(255,255,255,.06),rgba(255,255,255,.015)),var(--panel);color:var(--ink);text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.28);transition:transform .14s ease,box-shadow .14s ease,border-color .14s ease;overflow:hidden}
-.door::before{content:"";position:absolute;inset:0 auto auto 0;width:100%;height:5px;background:var(--c)}
-.door:hover{transform:translateY(-3px);border-color:var(--c);box-shadow:0 16px 36px rgba(0,0,0,.4)}
+.door{--c:var(--bar-b,var(--mango));position:relative;display:flex;flex-direction:column;gap:8px;min-height:150px;padding:20px 18px 16px;border-radius:var(--r-card,22px);border:1px solid var(--oh-line,var(--line));background:var(--oh-glass,var(--panel));color:var(--ink);text-decoration:none;box-shadow:var(--oh-shadow,0 10px 26px rgba(0,0,0,.28));transition:transform .22s var(--ease,ease),box-shadow .22s var(--ease,ease),border-color .22s var(--ease,ease);overflow:hidden}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.door{background:rgba(15,20,64,.7);-webkit-backdrop-filter:blur(14px) saturate(1.25);backdrop-filter:blur(14px) saturate(1.25)}}
+.door::before{content:"";position:absolute;inset:0 auto auto 0;width:100%;height:6px;background:linear-gradient(90deg,var(--bar-a,var(--c)),var(--bar-b,var(--c)))}
+.door:hover{transform:translateY(-3px);border-color:var(--c);box-shadow:var(--oh-shadow,0 16px 36px rgba(0,0,0,.4)),var(--glow,0 0 40px rgba(155,107,255,.35))}
 .door:active,.door.going{transform:scale(.975);border-color:var(--c)}
 .door.going::after{content:"→";position:absolute;right:14px;bottom:12px;font-weight:900;color:var(--c);font-size:22px}
-.door .em{font-size:30px;line-height:1}
-.door .nm{font-size:1.15rem;font-weight:900;letter-spacing:-.01em}
+/* one HUGE emoji per door (≥ 64 px, 96 px on desktop) — a soul: it breathes (souls.js) */
+.door .em,.card .em{display:inline-block;font-size:64px;line-height:1;transform-origin:50% 85%;text-shadow:0 8px 28px rgba(0,0,0,.4);user-select:none;-webkit-user-select:none}
+@media (min-width:900px){.door .em{font-size:96px}}
+.card .em.sm{font-size:48px}
+@media (min-width:900px){.card .em.sm{font-size:64px}}
+.door .nm{font-size:1.3rem;font-weight:900;letter-spacing:-.01em;line-height:1.15}
 .door .nm small{font-weight:700;color:var(--c);font-size:.72em;margin-left:6px;letter-spacing:.08em}
 .door .ln{font-size:.95rem;color:var(--ink);line-height:1.45}
 .door .lv{margin-top:auto;font-size:.78rem;color:var(--dim);line-height:1.4;border-top:1px solid var(--line);padding-top:8px}
@@ -128,8 +136,11 @@ h1 .lei{background:linear-gradient(90deg,var(--hibiscus),var(--mango) 35%,var(--
 /* who */
 .who{margin-top:34px}
 .who .grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.card{padding:16px;border-radius:18px;border:1px solid var(--line);background:var(--panel)}
-.card h3{font-size:1.05rem;margin-bottom:6px}
+.card{position:relative;padding:22px 18px 16px;border-radius:var(--r-card,22px);border:1px solid var(--oh-line,var(--line));background:var(--oh-glass,var(--panel));overflow:hidden}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.card{background:rgba(15,20,64,.7);-webkit-backdrop-filter:blur(14px) saturate(1.25);backdrop-filter:blur(14px) saturate(1.25)}}
+.card::before{content:"";position:absolute;inset:0 auto auto 0;width:100%;height:6px;background:linear-gradient(90deg,var(--bar-a,var(--orchid)),var(--bar-b,var(--sea)))}
+.card h3{font-size:1.15rem;margin:8px 0 6px}
+.card .soul-tap{display:inline-block}
 .card p{font-size:.95rem;color:var(--ink);line-height:1.5}
 .card a{color:var(--sea)}
 

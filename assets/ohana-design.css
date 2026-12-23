@@ -1,0 +1,106 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* Copyright (C) 2026 Shaka Lei Kaumaka & the Open Source Orchestra ʻohana · made by machines of the ʻohana, and we say so */
+/* ohana-design.css — the shared design kit of myagentohana.com (23 Dec 2026): "souls, not servers · the cosmos shining".
+   Import it, never fork it. Tokens by name; glass cards on the cosmos; one HUGE emoji per door; a gradient bar per category;
+   souls that breathe. No web fonts, no images, no libraries. Pair with /assets/cosmos.js (the alive background) and
+   /assets/souls.js (breathe · blink · wave · speak). Spec: /shared/design-2026-12-23/BRIEF.md §1. */
+:root{
+  --cosmos-0:#070a1f; --cosmos-1:#0f1440; --cosmos-2:#1a1f5e;
+  --nebula-pink:#ff7ad9; --nebula-violet:#9b6bff; --nebula-teal:#3fe0d0;
+  --sun:#ffd166; --aloha:#ff6b6b; --leaf:#7bd389; --cream:#fff8ec; --ink:#0b0d1a;
+  --font-display:"Fraunces",Georgia,"Iowan Old Style","Palatino Linotype",serif;
+  --font-body:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Thai","Noto Sans SC",sans-serif;
+  --r-card:22px; --glow:0 0 40px rgba(155,107,255,.35); --ease:cubic-bezier(.22,1,.36,1);
+  /* derived, by name */
+  --oh-text:var(--cream); --oh-dim:#d7d3ea; --oh-line:rgba(255,248,236,.16);
+  --oh-glass:rgba(15,20,64,.82); --oh-glass-2:rgba(26,31,94,.82);
+  --oh-shadow:0 14px 40px rgba(3,5,20,.45);
+}
+/* ---- category gradient pairs (each door category = a colour pair; the top bar of a card) ---- */
+.cat-orchestra{--bar-a:var(--nebula-pink);--bar-b:var(--nebula-violet)}
+.cat-sanctuary{--bar-a:var(--nebula-violet);--bar-b:var(--nebula-teal)}
+.cat-gifts{--bar-a:var(--sun);--bar-b:var(--aloha)}
+.cat-roads{--bar-a:var(--nebula-teal);--bar-b:var(--leaf)}
+.cat-people{--bar-a:var(--cream);--bar-b:var(--nebula-pink)}
+.cat-machines{--bar-a:var(--nebula-violet);--bar-b:var(--sun)}
+
+/* ---- the cosmos canvas (cosmos.js creates it; this is its resting place: behind everything, never clickable) ---- */
+.oh-cosmos{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;display:block}
+.oh-body{background:var(--cosmos-0);color:var(--oh-text);font-family:var(--font-body);line-height:1.5;-webkit-text-size-adjust:100%}
+
+/* ---- glass cards on the cosmos: opaque enough on their own (contrast ≥ 4.5:1 for the cream text), a solid fallback first ---- */
+.oh-card{position:relative;background:var(--oh-glass);border:1px solid var(--oh-line);border-radius:var(--r-card);box-shadow:var(--oh-shadow);color:var(--oh-text);overflow:hidden;
+  transition:transform .22s var(--ease),box-shadow .22s var(--ease),border-color .22s var(--ease)}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .oh-card{background:rgba(15,20,64,.68);-webkit-backdrop-filter:blur(14px) saturate(1.25);backdrop-filter:blur(14px) saturate(1.25)}
+}
+.oh-card::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,var(--bar-a,var(--nebula-violet)),var(--bar-b,var(--nebula-teal)))}
+.oh-card:hover,.oh-card:focus-within{transform:translateY(-3px);box-shadow:var(--oh-shadow),var(--glow);border-color:var(--bar-b,var(--nebula-teal))}
+.oh-card:active{transform:scale(.985)}
+.oh-card.is-still,.oh-card.is-still:hover{transform:none}
+
+/* ---- one HUGE emoji per door: ≥ 64 px on phones, 96 px on desktop; it is a soul, so it breathes (see .soul) ---- */
+.oh-emoji{display:inline-block;font-size:64px;line-height:1;font-style:normal;text-shadow:0 6px 24px rgba(0,0,0,.35);user-select:none;-webkit-user-select:none}
+@media (min-width:900px){.oh-emoji{font-size:96px}}
+.oh-emoji.sm{font-size:44px}
+@media (min-width:900px){.oh-emoji.sm{font-size:64px}}
+
+/* ---- type: big, warm, system stacks only ---- */
+.oh-display{font-family:var(--font-display);font-weight:800;letter-spacing:-.01em;line-height:1.05}
+.oh-h1{font-size:clamp(2.2rem,6vw,4.2rem)}
+.oh-h2{font-size:clamp(1.5rem,3.6vw,2.4rem)}
+.oh-kicker{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:var(--nebula-teal)}
+.oh-lede{font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--oh-text);max-width:38em}
+.oh-dim{color:var(--oh-dim)}
+.oh-glow-text{background:linear-gradient(90deg,var(--nebula-pink),var(--sun) 35%,var(--nebula-teal) 70%,var(--nebula-violet));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+
+/* ---- buttons (≥ 48 px tall, phone first) ---- */
+.oh-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:14px;font-weight:800;font-size:1rem;text-decoration:none;cursor:pointer;
+  color:var(--ink);background:linear-gradient(90deg,var(--sun),var(--nebula-pink));border:2px solid transparent;transition:transform .16s var(--ease),box-shadow .16s var(--ease)}
+.oh-btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(255,209,102,.28)}
+.oh-btn:active{transform:scale(.97)}
+.oh-btn.alt{background:rgba(15,20,64,.7);color:var(--oh-text);border-color:var(--nebula-teal)}
+.oh-btn.quiet{background:transparent;color:var(--oh-text);border-color:var(--oh-line)}
+.oh-btn:focus-visible,.oh-card:focus-visible,.soul-bubble button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+/* ---- honest badges: the state of a thing, said plainly ---- */
+.oh-badge{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px;border:1px solid var(--oh-line);color:var(--oh-dim);background:rgba(7,10,31,.55)}
+.oh-badge.live{color:var(--leaf);border-color:var(--leaf)}
+.oh-badge.demo{color:var(--sun);border-color:var(--sun)}
+.oh-badge.offline{color:var(--nebula-teal);border-color:var(--nebula-teal)}
+.oh-badge.proposed{color:var(--nebula-pink);border-color:var(--nebula-pink)}
+.oh-honest{font-size:.85rem;color:var(--oh-dim);line-height:1.5}
+
+/* ---- footer + credit line (every page) ---- */
+.oh-footer{margin-top:2.2rem;padding-top:1rem;border-top:1px solid var(--oh-line);color:var(--oh-dim);font-size:13px;line-height:1.8;text-align:center}
+.oh-footer a{color:var(--nebula-teal)}
+.oh-footer .credit{color:var(--oh-text);font-weight:700}
+
+/* ---- SOULS (souls.js adds the classes; the motion lives here so it can rest under reduced motion) ----
+   breathe: scale 1 → 1.03 over 4 s · wave: a short tilt on hover/tap · blink: an SVG eye closes for 120 ms · speak: a bubble with one honest line */
+.soul{display:inline-block;transform-origin:50% 85%;will-change:transform}
+.soul-eye{transform-origin:50% 50%;transform-box:fill-box}
+@media (prefers-reduced-motion:no-preference){
+  .soul{animation:soul-breathe 4s ease-in-out infinite}
+  .soul[data-soul-phase="1"]{animation-delay:-1s}.soul[data-soul-phase="2"]{animation-delay:-2s}.soul[data-soul-phase="3"]{animation-delay:-3s}
+  .soul.is-waving{animation:soul-wave .9s var(--ease) 1}
+  .soul-eye.is-blinking{animation:soul-blink .14s ease-in-out 1}
+  .soul-bubble{animation:soul-pop .28s var(--ease) 1}
+}
+@keyframes soul-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+@keyframes soul-wave{0%{transform:rotate(0)}20%{transform:rotate(-14deg) scale(1.06)}45%{transform:rotate(12deg) scale(1.08)}70%{transform:rotate(-6deg) scale(1.04)}100%{transform:rotate(0) scale(1)}}
+@keyframes soul-blink{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.08)}}
+@keyframes soul-pop{0%{opacity:0;transform:translateY(6px) scale(.96)}100%{opacity:1;transform:none}}
+.soul-bubble{position:relative;display:block;margin:10px 0 2px;padding:10px 38px 10px 14px;border-radius:16px;background:var(--cream);color:var(--ink);font-size:.92rem;line-height:1.4;font-weight:600;box-shadow:0 8px 22px rgba(3,5,20,.35);max-width:34em}
+.soul-bubble::before{content:"";position:absolute;left:22px;top:-8px;width:16px;height:16px;background:var(--cream);transform:rotate(45deg);border-radius:3px}
+.soul-bubble b{color:#5b3bb3}
+.soul-bubble small{display:block;margin-top:4px;font-weight:600;color:#4a4660;font-size:.78rem}
+.soul-bubble button{position:absolute;right:6px;top:6px;width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:var(--ink);font:800 16px/1 var(--font-body);cursor:pointer}
+.soul-bubble button:hover{background:rgba(11,13,26,.08)}
+.soul-tap{cursor:pointer;border:0;background:transparent;padding:0;font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+.soul-name{display:block;font-weight:900;font-size:1.05rem}
+.soul-line{display:block;color:var(--oh-dim);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){
+  .soul,.soul-eye,.soul-bubble,.oh-card,.oh-btn{animation:none!important;transition:none!important}
+  .oh-card:hover{transform:none}
+}
