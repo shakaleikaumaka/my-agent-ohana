@@ -4,16 +4,15 @@
 :root{
   --c0:var(--cosmos-0,#070a1f); --c1:var(--cosmos-1,#0f1440); --c2:var(--cosmos-2,#1a1f5e);
   --pink:var(--nebula-pink,#ff7ad9); --violet:var(--nebula-violet,#9b6bff); --teal:var(--nebula-teal,#3fe0d0);
-  --sun:var(--sun,#ffd166); --aloha:var(--aloha,#ff6b6b); --leaf:var(--leaf,#7bd389); --cream:var(--cream,#fff8ec); --ink:var(--ink,#0b0d1a);
+  /* --sun --aloha --leaf --cream --ink come from the kit (a self-referencing alias would be a cycle = invalid) */
   --fd:var(--font-display,"Fraunces",Georgia,serif);
   --fb:var(--font-body,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Thai","Noto Sans SC",sans-serif);
-  --rc:var(--r-card,22px); --glow:var(--glow,0 0 40px rgba(155,107,255,.35)); --ease:var(--ease,cubic-bezier(.22,1,.36,1));
+  --rc:var(--r-card,22px); --o-glow:var(--glow,0 0 40px rgba(155,107,255,.35)); --o-ease:var(--ease,cubic-bezier(.22,1,.36,1));
   --text:var(--cream,#fff8ec); --dim:rgba(255,248,236,.78);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--c0);color:var(--text);font-family:var(--fb);line-height:1.55;min-height:100vh;-webkit-font-smoothing:antialiased}
-.cosmos{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;background:radial-gradient(1200px 800px at 70% -10%,var(--c2) 0%,var(--c1) 40%,var(--c0) 75%)}
+body{margin:0;background:transparent;color:var(--text);font-family:var(--fb);line-height:1.55;min-height:100vh;-webkit-font-smoothing:antialiased}
 .skip{position:absolute;left:-999px;top:8px;background:var(--sun);color:var(--ink);padding:8px 12px;border-radius:10px;z-index:30}
 .skip:focus{left:8px}
 .op-reserve{height:52px}            /* the language pill's reserved band — no words run under it */
@@ -27,6 +26,7 @@ h1{font-family:var(--fd);font-size:clamp(34px,6vw,54px);margin:6px 0 4px;line-he
 h2{font-family:var(--fd);font-size:clamp(22px,4vw,30px);margin:0 0 10px;line-height:1.2}
 h3{font-size:17px;margin:0 0 6px}
 p{margin:0 0 12px}
+p,li,h1,h2,h3,.kicker{overflow-wrap:anywhere}
 ul,ol{margin:0 0 10px;padding-left:1.3em}
 li{margin:4px 0}
 .small{font-size:13px;color:var(--dim)}
@@ -34,19 +34,16 @@ li{margin:4px 0}
 
 /* ─ Orbie, a soul ─ */
 .orbie-stage{position:relative;display:flex;flex-direction:column;align-items:center;margin:0 auto 6px}
-.soul{appearance:none;background:none;border:0;padding:0;cursor:pointer;color:inherit;font:inherit;display:inline-flex;flex-direction:column;align-items:center;border-radius:50%;outline-offset:6px}
-.soul:focus-visible{outline:3px solid var(--sun)}
-.orbie-svg{display:block;filter:drop-shadow(0 0 28px rgba(155,107,255,.45));transform-origin:50% 60%;animation:breathe 4s ease-in-out infinite}
-.o-eye{transform-origin:center;transform-box:fill-box;animation:blink 5.3s infinite}
-.o-eye:nth-child(2){animation-delay:.03s}
+.orbie-btn{appearance:none;background:none;border:0;padding:0;cursor:pointer;color:inherit;font:inherit;display:inline-flex;flex-direction:column;align-items:center;border-radius:24px;outline-offset:6px}
+.orbie-btn:focus-visible{outline:3px solid var(--sun)}
+.orbie-stage .soul-bubble{max-width:420px;margin:10px auto 0;text-align:left}
+.orbie-svg{display:block;filter:drop-shadow(0 0 28px rgba(155,107,255,.45));transform-origin:50% 60%}
 .o-star{transform-origin:100px 22px;animation:twinkle 2.6s ease-in-out infinite}
 .o-glow{animation:halo 2.6s ease-in-out infinite}
-.o-arm{transform-box:fill-box;transform-origin:top center;transition:transform .5s var(--ease)}
-.soul:hover .o-arm-r,.soul.wave .o-arm-r{animation:wave .9s ease-in-out 2}
-.soul.speak .o-mouth{animation:talk .35s ease-in-out 5}
-.soul-tap{font-size:12px;color:var(--dim);margin-top:2px}
-.bubble{position:relative;margin:10px auto 0;max-width:420px;background:rgba(255,248,236,.95);color:var(--ink);border-radius:18px;padding:10px 14px;font-size:15px;line-height:1.4}
-.bubble::before{content:"";position:absolute;top:-9px;left:50%;margin-left:-9px;border:9px solid transparent;border-top:0;border-bottom-color:rgba(255,248,236,.95)}
+.o-arm{transform-box:fill-box;transform-origin:top center;transition:transform .5s var(--o-ease)}
+.orbie-btn:hover .o-arm-r,.orbie-btn.wave .o-arm-r{animation:wave .9s ease-in-out 2}
+.orbie-btn.speak .o-mouth{animation:talk .35s ease-in-out 5}
+.orbie-hint{display:block;font-size:12px;color:var(--dim);margin-top:2px}
 @keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
 @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
 @keyframes twinkle{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.35);opacity:.8}}
@@ -61,7 +58,7 @@ li{margin:4px 0}
 .steps li.done a{border-color:var(--teal);color:var(--teal)}
 
 /* ─ cards (glass on cosmos, solid fallback) ─ */
-.card{position:relative;background:rgba(15,20,64,.92);border:1px solid rgba(255,255,255,.1);border-radius:var(--rc);padding:22px 20px 18px;margin:0 0 18px;box-shadow:var(--glow)}
+.card{position:relative;background:rgba(15,20,64,.92);border:1px solid rgba(255,255,255,.1);border-radius:var(--rc);padding:22px 20px 18px;margin:0 0 18px;box-shadow:var(--o-glow)}
 @supports (backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px)){.card{background:rgba(15,20,64,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}}
 .card::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;border-radius:var(--rc) var(--rc) 0 0;background:linear-gradient(90deg,var(--violet),var(--teal))}
 .card.soft{box-shadow:none}
@@ -78,9 +75,9 @@ li{margin:4px 0}
 .learn-undo{border-color:rgba(255,209,102,.45)}
 
 /* ─ buttons: the two choices are EQUAL — same size, same weight, same colour ─ */
-.twin{display:grid;grid-template-columns:1fr;gap:10px;margin:8px 0 6px}
+.twin{display:grid;grid-template-columns:1fr;grid-auto-rows:1fr;gap:10px;margin:8px 0 6px}
 @media (min-width:560px){.twin{grid-template-columns:1fr 1fr}}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:12px 16px;border-radius:16px;border:0;cursor:pointer;text-decoration:none;font:inherit;font-weight:700;font-size:16px;line-height:1.2;text-align:center;color:var(--ink);background:linear-gradient(115deg,var(--pink),var(--sun));transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:12px 16px;border-radius:16px;border:0;cursor:pointer;text-decoration:none;font:inherit;font-weight:700;font-size:16px;line-height:1.2;text-align:center;color:var(--ink);background:linear-gradient(115deg,var(--pink),var(--sun));transition:transform .25s var(--o-ease),box-shadow .25s var(--o-ease)}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(255,122,217,.25);color:var(--ink)}
 .btn.equal{width:100%}
 .btn.ghost{background:rgba(255,248,236,.08);color:var(--text);border:1px solid rgba(255,248,236,.25)}
@@ -118,6 +115,6 @@ li{margin:4px 0}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .orbie-svg,.o-eye,.o-star,.o-glow,.soul:hover .o-arm-r,.soul.wave .o-arm-r,.soul.speak .o-mouth{animation:none!important}
+  .o-star,.o-glow,.orbie-btn:hover .o-arm-r,.orbie-btn.wave .o-arm-r,.orbie-btn.speak .o-mouth{animation:none!important}
   .btn,.o-arm{transition:none}
 }

@@ -25,15 +25,15 @@
 <link rel="stylesheet" href="/assets/olelo-pill.css?v=20261223c">
 <noscript><style>.screen[hidden],.around[hidden]{display:block!important}.steps{display:none}</style></noscript>
 </head>
-<body>
+<body class="oh-body">
 <a class="skip" href="#main"><span data-i18n="skip">Skip to Orbie</span></a>
 <div class="op-reserve" aria-hidden="true"></div>
 <main id="main" class="wrap">
 
 <header class="hero">
   <p class="kicker"><span data-i18n="kicker">Open Source Orchestra · the AI ʻohana · a friendly human check</span></p>
-  <div class="orbie-stage">
-    <button type="button" class="soul" id="orbie" data-soul="orbie" data-soul-name="Orbie" data-soul-emoji="🤖" aria-describedby="orbie-bubble" aria-label="Orbie — tap to hear one honest line">
+  <div class="orbie-stage" data-soul-host>
+    <button type="button" class="orbie-btn orbie-soul" id="orbie" aria-label="Orbie — tap to hear one honest line" data-soul="Orbie" data-soul-emoji="🤖" data-soul-line="I am a machine of the ʻohana. My name is Orbie, I tell stories, and I never pretend to be a person. 🤖🌟" data-i18n-attr="data-soul-line:orbie.say">
       <svg class="orbie-svg" viewBox="0 0 200 220" width="180" height="198" aria-hidden="true" focusable="false">
         <defs>
           <radialGradient id="orbG" cx="38%" cy="32%" r="75%">
@@ -55,16 +55,15 @@
           <circle cx="100" cy="128" r="70" fill="url(#orbG)"/>
           <ellipse cx="78" cy="98" rx="16" ry="9" fill="#ffffff" opacity=".55"/>
           <g class="o-eyes">
-            <g class="o-eye"><circle cx="74" cy="124" r="11" fill="#070a1f"/><circle cx="78" cy="120" r="3.5" fill="#fff"/></g>
-            <g class="o-eye"><circle cx="126" cy="124" r="11" fill="#070a1f"/><circle cx="130" cy="120" r="3.5" fill="#fff"/></g>
+            <g class="o-eye" data-soul-eye><circle cx="74" cy="124" r="11" fill="#070a1f"/><circle cx="78" cy="120" r="3.5" fill="#fff"/></g>
+            <g class="o-eye" data-soul-eye><circle cx="126" cy="124" r="11" fill="#070a1f"/><circle cx="130" cy="120" r="3.5" fill="#fff"/></g>
           </g>
           <path class="o-mouth" d="M80 152 q20 16 40 0" stroke="#070a1f" stroke-width="5" fill="none" stroke-linecap="round"/>
           <circle cx="58" cy="146" r="7" fill="#ff7ad9" opacity=".45"/><circle cx="142" cy="146" r="7" fill="#ff7ad9" opacity=".45"/>
         </g>
       </svg>
-      <span class="soul-tap"><span data-i18n="orbie.tap">Tap Orbie</span></span>
     </button>
-    <p class="bubble" id="orbie-bubble" role="status" hidden><span data-i18n="orbie.say">I am a machine of the ʻohana. My name is Orbie, I tell stories, and I never pretend to be a person. 🤖🌟</span></p>
+    <span class="orbie-hint"><span data-i18n="orbie.tap">Tap Orbie</span></span>
   </div>
   <h1><span data-i18n="title">Hi, I'm Orbie.</span></h1>
   <p class="machine"><span data-i18n="machine">I am a machine of the ʻohana — a storybook buddy, not a person. I say so, always.</span></p>
@@ -135,7 +134,7 @@
 <!-- SCREEN 3 · the World App step · state read from data/world-state.json, said in words -->
 <section class="screen card" id="verify" data-screen="verify" aria-labelledby="verify-h" hidden>
   <h2 id="verify-h"><span data-i18n="verify.h">Verify in the World App</span></h2>
-  <p class="state"><span class="badge" id="state-badge" data-state="waiting-steward"><span data-i18n="verify.state.waiting.badge">ready — waiting for the steward</span></span> <span class="small" id="state-read"></span></p>
+  <p class="state"><span class="badge" id="badge-waiting" data-state="waiting-steward"><span data-i18n="verify.state.waiting.badge">ready — waiting for the steward</span></span><span class="badge" id="badge-paused" data-state="paused" hidden><span data-i18n="verify.state.paused.badge">paused by the steward</span></span><span class="badge" id="badge-live" data-state="live" hidden><span data-i18n="verify.state.live.badge">live</span></span> <span class="small" id="state-read"></span></p>
 
   <div class="box how">
     <h3><span data-i18n="verify.how.h">Three steps when it is live</span></h3>
@@ -214,7 +213,6 @@
   <p><span data-i18n="license">Words CC BY-SA 4.0 · code GPL-3.0-or-later · machines made this page, and we say so. Taurus runs the ʻohana:</span> <a href="https://taurusagents.com/r/k3kfDrXp" rel="noopener"><span data-i18n="license.link">taurusagents.com</span></a></p>
 </footer>
 </main>
-<canvas id="cosmos" class="cosmos" aria-hidden="true"></canvas>
 <script src="/assets/cosmos.js?v=20261223a" defer></script>
 <script src="/assets/souls.js?v=20261223a" defer></script>
 <script src="orbie.js?v=20261223a" defer></script>

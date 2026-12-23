@@ -44,28 +44,19 @@
   W.addEventListener('hashchange', route);
   route();
 
-  /* ── Orbie, a soul: breathe + blink are CSS; wave on hover/tap; speak only on tap (never auto) ── */
-  var orbie = $('orbie'), bubble = $('orbie-bubble');
-  if (orbie) {
-    orbie.addEventListener('click', function () {
-      orbie.classList.remove('wave', 'speak');
-      void orbie.offsetWidth;              // restart the animations
-      orbie.classList.add('wave', 'speak');
-      if (bubble) bubble.hidden = !bubble.hidden;
-      setTimeout(function () { orbie.classList.remove('wave', 'speak'); }, 2000);
-    });
-    // The shared kit (/assets/souls.js) may know richer moves; if it is here, let it adopt Orbie too.
-    if (W.OhanaSouls && typeof W.OhanaSouls.adopt === 'function') { try { W.OhanaSouls.adopt(orbie, { name: 'Orbie', emoji: '🤖', line: bubble ? bubble.textContent : '' }); } catch (e) {} }
-  }
+  /* ── Orbie, a soul: /assets/souls.js breathes, blinks ([data-soul-eye]), waves and speaks (on tap only, ✕ works).
+        Here only the storybook extras: the right arm waves and the mouth talks while the kit's bubble is open. ── */
+  var orbie = $('orbie');
+  if (orbie) orbie.addEventListener('click', function () {
+    orbie.classList.remove('wave', 'speak'); void orbie.offsetWidth; orbie.classList.add('wave', 'speak');
+    setTimeout(function () { orbie.classList.remove('wave', 'speak'); }, 2000);
+  });
 
   /* ── third screen: the truth, read from data/world-state.json ── */
   function setBadge(st) {
-    var b = $('state-badge'); if (!b) return;
-    b.setAttribute('data-state', st);
-    var key = st === 'live' ? 'verify.state.live.badge' : st === 'paused' ? 'verify.state.paused.badge' : 'verify.state.waiting.badge';
-    var span = b.querySelector('[data-i18n]'); if (span) span.setAttribute('data-i18n', key);
-    var words = { 'verify.state.live.badge': 'live', 'verify.state.paused.badge': 'paused by the steward', 'verify.state.waiting.badge': 'ready — waiting for the steward' };
-    if (span && W.OhanaPill && typeof W.OhanaPill.t === 'function') span.textContent = W.OhanaPill.t(key) || words[key]; else if (span) span.textContent = words[key];
+    $('badge-waiting').hidden = st !== 'waiting-steward';
+    $('badge-paused').hidden = st !== 'paused';
+    $('badge-live').hidden = st !== 'live';
   }
   function applyState() {
     var st = (state && state.state) || 'waiting-steward';
