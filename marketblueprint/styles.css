@@ -459,3 +459,4 @@ body.has-cosmos canvas.oh-cosmos{opacity:.86}
   .sitenav::-webkit-scrollbar{display:none}
   .sitenav a{flex:0 0 auto;min-height:36px;padding:6px 12px}
 }
+@media (max-width:720px){html[data-osof-band] header.top{top:var(--osof-band-h,0px)}}

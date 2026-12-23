@@ -28,3 +28,11 @@
    (lang.js data-button="off" on the script tag — it still carries the choice between doors and its engine still translates).
    Phones: the pill lives IN the reserved top band (.op-reserve) and scrolls away with it — it never rides over words further down. */
 @media (max-width:720px){.opill,.opill-dot{position:absolute}}
+/* frames v0.1.31 phone band (24 Dec 2026, lane F2): on myagentohana.com phones the frame stands ALL its pinned pieces in one row in a top strip
+   (html[data-osof-band]); the pill sits just under that strip, inside the page's reserved band, so the strip stays one row and no gap is wasted. */
+@media (max-width:720px){html[data-osof-band] .opill{top:68px}html[data-osof-band] .opill-dot{top:72px}html[data-osof-band] .op-reserve{height:120px}}
+/* desktop: the frame's bottom-left pieces (🦄 🖼️) never sit on footer words — the footer keeps an 80-px gutter each side */
+@media (min-width:721px){footer.credit,footer.paper-end,footer.oh-footer{padding-left:80px;padding-right:80px}}
+/* desktop too (24 Dec 2026 live check: the fixed pill sat on card words while scrolling at 1280): the pill lives in its reserved top band
+   (.op-reserve) and scrolls away with it — never over words */
+.opill,.opill-dot{position:absolute}
