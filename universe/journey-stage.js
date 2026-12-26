@@ -13,7 +13,7 @@
   var userPaused = false;
   var loaded = false;
   var inView = false;
-  var currentCut = 'kenburns';
+  var currentCut = 'live';
   var mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
 
   function setLabels(playing) {
@@ -28,8 +28,11 @@
   function ensureSrc() {
     if (!loaded) {
       loaded = true;
-      v.src = v.getAttribute(currentCut === 'live' ? 'data-live' : 'data-kenburns');
-      try { v.load(); } catch (e) {}
+      var want = v.getAttribute(currentCut === 'live' ? 'data-live' : 'data-kenburns');
+      if (v.getAttribute('src') !== want) {
+        v.src = want;
+        try { v.load(); } catch (e) {}
+      }
     }
   }
 
