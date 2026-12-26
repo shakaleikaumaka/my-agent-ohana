@@ -102,8 +102,8 @@ figure.vis figcaption b{color:#231b40}
 .photos figcaption{font:13px/1.45 system-ui,sans-serif;color:#3b2f5c;margin:6px 2px 0}
 .stops{font:15px/1.5 system-ui,sans-serif;list-style:none;padding:0;max-width:72ch}
 .stops li{display:grid;grid-template-columns:max-content 1fr;gap:12px;padding:6px 0;border-bottom:1px solid #eadfc2}
-.stops time{color:#6f561a;font-weight:600;white-space:nowrap}
-@media (max-width:640px){.stops li{grid-template-columns:1fr;gap:2px}.stops time{white-space:normal}}
+.stops time,.stops .dt{color:#6f561a;font-weight:600;white-space:nowrap}
+@media (max-width:640px){.stops li{grid-template-columns:1fr;gap:2px}.stops time,.stops .dt{white-space:normal}}
 footer.paper-end p,.ch p{overflow-wrap:anywhere}
 th,td{overflow-wrap:normal}td.num,th.num{white-space:nowrap}
 
