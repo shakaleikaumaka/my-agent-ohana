@@ -160,3 +160,25 @@ footer.site .credit{color:var(--ink);font-weight:700}
 .step h3{font-size:1.1rem;margin:4px 0 6px}
 .step p{font-size:.95rem;line-height:1.5;color:var(--ink)}
 .step a,.start .note a{color:var(--sea)}
+
+/* 26 Dec 2026 — Shaka: Groka's video plays in the background of one middle section · ambient, muted, lazy-loaded only near viewport, pause button, reduced-motion safe */
+.vidbg-section{position:relative;overflow:hidden;isolation:isolate;border-radius:20px;padding:22px 18px;border:1px solid rgba(46,230,197,.22);background:#111748}
+.vidbg-media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;pointer-events:none;opacity:.55}
+.vidbg-scrim{position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(10,14,42,.72),rgba(10,14,42,.64) 50%,rgba(10,14,42,.82))}
+.vidbg-content{position:relative;z-index:1}
+.vidbg-section .step{background:rgba(16,22,66,.94);border:1px solid rgba(255,248,236,.18)}
+.vidbg-section .note{color:var(--ink)}
+.vidbg-credit{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px;font-size:12.5px;line-height:1.5;color:var(--dim);background:rgba(10,14,42,.82);padding:10px 12px;border-radius:12px}
+.vidbg-btn{min-height:44px;padding:8px 14px;border-radius:10px;border:1.5px solid var(--sea);background:rgba(22,29,85,.95);color:var(--ink);font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.vidbg-btn:focus-visible{outline:3px solid var(--plumeria);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.vidbg-media{opacity:.4}}
+/* 26 Dec 2026 — Shaka: keep EN / 中文 / ไทย three quick languages at top right on phones too, clear of frame top band and ʻŌlelo globe */
+.pill{flex:none;flex-wrap:nowrap}
+@media (max-width:600px){
+  .top{flex-wrap:wrap;padding-right:116px;padding-left:54px;gap:6px}
+  .top img{flex:none;width:26px;height:26px;order:0}
+  .top .brand{order:5;flex:1 1 100%;min-width:0;margin-top:2px;font-size:10.5px}
+  .top .sp{display:none}
+  .top .pill{margin-left:auto;order:3;padding:3px 3px}
+  .top .pill button{padding:5px 7px;font-size:12px;min-height:38px}
+}
