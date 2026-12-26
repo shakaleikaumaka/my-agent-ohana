@@ -1,7 +1,8 @@
 /* SPDX-License-Identifier: GPL-3.0-or-later
  * 26 Dec 2026 — Shaka: Groka's 1:11 journey film as interactive backdrop of the mid section.
- * Muted silent film, lazy-loads near viewport, cut switcher (clean Ken Burns default / live-animated), pause control,
+ * Muted silent film, lazy-loads near viewport, single branded hero cut (1:11), pause control,
  * 3D pointer tilt on the film plane, trilingual labels kept in sync with home.js data-* attributes.
+ * 27 Dec 05:07 BKK Shaka order: ONLY the branded hero cut (1:11) — photo-still cut & switcher removed.
  */
 (function () {
   var sec = document.getElementById('start');
@@ -9,7 +10,6 @@
   var btn = document.getElementById('vidbg-toggle');
   var lbl = document.getElementById('vidbg-toggle-label');
   if (!sec || !v || !btn || !lbl) return;
-  var cutBtns = Array.prototype.slice.call(document.querySelectorAll('.cut-btn[data-cut]'));
   var userPaused = false;
   var loaded = false;
   var inView = false;
@@ -28,7 +28,7 @@
   function ensureSrc() {
     if (!loaded) {
       loaded = true;
-      var want = v.getAttribute(currentCut === 'live' ? 'data-live' : 'data-kenburns');
+      var want = v.getAttribute('data-live');
       if (v.getAttribute('src') !== want) {
         v.src = want;
         try { v.load(); } catch (e) {}
@@ -51,27 +51,6 @@
   btn.addEventListener('click', function () {
     if (v.paused) { userPaused = false; mq.matches = false; ensureSrc(); var pr = v.play(); if (pr && pr.catch) pr.catch(function(){}); setLabels(true); }
     else { userPaused = true; try { v.pause(); } catch (e) {} setLabels(false); }
-  });
-
-  cutBtns.forEach(function (b) {
-    b.addEventListener('click', function () {
-      var c = b.getAttribute('data-cut') === 'live' ? 'live' : 'kenburns';
-      cutBtns.forEach(function (o) {
-        var on = o === b;
-        o.classList.toggle('on', on);
-        o.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
-      currentCut = c;
-      var url = v.getAttribute(c === 'live' ? 'data-live' : 'data-kenburns');
-      loaded = true;
-      try { v.pause(); v.src = url; v.load(); } catch (e) {}
-      userPaused = false;
-      if (!mq.matches) { var pr = v.play(); if (pr && pr.catch) pr.catch(function(){}); setLabels(true); }
-      else setLabels(false);
-      // Update download link to match cut
-      var dl = sec.querySelector('.film-meta a[download]');
-      if (dl) dl.setAttribute('href', url);
-    });
   });
 
   v.addEventListener('playing', function () { setLabels(true); });
