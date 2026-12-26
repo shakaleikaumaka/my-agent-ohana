@@ -16,9 +16,9 @@
     els.forEach(function (e) { var t = e.getAttribute('data-' + LANG); if (t == null) t = e.getAttribute('data-en'); if (t != null) e.innerHTML = t; });
     document.documentElement.lang = LANG === 'zh' ? 'zh-CN' : LANG;
     var bEn = document.getElementById('bEn'), bZh = document.getElementById('bZh'), bTh = document.getElementById('bTh');
-    if (bEn) bEn.classList.toggle('on', LANG === 'en');
-    if (bZh) bZh.classList.toggle('on', LANG === 'zh');
-    if (bTh) bTh.classList.toggle('on', LANG === 'th');
+    if (bEn) { bEn.classList.toggle('on', LANG === 'en'); bEn.setAttribute('aria-pressed', LANG === 'en' ? 'true' : 'false'); }
+    if (bZh) { bZh.classList.toggle('on', LANG === 'zh'); bZh.setAttribute('aria-pressed', LANG === 'zh' ? 'true' : 'false'); }
+    if (bTh) { bTh.classList.toggle('on', LANG === 'th'); bTh.setAttribute('aria-pressed', LANG === 'th' ? 'true' : 'false'); }
     try { localStorage.setItem('totem-lang', LANG); } catch (_) {}
     paintAtlas();
     // tell the ʻŌlelo bridge (lang.js) so the choice travels to every ʻohana door — unless the bridge itself asked
