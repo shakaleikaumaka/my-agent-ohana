@@ -467,3 +467,12 @@
 #cl27 .cl27-pool:hover { background: rgba(56, 189, 248, .18); color: #fff; }
 #cl27 .cl27-rail { display: flex; flex-direction: column; align-items: center; }
 #cl27 .cl27-rail .cl27-give { margin-top: 4px; }
+
+#cl27 .cl27-member { border-color: rgba(244, 114, 182, .55); background: rgba(236, 72, 153, .12); }
+#cl27 .cl27-member:hover { background: rgba(236, 72, 153, .22); color: #fff; }
+@media (min-width: 800px) {
+  #cl27 .cl27-ways-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1120px) {
+  #cl27 .cl27-ways-grid { grid-template-columns: repeat(4, 1fr); }
+}
